@@ -1,0 +1,8 @@
+pnpm-lock.yaml
+public/models/
+.cache/
+dist/
+dev-dist/
+playwright-report/
+test-results/
+*.md

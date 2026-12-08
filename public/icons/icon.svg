@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#F3ECDC"/>
+  <!-- A small forest path, drawn in ink: it narrows as it winds away -->
+  <path d="M188 440 C 150 380, 330 350, 292 290 S 196 220, 246 170 S 300 110, 270 72"
+        fill="none" stroke="#2A2722" stroke-width="22" stroke-linecap="round"/>
+  <path d="M322 440 C 290 395, 400 360, 362 300 S 280 228, 300 180 S 330 118, 296 80"
+        fill="none" stroke="#2A2722" stroke-width="12" stroke-linecap="round"/>
+  <path d="M120 300 q 22 -40 58 -40 q -12 40 -58 40 Z M384 210 q 30 -26 62 -16 q -26 30 -62 16 Z"
+        fill="#4F6B32"/>
+</svg>
