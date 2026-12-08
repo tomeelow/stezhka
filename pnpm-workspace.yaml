@@ -1,0 +1,4 @@
+allowBuilds:
+  protobufjs: false
+minimumReleaseAgeExclude:
+  - vite@8.4.2

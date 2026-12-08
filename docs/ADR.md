@@ -1,0 +1,105 @@
+# Architecture decisions
+
+Each record states its context, the decision, the alternatives and what would change our mind. Statuses: `proposed` · `accepted` · `superseded`. The list of decisions still to come is in [`implementation_plan.md`](implementation_plan.md#decisions-adrs).
+
+---
+
+## ADR-001 — An installable web app, client-only
+
+**Status:** accepted (2026-12-08)
+
+**Context.** The first goal is a web app, used mostly on phones. Everything Stezhka does happens on the phone: the mic, the camera, on-device identification, a local notebook.
+
+**Decision.** A client-only PWA: Vite + React + TypeScript (strict), `vite-plugin-pwa` for the service worker and manifest, pnpm, Node 26. There is no backend of our own.
+
+**Alternatives.**
+- **Next.js or Remix:** server rendering adds a server and helps nothing offline.
+- **SvelteKit with its static adapter:** viable, with smaller bundles but fewer ready-made pieces.
+- **Native app or Expo:** set aside, because the user chose web first.
+
+**What would change our mind.** A spike showing that the web can't record usable audio on iPhone (Spike A), or that iOS keeps clearing an installed app's storage (Spike C).
+
+**Known gaps on iPhone:** no vibration API, storage eviction for sites that aren't installed, the mic stops on screen lock, no background recording. See the table in the plan.
+
+---
+
+## ADR-002 — BirdNET+ on the device, with ONNX Runtime Web in a worker
+
+**Status:** proposed. Desktop numbers are in; the go/no-go waits for real phones.
+
+**Context.** Listen must work with no signal, so bird ID runs on the device. The plan assumed BirdNET V2.4 on TensorFlow.js at 48 kHz. That is out of date: BirdNET's own web app, BirdNET Live ([birdnet-team/real-time-pwa](https://github.com/birdnet-team/real-time-pwa)), moved to **BirdNET+ V3.0**, an ONNX model run by ONNX Runtime Web. It also uses the **BirdNET+ Geomodel V4.0**, which scores how likely each species is at a place and week.
+
+**Decision.** Use the same models, pinned by URL and SHA-256 in `scripts/fetch-models.ts`, the same files and hashes BirdNET Live pins:
+
+| | Audio model | Geomodel |
+|---|---|---|
+| File | BirdNET+ V3.0 Global 10K FP16 (BirdNET Live build) | BirdNET+ Geomodel V4.0 Global 17K INT8 |
+| Size | 68.1 MB | 9.9 MB |
+| Input | 3 s of mono audio at **32 kHz**: `[1, 96000]` | `[lat, lon, week]`, where week is 1–48 (4 per month) |
+| Output | 10,064 per-class scores, multi-label: 8,984 birds, 422 amphibians, 329 insects, 313 mammals and 16 sound classes | 17,612 occurrence scores; 10,048 map to audio labels |
+| Licence | Apache-2.0, with BirdNET's acceptable use policy | Same |
+
+Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly backend with one thread. Multi-threading would need cross-origin isolation headers. The page fetches the bytes through `src/clients/models.ts`, which checks each file's SHA-256 and caches it for offline use.
+
+**The licence fits.** The acceptable use policy forbids using BirdNET to harm wildlife, and asks for care when publishing sensitive species' locations; our safety rules already require both. It also asks derived apps not to use the BirdNET name or branding in a way that implies endorsement. Stezhka credits BirdNET and doesn't brand itself with it.
+
+**Evidence so far.** Desktop baseline: Apple Silicon Mac, headless Chromium 159 emulating a Pixel 7 (emulation doesn't slow the CPU), 2026-12-08.
+
+| Measure | Result |
+|---|---|
+| Session start, audio model | 562 ms |
+| Session start, geomodel | 25 ms |
+| Cold start in total | about 610 ms |
+| Inference per 3 s window | 155 ms median, 162 ms p95 (5% of real time) |
+| Geomodel run | 6 ms |
+| Sample soundscape (2 min, 40 windows) | 6 species found: Black-capped Chickadee, Dark-eyed Junco, House Finch, Blue Jay, Northern Cardinal, American Goldfinch |
+| Geomodel score in Warsaw, week 46, for each of those | **0**: all North American, so the place prior rules every one out |
+| Geomodel top 10, Warsaw, week 46 | Great Tit, Eurasian Blue Tit, Mallard, Northern Raven, Eurasian Magpie, Eurasian Jay, Common Buzzard, Mute Swan, Great Spotted Woodpecker, Hooded Crow: a plausible Warsaw winter |
+
+**Go/no-go on phones (proposed thresholds).**
+- **Go** if a mid-range phone takes at most 1,000 ms per 3 s window (median), and starting from the cache takes at most 5 s, on both iPhone Safari and Android Chrome.
+- **Otherwise** analyse less often (BirdNET Live drops to as little as one window every 10 s), or try the WebGPU backend, before giving up on the device.
+
+| Device | Browser | Installed | Download | Cold start | ms per window (median / p95) | Share of real time |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+**Consequences.**
+- Resampling targets **32 kHz**, not 48 kHz.
+- The first Listen downloads about 93 MB: the model, the geomodel and ONNX Runtime's WebAssembly.
+- Bird priors can come from the geomodel instead of GBIF.
+- Phase 11 (frogs, insects) may need no second model.
+
+---
+
+## ADR-003 — Local-first storage, with export as the backup
+
+**Status:** proposed; waits on Spike C on real phones.
+
+**Context.** The notebook must survive without a server or an account, and iOS can clear storage for sites that aren't installed.
+
+**Decision.** Records go in IndexedDB through Dexie, with media as blobs. The app asks for persistent storage. Export and import of the whole notebook is the backup. There are no accounts.
+
+**Evidence so far.** Desktop Chromium: a 1 MiB blob round-trips through IndexedDB (end-to-end test). Phones:
+
+| Device | Browser | Installed | `persist()` granted | Quota | Blob round trip | Model still cached next day |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+**What would change our mind.** If an installed iPhone app loses data, add an optional sync target, and accept that this means a backend.
+
+---
+
+## ADR-005 — Hosting on GitHub Pages
+
+**Status:** proposed (replaces Cloudflare Pages in the plan).
+
+**Context.** The site must serve a 68 MB model file over HTTPS, which the mic and the service worker both require. Cloudflare Pages caps files at 25 MiB.
+
+**Decision.** GitHub Pages, built and deployed by `.github/workflows/deploy.yml` on every push to `main`, models included. This is how BirdNET Live ships the same model. The app works under any base path (`BASE_PATH`), because a project site lives under `/<repository>/`.
+
+**Consequences.**
+- Pages is free for public repositories; a private one needs a paid GitHub plan.
+- If ADR-004 needs a proxy for the Pl@ntNet key, that becomes a separate tiny function, decided in Phase 5.
+
+**What would change our mind.** Bandwidth limits, or a need for custom response headers (for example cross-origin isolation for multi-threaded inference).
