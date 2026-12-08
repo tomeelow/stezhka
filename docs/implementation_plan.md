@@ -1,0 +1,608 @@
+# Implementation Plan: Stezhka, a pocket naturalist's notebook
+
+> **Goal:** an installable web app, used mostly on phones, that helps a non-expert find out what lives around Warsaw and central Poland by listening (birds), looking (trees and plants) and reading signs (tracks). It works offline in the forest and turns every find into a page of a field journal.
+>
+> **Headline:** honest identification. Every answer is calibrated candidates with clues taken from the evidence, checked against place and season, or "I don't know" with what would help.
+
+The product brief is [`product_brief.md`](product_brief.md). This file tracks *how* the brief gets built, and how far along it is.
+
+---
+
+## Progress
+
+**How to use this file:**
+
+- **Statuses:** `todo` · `in progress` · `done` · `parked`.
+- **Ticking:** tick an item `[x]` in the same branch as the change that completes it.
+- **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
+- **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
+
+**Current focus:** Phase 0. The code is done and verified on desktop; it waits on the first deploy and on the real-phone spike runs.
+
+| # | Phase | Season | Status |
+|---|---|---|---|
+| 0 | Setup and risk spikes | Winter | in progress |
+| 1 | Foundations: notebook look, languages, storage, species pack | Winter | todo |
+| 2 | Honest identification core | Winter | todo |
+| 3 | Field journal and species pages | Winter | todo |
+| 4 | Listen: birds with the live spectrogram | Winter | todo |
+| 5 | Snap: trees from bark and buds | Winter | todo |
+| 6 | Tracks in the snow | Winter | todo |
+| W | Winter release | Winter | todo |
+| 7 | Spring pack; Listen becomes the main mode | Spring | todo |
+| 8 | Snap: leaves and flowers | Spring | todo |
+| 9 | Dawn chorus recorder | Spring | todo |
+| 10 | Collection with empty silhouettes | Spring | todo |
+| 11 | Insects, butterflies, frogs by sound | Summer–autumn | todo |
+| 12 | Mushrooms (species only) | Summer–autumn | todo |
+| 13 | Map of finds | Summer–autumn | todo |
+| 14 | Seasonal quests | Summer–autumn | todo |
+
+**Seasons:** Winter is Dec 2026 – Feb 2027; Spring is Mar – May 2027; Summer–autumn is Jun – Nov 2027.
+
+**Winter order:** birds, then plants, then tracks, as the brief intends. Each sense comes in order of how much data and modelling already exist for it:
+
+- **Listen** stands on BirdNET and large open recording collections.
+- **Snap** stands on Pl@ntNet.
+- **Tracks** has no model and no open dataset of central-European prints. Its feature table is compiled by hand from field guides, so it comes last.
+
+If the snow is gone by the time Tracks ships, prints in mud and sand work the same way.
+
+---
+
+## Architecture overview
+
+```
+ Phone browser · installed PWA · works offline
+ ──────────────────────────────────────────────────────────────────────────────────────
+ LISTEN   mic ─► AudioWorklet ─┬─► live spectrogram on graph paper (canvas)
+                               └─► 3 s windows, 32 kHz ─► Web Worker: BirdNET ─────┐
+ SNAP     photo ─┬─► bark & bud key (offline) ─────────────────────────────────────┤
+                 └─► queue ─► Pl@ntNet (when online) ──────────────────────────────┤
+ TRACKS   photo + coin ─► measurements: length, toes, claws, X-test, gait ─────────┤
+                                                                                   ▼
+ Species pack ─────────── place-and-season prior ───────────────────────►  src/identify/
+ Warsaw & central PL: names (uk/en/Latin), weekly                    prior × evidence
+ presence, habitats, sensitivity, illustrations                      → calibrate
+                                                                     → candidates + clues
+                                                                       or "I don't know"
+                                                                                   │
+                                                                                   ▼
+                                 Field journal: species pages · margin notes · collection
+                                 IndexedDB + media blobs · export / import = the backup
+
+ Service worker caches: app shell · fonts · species pack · illustrations · bird model
+ ──────────────────────────────────────────────────────────────────────────────────────
+ Network only when online and on explicit action (location coarsened, EXIF stripped):
+ Pl@ntNet · iNaturalist (what's around, optional upload) · Open-Meteo (today's note)
+```
+
+**Core design principle:** every sense produces *evidence*, and one pure module turns evidence plus the place-and-season prior into an honest answer. Listen, Snap and Tracks differ only in how they gather evidence. Because the identifier is shared, its maths is tested once, the evaluation scripts run the same code as the app, and "one combined answer" (an idea for later) becomes a product of the evidence the module already has.
+
+---
+
+## Platform decision: an installable web app (ADR-001)
+
+**Recommendation:** a client-only PWA built with **Vite + React + TypeScript** and `vite-plugin-pwa`.
+
+- **Why client-only:** all the work happens on the phone: the mic, the camera, on-device bird ID and a local notebook. Server rendering (Next.js, Remix) would add a server and a hosting bill and help none of that. A static app on HTTPS is everything a PWA needs. HTTPS is required anyway for the mic and service workers.
+- **Why React:** it has the largest ecosystem for what we need (workers, IndexedDB wrappers, i18n, testing). SvelteKit with its static adapter would also work, with smaller bundles but fewer ready-made pieces.
+- **Proof that the core idea runs on the web:** BirdNET's own team ships a PWA, BirdNET Live, that runs BirdNET+ locally in the browser with ONNX Runtime Web. Stezhka's Spike B does the same (ADR-002).
+
+**What the web can't do on an iPhone**, and how the plan handles each gap:
+
+| Limitation | Consequence | Handling |
+|---|---|---|
+| No `navigator.vibrate` in iOS Safari | No haptic tap on iPhone | Haptic on Android only. The ink animation carries the moment on both. |
+| iOS can clear storage of sites that aren't installed | A notebook could vanish | Nudge to install to the home screen, request persistent storage, keep export/import working |
+| The mic stops when the screen locks or the user switches apps | Long sessions break | Screen Wake Lock while listening. Handle interruptions and resume cleanly. |
+| No background recording | Dawn chorus needs the screen on | Say so up front. Dim the UI and keep a wake lock during the 10 minutes. |
+| `AudioContext` starts suspended until a tap | Silent spectrogram | Start audio only from the Listen button's tap |
+
+---
+
+## Data and model sources
+
+| What | Used for | Source | Access and licence |
+|---|---|---|---|
+| **Bird sound ID** (also frogs and insects) | Listen | BirdNET+ V3.0, BirdNET Live's 10K FP16 build (68 MB), on ONNX Runtime Web in a Web Worker | Free. Apache-2.0 with BirdNET's acceptable use policy: no harm to wildlife, care with sensitive locations, no implied endorsement. Credit it in the app. |
+| **Bird place-and-week prior** | Listen priors; bird presence in the pack | BirdNET+ Geomodel V4.0 (10 MB), the same worker | Same as above |
+| **Plant ID from photos** | Snap | Pl@ntNet identification API (organs: bark, leaf, flower, fruit, auto) | Free up to 500 identifications a day; API key; online only. Key handling is decided in ADR-004. |
+| **Regional checklist and seasonality** | Plant and track priors, counts "around Warsaw", empty silhouettes | GBIF occurrence data for central Poland, aggregated by week (the geomodel covers birds) | Free; licence per dataset (CC0 / BY / BY-NC) |
+| **Species names (en, uk)** | Everywhere | Birds: BirdNET's taxonomy (`common_name_uk`, also `_pl`). Others: Wikidata labels. All checked by hand. | Apache-2.0 / CC0 |
+| **What people are seeing now** | "What's around this week" | iNaturalist API, species counts near a coarse location | Free reads. Uploads need OAuth (optional citizen science). |
+| **Illustrations** | Species pages, silhouettes | Public-domain plates from the Biodiversity Heritage Library and Wikimedia Commons | Licence checked for each image |
+| **Reference recordings** | Evaluation; Learn by ear | xeno-canto | Licence per recording. Check the current API key requirement. |
+| **Track measurements** | Tracks key | Compiled by hand from field guides into `data/tracks/`, each row cited | Facts, with citations |
+| **Weather** | Today's note ("fresh snow last night") | Open-Meteo forecast API | Free, no key, non-commercial |
+| **Sunrise and seasons** | Dawn chorus, priors | Computed on the device (`suncalc`) | — |
+
+Every model, image and recording carries its licence, source and attribution in the species pack. The build fails without them, and the in-app credits page is generated from them.
+
+### Canonical record (use from day one)
+
+```ts
+/** One find: a page in the field journal. */
+interface Observation {
+  id: string;
+  kind: 'bird' | 'plant' | 'track';   // drives colour, icon and the collection filter
+  observedAt: string;                  // UTC ISO-8601
+  timeZone: string;                    // IANA zone at capture: the diary shows local time *there*
+  place: { lat: number; lon: number; accuracyM: number } | null; // exact; coarsened before it leaves the device
+  evidence: Evidence[];                // clips, photos, measurements, kept on the device
+  identification: Identification;
+  confirmedTaxonId: string | null;     // what the user settled on, if anything
+  note: string | null;                 // the margin note, in the user's own words
+  packVersion: string;                 // hash of the species pack behind the prior
+  identifierVersion: string;           // e.g. "birdnet-3.0+cal-3", "plantnet-api+cal-1", "tracks-key-2"
+}
+
+type Identification =
+  | { status: 'candidates'; candidates: Candidate[]; somethingElse: number } // probabilities + somethingElse = 1
+  | { status: 'unknown'; whatWouldHelp: HelpHint[] };
+
+interface Candidate {
+  taxonId: string;          // key into the species pack
+  probability: number;      // calibrated, after the place-and-season prior
+  clues: Clue[];            // at least one
+}
+
+interface Clue {
+  message: MessageKey;      // i18n key with values, e.g. clue.toesWithClaws { toes: 4 }
+  evidence: EvidenceRef;    // the clip span, measurement or prior it came from
+}
+```
+
+---
+
+## Decisions (ADRs)
+
+Write each one in `docs/ADR.md` as it is settled: the context, the decision, the alternatives and what would change our mind.
+
+| ADR | Decision | Status |
+|---|---|---|
+| 001 | Installable PWA: Vite + React + TypeScript, client-only, no backend of our own | accepted |
+| 002 | BirdNET+ V3.0 and Geomodel V4.0 on the device, ONNX Runtime Web in a Web Worker, audio at 32 kHz | proposed: desktop numbers in, phone go/no-go pending |
+| 003 | Local-first storage: IndexedDB through Dexie, media as blobs, no accounts; export/import is the backup | proposed, pending Spike C on phones |
+| 004 | Snap through Pl@ntNet with an offline queue. Key handling: Pl@ntNet's "expose my API key" option, or a one-function proxy | open |
+| 005 | Hosting: GitHub Pages, deployed by GitHub Actions. Cloudflare Pages caps files at 25 MiB, and the model is 68 MB. | proposed |
+| 006 | Tracks: a measurement-driven scoring key over a hand-built feature table, not an image classifier. There is no open dataset of central-European tracks, and the measurements double as the clues. | proposed |
+| 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | proposed |
+| 008 | Heading font for Cyrillic: Fraunces has no Cyrillic, so pick a fallback serif that sits well beside it | open (Phase 1) |
+
+---
+
+# Winter (Dec 2026 – Feb 2027)
+
+## Phase 0 — Setup and risk spikes
+
+**Goal:** a deployed, installable empty shell with one verify command, plus answers to the two questions that could sink the web approach before anything is built on them.
+
+**Setup**
+
+- [x] `git init`; branch-per-change workflow from `CLAUDE.md`. `.gitignore` covers `node_modules`, `dist`, `.env`, `public/models/` and `.cache/`.
+- [x] Vite + React + TypeScript (strict) + `vite-plugin-pwa`, with pnpm and pinned versions
+  - TypeScript stays on 6.0 (typescript-eslint supports TypeScript below 6.1).
+  - ESLint stays on 9 (jsx-a11y supports ESLint up to 9).
+- [x] Linting and tests:
+  - ESLint (typescript-eslint strict, jsx-a11y, react-hooks; boundaries: `fetch` only in `src/clients/`, and `src/identify/` pure)
+  - Prettier
+  - Vitest + fast-check
+  - Playwright emulating Pixel 7 (Chromium, fake mic) and iPhone 15 (WebKit)
+- [x] `pnpm verify` = typecheck + lint + format check + unit tests
+- [ ] GitHub Actions: `pnpm verify` and Playwright on every pull request. `.github/workflows/ci.yml` is written; it ticks once it has run green on GitHub.
+- [ ] Deploy the shell to HTTPS hosting (ADR-005); service worker with prompt-to-update
+  - Done: the prompt-to-update, the manifest and icons, and `.github/workflows/deploy.yml`.
+  - Waiting: a GitHub repository with Pages set to "GitHub Actions". The app works under any base path (`BASE_PATH`).
+- [x] `docs/ADR.md` started: ADR-001 (accepted), ADR-002, ADR-003 and ADR-005 (proposed)
+- [x] `.env.example`
+- [ ] Register for Pl@ntNet and xeno-canto keys (needed in Phases 4–5)
+- [x] Add the Fieldbook mockups link (design canvas) to the brief
+
+**Spike tooling:** `/spikes/` has three pages, each producing a JSON report to paste into `docs/ADR.md`. Delete `src/spikes/` once ADR-002 and ADR-003 are decided.
+
+**Spike A: the mic on real phones** (`/spikes/#mic`). It passes on desktop Chromium with a fake mic in the end-to-end test: full sample rate, resampled to 32 kHz, spectrogram drawing.
+
+- [ ] Get raw PCM through an AudioWorklet with voice processing off, on iPhone Safari (installed and not) and Android Chrome
+- [ ] Live spectrogram at 30 fps or more on a mid-range phone
+- [ ] Find out what screen lock, app switching and an incoming call do, and whether Wake Lock holds in the installed iOS app
+- [ ] Record the actual sample rate on each device
+
+**Spike B: BirdNET in the browser** (`/spikes/#birdnet`)
+
+- [ ] Load the model in a Web Worker and measure download size, cold start and inference time per 3 s window on a mid-range phone.
+  - Desktop baseline is in ADR-002: 155 ms per window, 5% of real time.
+  - BirdNET is now BirdNET+ V3.0 on ONNX Runtime Web at 32 kHz, not V2.4 on TF.js at 48 kHz.
+- [x] Check whether BirdNET's location-and-week model can run in the browser. **Yes:** Geomodel V4.0 runs in the same worker in 6 ms. It scores the sample's North American species 0 for Warsaw, and its top 10 for Warsaw this week are real winter residents.
+- [ ] Write a go/no-go into ADR-002 (proposed thresholds are there)
+
+**Spike C: storage** (`/spikes/#storage`)
+
+- [ ] Check `navigator.storage.persist()` and the quota on iOS (installed and not) and on Android
+- [ ] Confirm the model can be cached for offline use. Desktop: `src/clients/models.ts` caches it after the SHA-256 check; the shell opens offline (end-to-end test).
+
+**Done when:**
+
+- The shell installs to the home screen on a real iPhone and a real Android phone and opens in airplane mode.
+- `pnpm verify` and CI are green.
+- All three spikes have written results, with go/no-go recorded in ADR-002 and ADR-003.
+
+---
+
+## Phase 1 — Foundations: notebook look, languages, storage, species pack
+
+**Goal:** everything the three senses stand on.
+
+### The notebook look
+
+- [ ] `src/ui/tokens.ts`: the brief's palette, type scale and spacing
+- [ ] Darker text variants of sky blue and ochre. Measured against paper: sky blue `#5B7F96` reaches 3.6:1 and ochre `#A8741F` 3.4:1, short of 4.5:1. Moss (5.1:1) and rust (5.2:1) pass.
+- [ ] Unit test: every text/background token pair reaches 4.5:1 on both paper colours
+- [ ] Lightness separation for discovery types. Moss and rust have almost the same relative luminance (0.124 and 0.121), so shift one until all three types are distinct in a greyscale screenshot.
+- [ ] Self-hosted fonts with Cyrillic subsets: Inter and Caveat have them. Fraunces doesn't, so settle ADR-008.
+- [ ] A type specimen page in English and Ukrainian
+- [ ] Drawn primitives:
+  - seeded wobbly frame and button
+  - watercolour wash (SVG filter)
+  - ink line with draw-in
+  - dashed style for "not yet found / uncertain"
+  - graph paper
+- [ ] Icon family as uneven-stroke SVG line drawings: bird, leaf, paw print, notebook, map
+- [ ] `prefers-reduced-motion` switches off draw-ins and page turns
+- [ ] Home screen: three senses, each one tap away
+
+### Languages
+
+- [ ] FormatJS (`react-intl`) with ICU messages; `en` and `uk` catalogues; language switch
+- [ ] Tests for Ukrainian plurals (1 / 2–4 / 5+ / 11–14) and for locale-aware dates
+
+### Storage
+
+- [ ] Dexie schema v1: observations, media blobs, notes; forward-only migrations with tests
+- [ ] Ask for persistent storage; gentle "install to home screen" nudge
+- [ ] Export and import the whole notebook as one file (JSON + media)
+
+### Species pack v1 (winter scope)
+
+- [ ] zod schema, shared by `scripts/build-pack` and the app's loader
+- [ ] `scripts/build-pack` for central Poland, covering:
+  - resident and wintering birds
+  - common trees (with bark and bud descriptions)
+  - mammals and birds that leave tracks
+
+  Each species gets uk/en/Latin names, weekly presence, habitat hints, a sensitivity flag and an illustration with its licence. For birds, the names come from BirdNET's taxonomy (`common_name_uk`) and the weekly presence from the geomodel.
+- [ ] Validation report: missing Ukrainian names, missing licences, species without presence data. All must be zero.
+- [ ] Content hash as the pack version; credits page generated from the pack
+
+**Done when:**
+
+- The home screen renders in English and Ukrainian on both real phones.
+- The contrast test passes.
+- Discovery types are distinct in greyscale.
+- A fixture find survives closing the app, then an export and import into a fresh browser profile.
+- Pack v1 validates with zero gaps.
+
+---
+
+## Phase 2 — Honest identification core
+
+**Goal:** `src/identify/`, a pure TypeScript module that every sense feeds. This is the heart of the project, and the most heavily tested code in the repo.
+
+- [ ] Types: `Identification`, `Candidate`, `Clue`, `Evidence`, `EvidenceRef`, `HelpHint`
+- [ ] Place-and-season prior from the pack:
+  - outside the region → *ruled out*, with the reason available to show
+  - out of season → *unlikely*, down-weighted
+- [ ] Combine: weight ∝ calibrated evidence score × prior; normalise over the candidates plus "something else"
+- [ ] Calibration per identifier (temperature or isotonic scaling). Parameters are fitted by the evaluation script and stored in `src/config/` with the hash of the evaluation set.
+- [ ] Decision rule and "what would help" hints, sketched below
+- [ ] Display rounding: whole percents; candidates under the display floor fold into "something else"
+- [ ] Property tests:
+  - probabilities and "something else" sum to 1
+  - a ruled-out species never appears
+  - every candidate has at least one clue with an evidence reference
+  - below the thresholds the result is `unknown`
+- [ ] Evaluation harness `scripts/eval`: imports `src/identify/` and reports top-1, top-3, calibration error with a reliability plot, how often it answers, and accuracy when it does
+
+```ts
+function decide(scored: Scored[], cfg: DecisionConfig): Identification {
+  const total = sum(scored.map((s) => s.weight)) + cfg.somethingElseWeight;
+  const candidates = scored
+    .map((s) => ({ taxonId: s.taxonId, probability: s.weight / total, clues: s.clues }))
+    .sort((a, b) => b.probability - a.probability)
+    .slice(0, cfg.maxCandidates);
+  const somethingElse = 1 - sum(candidates.map((c) => c.probability));
+
+  const top = candidates[0];
+  if (!top || top.probability < cfg.minTopProbability || somethingElse > cfg.maxSomethingElse) {
+    return { status: 'unknown', whatWouldHelp: hintsFor(scored) };
+  }
+  return { status: 'candidates', candidates, somethingElse };
+}
+```
+
+**Done when:**
+
+- The property tests pass.
+- `scripts/eval` runs on a small fixture set and prints the evaluation table.
+- The thresholds live in config, not in code.
+
+---
+
+## Phase 3 — Field journal and species pages
+
+**Goal:** every find becomes a notebook page, before any sense produces real finds.
+
+- [ ] Species page:
+  - a sketch
+  - the name in the user's language with the Latin name in italic
+  - how to recognise it (looks, song, tracks)
+  - *the clues behind this identification*, linked to the user's own clip or photo
+- [ ] Margin notes in Caveat. Date, time and place are written in automatically. Place is a coarse named area, or a name the user gives it; exact coordinates are kept privately.
+- [ ] Journal: finds in order, with a page-turn transition (View Transitions where supported, a plain fade elsewhere)
+- [ ] The user can confirm or change an identification. Unconfirmed finds keep a dashed outline.
+- [ ] A new species in the collection gets the ink draw-in, plus the haptic tap where supported
+
+**Done when:** a find built from a fixture identification can be saved, given a margin note, reopened and exported, in both languages and in airplane mode. Its page shows the clues together with the evidence they came from.
+
+---
+
+## Phase 4 — Listen: birds with the live spectrogram
+
+**Goal:** the flagship. Hold up the phone, watch the sound drawn on graph paper, and see each bird's song circled and labelled by hand.
+
+- [ ] Capture: AudioWorklet with voice processing off; explicit resampling to 32 kHz; Wake Lock; handling for interruptions. Phase 0 built the first three: `src/listen/capture.ts`, `pcm.worklet.ts` and `resample.ts`, with tests.
+- [ ] Live spectrogram on graph paper: Canvas 2D, scrolling, frequency axis of about 0–12 kHz
+- [ ] 3 s windows with overlap, sent to the BirdNET worker. Detections are aggregated over the session.
+- [ ] Clues measured from the audio: when, frequency band, number of phrases (energy onsets), repetition. They come from measurement, not from the species description.
+- [ ] Annotation: a circle sketched around the detected song with a handwritten label; tapping it opens the candidates and their clues
+- [ ] A list under the spectrogram grows as new species are heard
+- [ ] "A few more seconds of song" when the evidence is thin
+- [ ] Save only the detection's clip to the journal. The whole session is saved only if the user asks.
+- [ ] Model: fetched on first use with a progress bar, checksum verified, then cached for offline use
+- [ ] Playwright end-to-end test: Chromium's fake mic plays a CC-licensed fixture recording, and the expected species appears
+- [ ] Evaluation set of winter birds from xeno-canto (central Europe, licences recorded); calibration fitted; evaluation table filled with and without the prior
+
+**Done when:**
+
+- The end-to-end test passes.
+- The evaluation table has the Listen rows.
+- A session in a Warsaw park, run in airplane mode after the model is cached, is in the progress log with hits and misses.
+
+---
+
+## Phase 5 — Snap: trees from bark and buds
+
+**Goal:** winter trees from bark and buds, honest about needing a signal for the photo model.
+
+- [ ] Capture with framing guidance: one part of the plant; the user picks the organ
+- [ ] Pl@ntNet call (ADR-004). Re-encoding the photo strips EXIF. A clear note says "this photo will be sent to Pl@ntNet".
+- [ ] Buds have no organ type in Pl@ntNet, so test how it does on twigs with `auto` before relying on it
+- [ ] Offline: photos queue and are identified once the phone is back online; the journal page updates; the UI says it is waiting for signal
+- [ ] Results go through `src/identify/`: species absent from the region are ruled out (with the reason shown), and the rest are renormalised and calibrated
+- [ ] Bark-and-bud key: a few questions the user answers by looking (opposite or alternate buds, bud scales, bark smooth, furrowed or peeling). It works offline, and each answer becomes a real clue that updates the ranking.
+- [ ] Quota and error handling (500 a day)
+
+**Done when:**
+
+- A photo taken offline queues, then resolves once online.
+- The key's answers measurably change the ranking.
+- A field test of about 15 common Warsaw trees is in the progress log with hits and misses.
+
+---
+
+## Phase 6 — Tracks in the snow
+
+**Goal:** the detective mode, fully offline, where the measurements are the clues. Prints in snow, mud and sand all work.
+
+- [ ] Capture: photo with a coin or a calibrated hand for scale
+  - The user taps the coin's edge (automatic circle detection can come later).
+  - Coin diameters live in config.
+  - Strong tilt (the coin shows as an ellipse) gets a warning.
+- [ ] Measure with pencil annotations:
+  - length and width lines labelled in cm ("5.5 cm")
+  - tap to count toes
+  - claw marks yes/no
+  - an X-test overlay for the pads
+- [ ] Optional trail photo when the answer is ambiguous: stride, straddle and gait pattern (walk, trot, bound, hop)
+- [ ] `data/tracks/`: a feature table with ranges and citations for about 30 species of central Poland:
+  - wild canids: red fox, raccoon dog, grey wolf
+  - pets and domestic animals: domestic dog, domestic cat
+  - lynx
+  - deer: roe and red deer, plus moose (Kampinos)
+  - wild boar, hare, red squirrel, beaver
+  - mustelids: martens, badger, otter, polecat, stoat
+  - small rodents
+  - common birds: corvids, pigeons, pheasant, mallard, grey heron
+- [ ] Scorer: soft likelihood per feature (inside the range, at its edge, outside it), fed to `src/identify/`
+- [ ] "What would help" picks the measurement that best separates the leading candidates, e.g. "photograph the whole trail"
+- [ ] Tests:
+  - each species' reference print ranks in its top 3
+  - fox/dog and the marten species come back split, not overconfident
+  - measurements outside every range give `unknown`
+  - no scale gives no length clue
+
+**Done when:**
+
+- The tests pass.
+- A field test on real prints (snow or mud) is written into the progress log, misses included.
+- The tracks row of the evaluation table is filled in.
+
+---
+
+## Winter release
+
+- [ ] Airplane-mode walkthrough of Listen, Tracks and the journal on both real phones
+- [ ] Accessibility:
+  - axe through Playwright: zero serious violations
+  - touch-target check: everything at least 44 px
+  - manual VoiceOver and TalkBack pass
+- [ ] Performance budget (numbers set in Phase 0):
+  - first-load size
+  - time to interactive on a mid-range phone
+  - the model loads only when Listen is first opened
+- [ ] Credits page complete; licences audited
+- [ ] Notebook export and import tested across a schema migration
+
+**Done when:** every item above is ticked and logged.
+
+---
+
+# Spring (Mar – May 2027)
+
+## Phase 7 — Spring pack; Listen becomes the main mode
+
+- [ ] Pack v2: spring migrants with arrival weeks ("a bird that only arrives in May is unlikely in December")
+- [ ] Overlapping singers: several circles at once; a session summary
+- [ ] A spring evaluation set; recalibrate; update the evaluation table
+
+**Done when:**
+
+- The spring rows of the evaluation table are filled in.
+- A morning session with several singers is in the log.
+
+## Phase 8 — Snap: leaves and flowers
+
+- [ ] Leaf, flower and fruit organs; framing guidance for each
+- [ ] Pack: common shrubs and wildflowers of central Poland
+- [ ] The key grows leaf and flower questions
+
+**Done when:** a field test of about 20 plants in leaf or flower is in the log.
+
+## Phase 9 — Dawn chorus recorder
+
+- [ ] Sunrise computed on the device; the home screen notes tomorrow's sunrise (no push notifications)
+- [ ] 10 minutes of recording in chunks written to storage, with Wake Lock; the screen must stay on, and the app says so
+- [ ] Batch analysis in a worker afterwards: a timeline of who sang, when and how often, drawn in the notebook style
+
+**Done when:** a real dawn recording produces a timeline that matches a manual listen-through for the dominant species.
+
+## Phase 10 — Collection with empty silhouettes
+
+- [ ] Collection filtered by birds, trees and tracks, with the count "23 of 140 species found around Warsaw" using correct Ukrainian plurals
+- [ ] Empty silhouettes for nearby species not yet found: dashed outlines with a hint from the pack ("sings in May", "near rivers")
+
+**Done when:** the collection works in both languages and offline.
+
+---
+
+# Summer–autumn (Jun – Nov 2027)
+
+## Phase 11 — Insects, butterflies, frogs by sound
+
+- [ ] Spike: how well BirdNET+ V3.0 does on Polish frogs and insects.
+  - It already has 422 amphibian and 329 insect classes, including common toad, common frog, marsh frog, tree frog, field cricket and great green bush-cricket.
+  - Choose another model only if accuracy is poor (that needs an ADR).
+- [ ] Frogs by sound in Listen; butterflies through Snap
+- [ ] Pack v3 with the new groups
+
+## Phase 12 — Mushrooms (species only)
+
+- [ ] **Safety first:**
+  - the fungus schema has no edibility field
+  - `build-pack` fails on edibility words in English and Ukrainian (and Polish if Polish names are added)
+  - a test proves both checks
+
+  This lands *before* the first fungus enters the pack.
+- [ ] Mushroom results name the species only
+
+## Phase 13 — Map of finds
+
+- [ ] Personal atlas on the device. Choose a tile provider that respects the OpenStreetMap tile policy (needs an ADR).
+- [ ] Exact locations of sensitive species, nests and dens appear only on the user's own map, never in anything shared
+
+## Phase 14 — Seasonal quests
+
+- [ ] Calm goals tied to the season ("find 5 kinds of tracks while the snow lasts", "hear the first spring songbirds"). Quests have no streaks, no badges and no nagging.
+
+---
+
+## Not yet scheduled
+
+These are in the brief but not yet on its seasonal roadmap. Move one into a phase when its turn comes.
+
+- **Today's note:** rule-based, from season, sunrise and Open-Meteo weather ("fresh snow last night"). Offline it falls back to a season-only note. It is small enough to slip into the winter release.
+- **What's around this week:** iNaturalist species counts near a coarse location, cached for offline use.
+- **Learn by ear:** a quiz built from the user's own recordings first, then xeno-canto references with their licences.
+- **Citizen science:** optional iNaturalist upload. Needs OAuth; sensitive species get obscured geoprivacy; EXIF rules apply.
+- **Polish names and interface.**
+
+## Ideas for later (from the brief)
+
+More signs (feathers, nests, gnawed cones); one combined answer (the shared identifier makes this natural); shared walks; learn mode.
+
+---
+
+## Evaluation: the honesty table
+
+Fill this with real numbers from `scripts/eval` and field tests. Where an identifier fails matters as much as where it works. **Raw** rows are the model alone; **Stezhka** rows add the place-and-season prior and calibration, which shows what honesty adds.
+
+| Identifier | Evaluation set | Top-1 | Top-3 | Calibration error | Answers given | Accuracy when answering | Where it fails |
+|---|---|---|---|---|---|---|---|
+| BirdNET raw (winter birds) | — | — | — | — | — | — | — |
+| **Stezhka Listen (winter birds)** | — | — | — | — | — | — | — |
+| Pl@ntNet raw (bark and buds) | — | — | — | — | — | — | — |
+| **Stezhka Snap (bark and buds)** | — | — | — | — | — | — | — |
+| **Stezhka Tracks** | — | — | — | — | — | — | — |
+
+---
+
+## Common pitfalls
+
+**Browser voice processing on the mic.** Echo cancellation, noise suppression and auto-gain are on by default and erase birdsong. Turn all three off explicitly.
+
+**Sample-rate mismatch.** Phones run `AudioContext` at 44.1 or 48 kHz, but BirdNET+ wants 32 kHz. Resample with a low-pass (`StreamResampler`), test with a known tone, and flush the tail so a recording's last window isn't lost.
+
+**Raw scores shown as percentages.** BirdNET's sigmoids don't sum to 1, and Pl@ntNet scores aren't calibrated. A percentage on screen has been through the prior, normalisation and calibration.
+
+**Clues copied from the species description.** "Why we think so" becomes fiction. A clue points at evidence from this recording or photo.
+
+**Silent season filtering.** Out of season means *unlikely, and here is why*. Only out of range means *ruled out*.
+
+**iOS storage eviction.** Data of sites that aren't installed can be cleared after days without use. Install to the home screen, request persistence, and keep export working.
+
+**Re-randomised wobble.** Without a seed, every drawn frame shimmers on each re-render.
+
+**Fraunces has no Cyrillic.** Ukrainian headings quietly fall back to a system font unless a Cyrillic fallback is set.
+
+**Ukrainian plurals.** "1 вид, 2 види, 5 видів": string concatenation gets this wrong. Use ICU plural rules.
+
+**A secret in a `VITE_` variable.** It ships in the bundle for anyone to read.
+
+**Tilted track photos.** Scale from a coin is wrong unless the camera is overhead. Detect the ellipse and warn.
+
+**The model on mobile data.** Tens of megabytes on first load is hostile. Load it when Listen first opens, show progress, verify the checksum and cache it.
+
+**A stale app after a deploy.** A service worker serving an old shell confuses everyone. Prompt to update and version the caches.
+
+---
+
+## Tech stack summary
+
+| Layer | Tool | Why |
+|---|---|---|
+| App | Vite + React + TypeScript (strict) | Client-only SPA; fast builds; largest ecosystem |
+| PWA | `vite-plugin-pwa` (Workbox) | Precache the shell, fonts and pack; cache the model at runtime; prompt to update |
+| Audio | Web Audio: `getUserMedia`, AudioWorklet, AnalyserNode | Raw PCM and FFT without a library |
+| Bird ID | BirdNET+ V3.0 + Geomodel V4.0 on ONNX Runtime Web (WebAssembly) in a Web Worker | On the device and offline, already proven in BirdNET Live |
+| Plant ID | Pl@ntNet API | Bark, leaf, flower and fruit organs; free tier of 500 a day |
+| Drawing | SVG (frames, icons, washes via filters) + Canvas 2D (spectrogram) | Platform first; seeded jitter for the wobble |
+| Storage | IndexedDB through Dexie | Versioned schema, migrations, blobs |
+| Data schema | zod | One schema for the pack build and the app loader |
+| i18n | FormatJS (`react-intl`), ICU messages | Ukrainian plural rules; locale-aware dates |
+| Sun | `suncalc` | Sunrise on the device, offline |
+| Tests | Vitest + fast-check; Playwright | Property tests for the identifier; end-to-end tests with a fake mic |
+| Lint and format | ESLint (typescript-eslint, jsx-a11y, import boundaries) + Prettier | Boundaries enforced, accessibility linted |
+| Package manager | pnpm 12 | Fast, strict, lockfile; build scripts need explicit approval |
+| Runtime for scripts | Node 26 | Runs the TypeScript scripts directly, without a build step |
+| Hosting | GitHub Pages, deployed by GitHub Actions | Free static HTTPS that takes the 68 MB model |
+| CI | GitHub Actions | `pnpm verify` and Playwright on every pull request |
+
+---
+
+## Progress log
+
+| Date | What landed | Branch / PR |
+|---|---|---|
+| 2026-12-08 | Product brief, `CLAUDE.md` and this plan written; web stack recommended (ADR-001 proposed) | — |
+| 2026-12-08 | Winter order set back to the brief's: Listen → Snap → Tracks (least data last); Fieldbook mockups linked | — |
+| 2026-12-08 | Phase 0 code: PWA shell with lint, format, unit and end-to-end tests, CI and deploy workflows; streaming 32 kHz resampler; BirdNET+ V3.0 and geomodel worker; checked model cache; three spike pages. The spikes pass on desktop Chromium. Deploy and phone runs are next. | — |
