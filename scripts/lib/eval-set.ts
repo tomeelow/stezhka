@@ -16,6 +16,10 @@ export const evalSet = z.object({
   /** Made-up scores, to test the harness: calibration is never fitted on them */
   synthetic: z.boolean(),
   about: z.string(),
+  /** Where real items came from, under what licence: one per recording or photo */
+  sources: z
+    .array(z.object({ id: z.string(), url: z.url(), licence: z.string(), attribution: z.string() }))
+    .default([]),
   items: z
     .array(
       z.object({

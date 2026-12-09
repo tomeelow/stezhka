@@ -3,7 +3,7 @@ import type { BirdnetRequest, BirdnetResponse } from './birdnet-protocol';
 
 export interface Ready {
   sessionMs: number;
-  geoSessionMs: number;
+  geoSessionMs: number | null;
   backend: string;
 }
 
@@ -26,7 +26,7 @@ export class BirdnetEngine {
   private nextId = 1;
   readonly ready: Promise<Ready>;
 
-  constructor(manifest: ModelManifest, model: ArrayBuffer, geoModel: ArrayBuffer) {
+  constructor(manifest: ModelManifest, model: ArrayBuffer, geoModel: ArrayBuffer | null = null) {
     this.ready = new Promise((resolve, reject) => {
       this.worker.onmessage = (event: MessageEvent<BirdnetResponse>) => {
         const message = event.data;
@@ -46,13 +46,15 @@ export class BirdnetEngine {
       {
         type: 'init',
         model,
-        geoModel,
         input: manifest.birdnet.input,
         output: manifest.birdnet.output,
-        geoInput: manifest.geo.input,
-        geoOutput: manifest.geo.output,
+        geo: geoModel && {
+          model: geoModel,
+          input: manifest.geo.input,
+          output: manifest.geo.output,
+        },
       },
-      [model, geoModel],
+      geoModel ? [model, geoModel] : [model],
     );
   }
 

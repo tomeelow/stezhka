@@ -47,7 +47,49 @@ export const en = {
 
   'clue.seasonUsual': 'Usually here at this time of year',
   'clue.seasonRare': 'Seldom here at this time of year, so less likely',
-  'clue.songBand': 'Song between {lowKhz} and {highKhz} kHz',
+  'clue.songBand': 'Song between {lowKhz, number} and {highKhz, number} kHz',
+  'clue.bestMatch': 'Sounds most like it here',
+  'clue.matchedWindows':
+    '{count, plural, one {Matched in # three-second stretch} other {Matched in # three-second stretches}}',
+  'clue.phrases': '{count, plural, one {# phrase} other {# phrases}} in {seconds, number} s',
+  'clue.repeats': 'Repeats every {seconds, number} s',
+  'hint.moreSong': 'A few more seconds of song',
+  'hint.quieter': 'A quieter moment, away from traffic',
+
+  'listen.modelTitle': 'The bird model',
+  'listen.modelNeeded':
+    'Listen recognises birds on your phone, with no signal needed. It needs a one-time download of {mb, number} MB; after that it works offline.',
+  'listen.download': 'Download the bird model',
+  'listen.downloading': 'Downloading the bird model: {percent, number}%',
+  'listen.loading': 'Waking the bird model…',
+  'listen.failed': 'The bird model could not load: {reason}',
+  'listen.insecure':
+    'Listen needs a secure connection for the microphone: open Stezhka over https, or on this computer’s localhost.',
+  'listen.retry': 'Try again',
+  'listen.start': 'Start listening',
+  'listen.stop': 'Stop',
+  'listen.listening': 'Listening · {elapsed}',
+  'listen.stopped': 'Stopped · {elapsed}',
+  'listen.paused': 'The microphone was interrupted.',
+  'listen.resume': 'Carry on',
+  'listen.micDenied':
+    'Stezhka needs the microphone to listen. Allow it in the browser’s settings, then try again.',
+  'listen.micGone': 'The microphone stopped; perhaps another app took it.',
+  'listen.full':
+    'Stopped after {minutes, plural, one {# minute} other {# minutes}}, so the recording fits on the phone.',
+  'listen.spectrogram': 'Live sound from 0 to 12 kHz, the last 10 seconds',
+  'listen.khz': '{value, number} kHz',
+  'listen.heard': 'Heard so far',
+  'listen.nothingYet': 'Nothing yet. Point the phone towards the song and keep still.',
+  'listen.notSure': 'Something sang; not sure what',
+  'listen.at': 'at {time}',
+  'listen.ruledOut': 'Ruled out, not found around here: {names}',
+  'listen.save': 'Save to the journal',
+  'listen.keepWhole': 'Keep the whole recording ({minutes, number} min), not only this song',
+  'listen.saved': 'Saved to the journal.',
+  'listen.openFind': 'Open its page',
+  'listen.close': 'Close',
+  'listen.credit': 'Birds are recognised on your phone by BirdNET+.',
 
   'home.backup': 'Backup',
 
@@ -95,6 +137,7 @@ export const en = {
   'find.unconfirmed': 'Not confirmed yet',
   'find.confirmed': 'Confirmed',
   'find.new': 'New in your collection!',
+  'find.measured': 'What was measured',
   'find.why': 'Why we think so',
   'find.share': '{percent}%',
   'find.somethingElse': 'Something else',

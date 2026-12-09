@@ -140,3 +140,25 @@ All numbers live in `src/config/identify.ts`. `scripts/eval` reports top-1, top-
 **Alternatives.** Lora (softer, more calligraphic), PT Serif (designed for Cyrillic first, more sober), EB Garamond.
 
 **What would change our mind.** Ukrainian headings that read as a different voice from the English ones on a real phone, or a Fraunces release with Cyrillic.
+
+---
+
+## ADR-009 — Listen: sound events from overlapping windows
+
+**Status:** proposed (2026-12-09)
+
+**Context.** BirdNET+ hears 3 s at a time and scores every class independently. A walk produces a stream of windows, some with one bird, some with several, most with none. The journal wants one page per song, with clues the listener can hear for themselves, and the honesty rule wants one identification per piece of evidence.
+
+**Decision.**
+- **Windows** start every 1.5 s (`src/config/listen.ts`), so every moment is heard twice. One window is in flight at a time; a phone that falls behind skips the oldest waiting windows, never the newest. Stopping hears out the tail.
+- **Events:** consecutive windows where some bird reaches the detection score form one sound event, cut at 15 s. Each event is identified once, from the best score of each bird over its windows (`heardIn`), through `src/identify/`. The evaluation-set builder aggregates a recording the same way.
+- **Clues** are measured from the event's own audio in a worker: the band holding 90% of the energy above the clip's noise floor, the phrases (hysteresis on that energy) and a steady beat. Each candidate adds where it matched best and in how many windows. Every clue points at a span of the saved clip.
+- **Prior:** the pack's weekly presence, as for every sense. The geomodel is not downloaded for Listen (it saves 10 MB); the pack's presence already comes from it.
+- **Saving:** a find keeps its event's clip (1 s either side, 16-bit WAV at 32 kHz); the whole recording only when asked.
+
+**Alternatives.** One find per window (dozens of pages for one robin); one identification per species per session (loses when and where in the recording, and the clip); the geomodel at the phone's exact place (more precise, but a second prior beside the pack's, and coordinates in the loop).
+
+**Known limit.** Two birds singing at once share an event: both appear as candidates of one identification, and the quieter one never leads. Splitting events by species needs per-species onsets, which the 3 s windows can't give.
+
+**What would change our mind.** Field sessions where overlapping singers are the norm (a spring dawn chorus, Phase 9), or phones that can't keep up with a 1.5 s hop.
+

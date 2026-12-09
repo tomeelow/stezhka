@@ -1,6 +1,6 @@
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { blobPath, framePath, random, rulePath } from './wobble';
+import { blobPath, framePath, loopPath, random, rulePath } from './wobble';
 
 const numbers = (path: string) => (path.match(/-?\d+(\.\d+)?/g) ?? []).map(Number);
 
@@ -11,6 +11,7 @@ describe('seeded wobble', () => {
         expect(framePath(seed)).toBe(framePath(seed));
         expect(blobPath(seed)).toBe(blobPath(seed));
         expect(rulePath(seed)).toBe(rulePath(seed));
+        expect(loopPath(seed)).toBe(loopPath(seed));
       }),
     );
   });
@@ -20,10 +21,10 @@ describe('seeded wobble', () => {
     expect(blobPath('wash-bird')).not.toBe(blobPath('wash-plant'));
   });
 
-  it('keeps blobs inside their box', () => {
+  it('keeps blobs and loops inside their box', () => {
     fc.assert(
       fc.property(fc.string(), (seed) => {
-        for (const value of numbers(blobPath(seed))) {
+        for (const value of [...numbers(blobPath(seed)), ...numbers(loopPath(seed))]) {
           expect(value).toBeGreaterThanOrEqual(0);
           expect(value).toBeLessThanOrEqual(100);
         }

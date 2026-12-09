@@ -1,6 +1,7 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { RUNTIME_CACHE } from './src/config/offline.ts';
 import { surface } from './src/ui/tokens.ts';
 
 const PAPER = surface.paper;
@@ -43,7 +44,7 @@ export default defineConfig({
             // ONNX Runtime's WebAssembly: tens of MB, cached on first use rather than on install
             urlPattern: ({ url }) => url.pathname.endsWith('.wasm'),
             handler: 'CacheFirst',
-            options: { cacheName: 'stezhka-wasm' },
+            options: { cacheName: RUNTIME_CACHE },
           },
         ],
       },

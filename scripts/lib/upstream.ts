@@ -38,4 +38,13 @@ export const UPSTREAM = {
     name: 'taxonomy.csv',
     sha256: '7616d9a810e27ea8969f1bc9a205fae0d63c0500640ef0f199ce809a4639e4d2',
   },
+  /**
+   * Great Tit song, XC405033 by Jarek Matusiak, Czosnów near Warsaw, 2018-03-08.
+   * CC BY-NC-SA 4.0. Played into Chromium's fake microphone by e2e/listen.spec.ts.
+   */
+  greatTitSong: {
+    url: 'https://xeno-canto.org/405033/download',
+    name: 'XC405033-great-tit-song.mp3',
+    sha256: 'fa60c5a7f05edc204f2db63a4b0f103f6b264cce85dfef2182c989273afe4b55',
+  },
 } satisfies Record<string, Upstream>;

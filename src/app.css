@@ -634,3 +634,153 @@ button {
     animation: none;
   }
 }
+
+/* Listen */
+.listen-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-m) var(--space-l);
+}
+.drawn-button.primary .frame path {
+  fill: var(--mark-note-wash);
+}
+.model-card p {
+  margin: 0 0 var(--space-m);
+}
+.ink-progress {
+  width: 100%;
+  height: 0.75rem;
+  appearance: none;
+  border: 1.5px solid var(--mark-ink);
+  border-radius: 6px 3px 5px 4px;
+  background: var(--surface-card);
+  overflow: hidden;
+}
+.ink-progress::-webkit-progress-bar {
+  background: var(--surface-card);
+}
+.ink-progress::-webkit-progress-value {
+  background: var(--discovery-bird);
+}
+.ink-progress::-moz-progress-bar {
+  background: var(--discovery-bird);
+}
+.live-sound {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.live-sound .graph-paper {
+  position: relative;
+  height: 14rem;
+  overflow: hidden;
+  border: 1px solid var(--mark-grid-major);
+}
+.spectrogram {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.axis span {
+  position: absolute;
+  left: var(--space-xs);
+  transform: translateY(-50%);
+  padding: 0 var(--space-xs);
+  font-size: var(--size-small);
+  color: var(--text-faded);
+  background: color-mix(in srgb, var(--surface-card) 85%, transparent);
+  pointer-events: none;
+}
+.annotations {
+  position: absolute;
+  inset: 0 auto 0 0;
+  will-change: transform;
+}
+.annotation {
+  position: absolute;
+  min-width: var(--touch-target);
+  min-height: var(--touch-target);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.annotation svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.annotation path {
+  fill: none;
+  stroke: var(--text-bird);
+  stroke-width: 2;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: ink-draw 0.6s ease-out forwards;
+}
+.annotation.growing path {
+  stroke-dasharray: 0.02 0.015;
+  stroke-dashoffset: 0;
+  animation: none;
+}
+.annotation-label {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  white-space: nowrap;
+  color: var(--text-bird);
+  background: color-mix(in srgb, var(--surface-card) 80%, transparent);
+  padding: 0 var(--space-xs);
+}
+.heard-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.heard {
+  width: 100%;
+  min-height: var(--touch-target);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-m);
+  padding: var(--space-xs) 0;
+  border: 0;
+  border-bottom: 1px solid var(--mark-grid);
+  background: none;
+  text-align: start;
+  cursor: pointer;
+}
+.sheet {
+  width: min(36rem, 100vw);
+  max-height: 90dvh;
+  box-sizing: border-box;
+  margin: auto auto 0;
+  padding: var(--space-xl) var(--space-xl) max(var(--space-xl), env(safe-area-inset-bottom));
+  border: 0;
+  border-top: 1.5px solid var(--mark-ink);
+  border-radius: 14px 10px 0 0;
+  background: var(--surface-paper);
+  color: var(--text-ink);
+}
+.sheet[open] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-l);
+}
+.sheet::backdrop {
+  background: color-mix(in srgb, var(--mark-ink) 35%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  .annotation path {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

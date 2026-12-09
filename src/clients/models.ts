@@ -67,6 +67,18 @@ export async function fetchModelFile(
   return { data, fromCache: false, ms: performance.now() - started };
 }
 
+/**
+ * Puts a file the service worker caches at runtime (ONNX Runtime's WebAssembly) into its
+ * cache now. On a first visit the service worker doesn't control the page yet; Chromium
+ * still routes the model worker's fetch through it, but not every browser does, and then
+ * the model would be cached while the runtime that runs it was not.
+ */
+export async function keepForOffline(url: string, cacheName: string): Promise<void> {
+  const cache = await caches.open(cacheName);
+  if (await cache.match(url)) return;
+  await cache.add(url);
+}
+
 export async function fetchLabels(manifest: ModelManifest): Promise<BirdnetLabel[]> {
   const { data } = await fetchModelFile(manifest.birdnet.labels);
   return birdnetLabels.parse(JSON.parse(new TextDecoder().decode(data)));
