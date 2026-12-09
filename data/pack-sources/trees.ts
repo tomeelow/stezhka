@@ -1,4 +1,4 @@
-import type { Habitat, Sketch } from '../../src/pack/schema.ts';
+import type { Habitat, Sketch, TreeKey } from '../../src/pack/schema.ts';
 
 /**
  * Common trees of Warsaw and central Poland, with what to look at in winter. These texts
@@ -352,5 +352,145 @@ export const TREES: Record<string, TreeCuration> = {
       en: 'Rounded green-brown buds; long pale catkins are already hanging in winter.',
       uk: 'Округлі зелено-бурі бруньки; довгі бліді сережки висять уже взимку.',
     },
+  },
+};
+
+/**
+ * Each tree's place in the winter key (src/pack/schema.ts TREE_KEY), as seen on grown
+ * trees: bark lists every state an observer may meet (smooth when young, furrowed or
+ * flaking when old). Compiled by hand from the bark and bud texts above.
+ */
+export const TREE_KEYS: Record<string, TreeKey> = {
+  'Acer negundo': {
+    needles: ['no'],
+    buds: ['opposite'],
+    budScales: ['several'],
+    bark: ['smooth', 'furrowed'],
+  },
+  'Acer platanoides': {
+    needles: ['no'],
+    buds: ['opposite'],
+    budScales: ['several'],
+    bark: ['furrowed'],
+  },
+  'Acer pseudoplatanus': {
+    needles: ['no'],
+    buds: ['opposite'],
+    budScales: ['several'],
+    bark: ['smooth', 'peeling'],
+  },
+  'Aesculus hippocastanum': {
+    needles: ['no'],
+    buds: ['opposite'],
+    budScales: ['several'],
+    bark: ['smooth', 'peeling'],
+  },
+  'Alnus glutinosa': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['furrowed'],
+  },
+  'Betula pendula': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['peeling', 'furrowed'],
+  },
+  'Betula pubescens': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['peeling', 'smooth'],
+  },
+  'Carpinus betulus': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth'],
+  },
+  'Corylus avellana': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth'],
+  },
+  'Fagus sylvatica': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth'],
+  },
+  'Fraxinus excelsior': {
+    needles: ['no'],
+    buds: ['opposite'],
+    budScales: ['several'],
+    bark: ['smooth', 'furrowed'],
+  },
+  'Larix decidua': { needles: ['no'], bark: ['peeling', 'furrowed'] },
+  'Picea abies': { needles: ['yes'], bark: ['peeling'] },
+  'Pinus sylvestris': { needles: ['yes'], bark: ['peeling', 'furrowed'] },
+  'Populus nigra': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['furrowed'],
+  },
+  'Populus tremula': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth'],
+  },
+  'Prunus padus': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth'],
+  },
+  'Prunus serotina': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth', 'peeling'],
+  },
+  'Quercus robur': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['furrowed'],
+  },
+  'Quercus rubra': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth', 'furrowed'],
+  },
+  // Its buds hide under the leaf scar: nothing to count
+  'Robinia pseudoacacia': { needles: ['no'], buds: ['alternate'], bark: ['furrowed'] },
+  'Salix alba': { needles: ['no'], buds: ['alternate'], budScales: ['one'], bark: ['furrowed'] },
+  'Sorbus aucuparia': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['smooth'],
+  },
+  'Tilia cordata': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['furrowed', 'smooth'],
+  },
+  'Tilia platyphyllos': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['furrowed', 'smooth'],
+  },
+  'Ulmus laevis': {
+    needles: ['no'],
+    buds: ['alternate'],
+    budScales: ['several'],
+    bark: ['peeling', 'furrowed'],
   },
 };

@@ -7,7 +7,7 @@ import { Icon } from '../ui/icons';
 
 /**
  * The part of the user's own evidence a clue came from: the span of their clip, their
- * photo, their measurement, or the place-and-season prior.
+ * photo, their measurement, what they saw, or the place-and-season prior.
  */
 export function EvidenceView({
   reference,
@@ -23,6 +23,8 @@ export function EvidenceView({
     return <span className="evidence small faded">{t('evidence.prior')}</span>;
 
   const evidence = find.evidence.find((e) => e.id === reference.evidenceId);
+  if (evidence?.type === 'observation')
+    return <span className="evidence small faded">{t('evidence.observation')}</span>;
   if (evidence?.type === 'measurement') {
     return (
       <span className="evidence small faded">

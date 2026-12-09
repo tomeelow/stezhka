@@ -12,6 +12,11 @@ export interface EvidenceScore {
   taxonId: string;
   /** The identifier's raw score in 0..1; not a probability until calibrated and normalised */
   score: number;
+  /**
+   * How well the user's own observations fit this species, as a likelihood (1 when they
+   * fit or there are none; below 1 for each that doesn't). Applied after calibration.
+   */
+  likelihood?: number;
   clues: Clue[];
 }
 
@@ -47,7 +52,8 @@ export function identify(
     }
     scored.push({
       taxonId: evidence.taxonId,
-      weight: calibrate(evidence.score, input.calibration) * prior.weight,
+      weight:
+        calibrate(evidence.score, input.calibration) * prior.weight * (evidence.likelihood ?? 1),
       clues: [prior.clue, ...evidence.clues],
     });
   }

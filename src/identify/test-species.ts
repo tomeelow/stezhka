@@ -16,5 +16,6 @@ export function testSpecies(id: string, presence: number | number[] = 0.5): Spec
     sensitive: false,
     sketch: 'songbird',
     winter: null,
+    key: null,
   };
 }

@@ -1,5 +1,5 @@
 import { Dexie, type EntityTable, type Transaction } from 'dexie';
-import type { Media, Observation } from './observation';
+import type { Media, Observation, Pending } from './observation';
 
 /**
  * The on-device schema, one entry per version. Migrations are forward-only: a version may
@@ -34,11 +34,21 @@ export const SCHEMA: readonly {
         });
     },
   },
+  {
+    version: 3,
+    stores: {
+      observations: 'id, observedAt, kind, confirmedTaxonId',
+      media: 'id, observationId',
+      // Photos waiting for Pl@ntNet: a new store, so nothing existing changes
+      pending: 'observationId, tryAfter',
+    },
+  },
 ];
 
 export type NotebookDb = Dexie & {
   observations: EntityTable<Observation, 'id'>;
   media: EntityTable<Media, 'id'>;
+  pending: EntityTable<Pending, 'observationId'>;
 };
 
 export function openNotebook(name = 'stezhka-notebook'): NotebookDb {

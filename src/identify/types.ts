@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { en, type MessageKey } from '../i18n/messages/en';
+import { KEY_QUESTIONS, TREE_KEY, type KeyQuestion } from '../pack/schema';
 
 /**
  * The canonical record of an identification, as the plan specifies it. Each type is a zod
@@ -32,6 +33,17 @@ export const evidence = z.discriminatedUnion('type', [
     /** A measurement the user checked (a toe count they confirmed), not only a model's */
     confirmedByUser: z.boolean(),
   }),
+  /** What the user saw and answered in a key ("buds in opposite pairs") */
+  z
+    .object({
+      id: z.string(),
+      type: z.literal('observation'),
+      question: z.enum(KEY_QUESTIONS as [KeyQuestion, ...KeyQuestion[]]),
+      answer: z.string(),
+    })
+    .refine((o) => (TREE_KEY[o.question] as readonly string[]).includes(o.answer), {
+      error: 'Not an answer to that question',
+    }),
 ]);
 export type Evidence = z.infer<typeof evidence>;
 
@@ -47,6 +59,7 @@ export const evidenceRef = z.discriminatedUnion('type', [
   }),
   z.object({ type: z.literal('photo'), evidenceId: z.string() }),
   z.object({ type: z.literal('measurement'), evidenceId: z.string() }),
+  z.object({ type: z.literal('observation'), evidenceId: z.string() }),
   z.object({ type: z.literal('prior'), reason: z.enum(['region', 'season']) }),
 ]);
 export type EvidenceRef = z.infer<typeof evidenceRef>;

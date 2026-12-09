@@ -1,5 +1,5 @@
 {
- "version": "6cb9f1a20b1b",
+ "version": "c266ecf909db",
  "region": {
   "name": {
    "en": "Warsaw and central Poland",
@@ -207,7 +207,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "accipiter-nisus",
@@ -239,7 +240,8 @@
    ],
    "sensitive": false,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "aegithalos-caudatus",
@@ -270,7 +272,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "alauda-arvensis",
@@ -301,7 +304,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "alcedo-atthis",
@@ -331,7 +335,8 @@
    ],
    "sensitive": true,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anas-acuta",
@@ -362,7 +367,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anas-crecca",
@@ -393,7 +399,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anas-platyrhynchos",
@@ -426,7 +433,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anser-albifrons",
@@ -457,7 +465,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anser-anser",
@@ -489,7 +498,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anser-brachyrhynchus",
@@ -520,7 +530,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anser-serrirostris",
@@ -551,7 +562,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "anthus-pratensis",
@@ -582,7 +594,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "ardea-alba",
@@ -615,7 +628,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "ardea-cinerea",
@@ -648,7 +662,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "asio-otus",
@@ -680,7 +695,8 @@
    ],
    "sensitive": true,
    "sketch": "owl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "astur-gentilis",
@@ -710,7 +726,8 @@
    ],
    "sensitive": true,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "aythya-ferina",
@@ -740,7 +757,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "aythya-fuligula",
@@ -770,7 +788,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "aythya-marila",
@@ -800,7 +819,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "bombycilla-garrulus",
@@ -831,7 +851,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "branta-canadensis",
@@ -862,7 +883,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "branta-leucopsis",
@@ -893,7 +915,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "bucephala-clangula",
@@ -923,7 +946,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "buteo-buteo",
@@ -955,7 +979,8 @@
    ],
    "sensitive": false,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "buteo-lagopus",
@@ -986,7 +1011,8 @@
    ],
    "sensitive": false,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "carduelis-carduelis",
@@ -1018,7 +1044,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "certhia-brachydactyla",
@@ -1049,7 +1076,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "certhia-familiaris",
@@ -1079,7 +1107,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "chloris-chloris",
@@ -1110,7 +1139,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "chroicocephalus-ridibundus",
@@ -1141,7 +1171,8 @@
    ],
    "sensitive": false,
    "sketch": "gull",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "ciconia-ciconia",
@@ -1174,7 +1205,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "cinclus-cinclus",
@@ -1204,7 +1236,8 @@
    ],
    "sensitive": true,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "circus-cyaneus",
@@ -1236,7 +1269,8 @@
    ],
    "sensitive": true,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "clangula-hyemalis",
@@ -1266,7 +1300,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "coccothraustes-coccothraustes",
@@ -1297,7 +1332,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "coloeus-monedula",
@@ -1329,7 +1365,8 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "columba-livia",
@@ -1360,7 +1397,8 @@
    ],
    "sensitive": false,
    "sketch": "pigeon",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "columba-oenas",
@@ -1391,7 +1429,8 @@
    ],
    "sensitive": false,
    "sketch": "pigeon",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "columba-palumbus",
@@ -1423,7 +1462,8 @@
    ],
    "sensitive": false,
    "sketch": "pigeon",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "corvus-corax",
@@ -1454,7 +1494,8 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "corvus-cornix",
@@ -1487,7 +1528,8 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "corvus-frugilegus",
@@ -1518,7 +1560,8 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "cyanistes-caeruleus",
@@ -1550,7 +1593,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "cygnus-columbianus",
@@ -1581,7 +1625,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "cygnus-cygnus",
@@ -1612,7 +1657,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "cygnus-olor",
@@ -1644,7 +1690,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "dendrocopos-major",
@@ -1676,7 +1723,8 @@
    ],
    "sensitive": false,
    "sketch": "woodpecker",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "dendrocoptes-medius",
@@ -1707,7 +1755,8 @@
    ],
    "sensitive": false,
    "sketch": "woodpecker",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "dryobates-minor",
@@ -1738,7 +1787,8 @@
    ],
    "sensitive": false,
    "sketch": "woodpecker",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "dryocopus-martius",
@@ -1768,7 +1818,8 @@
    ],
    "sensitive": true,
    "sketch": "woodpecker",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "emberiza-calandra",
@@ -1799,7 +1850,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "emberiza-citrinella",
@@ -1830,7 +1882,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "erithacus-rubecula",
@@ -1861,7 +1914,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "falco-peregrinus",
@@ -1893,7 +1947,8 @@
    ],
    "sensitive": true,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "falco-tinnunculus",
@@ -1925,7 +1980,8 @@
    ],
    "sensitive": false,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "fringilla-coelebs",
@@ -1956,7 +2012,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "fringilla-montifringilla",
@@ -1987,7 +2044,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "fulica-atra",
@@ -2018,7 +2076,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "galerida-cristata",
@@ -2049,7 +2108,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "gallinago-gallinago",
@@ -2080,7 +2140,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "gallinula-chloropus",
@@ -2112,7 +2173,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "garrulus-glandarius",
@@ -2143,7 +2205,8 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "gavia-arctica",
@@ -2173,7 +2236,8 @@
    ],
    "sensitive": true,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "grus-grus",
@@ -2206,7 +2270,8 @@
    ],
    "sensitive": true,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "haliaeetus-albicilla",
@@ -2238,7 +2303,8 @@
    ],
    "sensitive": true,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "lanius-excubitor",
@@ -2269,7 +2335,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "larus-argentatus",
@@ -2300,7 +2367,8 @@
    ],
    "sensitive": false,
    "sketch": "gull",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "larus-cachinnans",
@@ -2331,7 +2399,8 @@
    ],
    "sensitive": false,
    "sketch": "gull",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "larus-canus",
@@ -2363,7 +2432,8 @@
    ],
    "sensitive": false,
    "sketch": "gull",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "larus-marinus",
@@ -2393,7 +2463,8 @@
    ],
    "sensitive": false,
    "sketch": "gull",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "linaria-cannabina",
@@ -2424,7 +2495,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "linaria-flavirostris",
@@ -2455,7 +2527,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "lophophanes-cristatus",
@@ -2485,7 +2558,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "loxia-curvirostra",
@@ -2515,7 +2589,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mareca-penelope",
@@ -2546,7 +2621,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mareca-strepera",
@@ -2577,7 +2653,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "melanitta-fusca",
@@ -2607,7 +2684,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mergellus-albellus",
@@ -2637,7 +2715,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mergus-merganser",
@@ -2667,7 +2746,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mergus-serrator",
@@ -2697,7 +2777,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "milvus-milvus",
@@ -2728,7 +2809,8 @@
    ],
    "sensitive": true,
    "sketch": "raptor",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "motacilla-alba",
@@ -2760,7 +2842,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "nannus-troglodytes",
@@ -2791,7 +2874,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "panurus-biarmicus",
@@ -2821,7 +2905,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "parus-major",
@@ -2853,7 +2938,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "passer-domesticus",
@@ -2883,7 +2969,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "passer-montanus",
@@ -2915,7 +3002,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "perdix-perdix",
@@ -2947,7 +3035,8 @@
    ],
    "sensitive": false,
    "sketch": "gamebird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "periparus-ater",
@@ -2977,7 +3066,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "phalacrocorax-carbo",
@@ -3007,7 +3097,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "phasianus-colchicus",
@@ -3040,7 +3131,8 @@
    ],
    "sensitive": false,
    "sketch": "gamebird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "pica-pica",
@@ -3073,7 +3165,8 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "picus-viridis",
@@ -3105,7 +3198,8 @@
    ],
    "sensitive": false,
    "sketch": "woodpecker",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "plectrophenax-nivalis",
@@ -3136,7 +3230,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "pluvialis-apricaria",
@@ -3167,7 +3262,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "podiceps-cristatus",
@@ -3197,7 +3293,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "poecile-montanus",
@@ -3228,7 +3325,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "poecile-palustris",
@@ -3259,7 +3357,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "pyrrhula-pyrrhula",
@@ -3290,7 +3389,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "rallus-aquaticus",
@@ -3320,7 +3420,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "regulus-regulus",
@@ -3351,7 +3452,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "schoeniclus-schoeniclus",
@@ -3382,7 +3484,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "sitta-europaea",
@@ -3413,7 +3516,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "spatula-clypeata",
@@ -3444,7 +3548,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "spinus-spinus",
@@ -3475,7 +3580,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "streptopelia-decaocto",
@@ -3506,7 +3612,8 @@
    ],
    "sensitive": false,
    "sketch": "pigeon",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "strix-aluco",
@@ -3537,7 +3644,8 @@
    ],
    "sensitive": true,
    "sketch": "owl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "sturnus-vulgaris",
@@ -3569,7 +3677,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "tachybaptus-ruficollis",
@@ -3600,7 +3709,8 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "turdus-iliacus",
@@ -3631,7 +3741,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "turdus-merula",
@@ -3663,7 +3774,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "turdus-pilaris",
@@ -3695,7 +3807,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "turdus-viscivorus",
@@ -3726,7 +3839,8 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "vanellus-vanellus",
@@ -3758,7 +3872,8 @@
    ],
    "sensitive": false,
    "sketch": "wader",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "alces-alces",
@@ -3789,7 +3904,8 @@
    ],
    "sensitive": false,
    "sketch": "deer",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "canis-familiaris",
@@ -3821,7 +3937,8 @@
    ],
    "sensitive": false,
    "sketch": "canid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "canis-lupus",
@@ -3851,7 +3968,8 @@
    ],
    "sensitive": true,
    "sketch": "canid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "capreolus-capreolus",
@@ -3883,7 +4001,8 @@
    ],
    "sensitive": false,
    "sketch": "deer",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "castor-fiber",
@@ -3914,7 +4033,8 @@
    ],
    "sensitive": true,
    "sketch": "beaver",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "cervus-elaphus",
@@ -3944,7 +4064,8 @@
    ],
    "sensitive": false,
    "sketch": "deer",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "dama-dama",
@@ -3975,7 +4096,8 @@
    ],
    "sensitive": false,
    "sketch": "deer",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "erinaceus-roumanicus",
@@ -4007,7 +4129,8 @@
    ],
    "sensitive": false,
    "sketch": "hedgehog",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "felis-catus",
@@ -4039,7 +4162,8 @@
    ],
    "sensitive": false,
    "sketch": "felid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "lepus-europaeus",
@@ -4070,7 +4194,8 @@
    ],
    "sensitive": false,
    "sketch": "hare",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "lutra-lutra",
@@ -4100,7 +4225,8 @@
    ],
    "sensitive": true,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "lynx-lynx",
@@ -4130,7 +4256,8 @@
    ],
    "sensitive": true,
    "sketch": "felid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "martes-foina",
@@ -4162,7 +4289,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "martes-martes",
@@ -4192,7 +4320,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "meles-meles",
@@ -4223,7 +4352,8 @@
    ],
    "sensitive": true,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mustela-erminea",
@@ -4254,7 +4384,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mustela-nivalis",
@@ -4285,7 +4416,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "mustela-putorius",
@@ -4317,7 +4449,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "neogale-vison",
@@ -4348,7 +4481,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "nyctereutes-procyonoides",
@@ -4380,7 +4514,8 @@
    ],
    "sensitive": false,
    "sketch": "canid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "oryctolagus-cuniculus",
@@ -4411,7 +4546,8 @@
    ],
    "sensitive": false,
    "sketch": "hare",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "procyon-lotor",
@@ -4443,7 +4579,8 @@
    ],
    "sensitive": false,
    "sketch": "mustelid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "rattus-norvegicus",
@@ -4474,7 +4611,8 @@
    ],
    "sensitive": false,
    "sketch": "rodent",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "sciurus-vulgaris",
@@ -4506,7 +4644,8 @@
    ],
    "sensitive": false,
    "sketch": "squirrel",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "sus-scrofa",
@@ -4538,7 +4677,8 @@
    ],
    "sensitive": false,
    "sketch": "boar",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "vulpes-vulpes",
@@ -4571,7 +4711,8 @@
    ],
    "sensitive": false,
    "sketch": "canid",
-   "winter": null
+   "winter": null,
+   "key": null
   },
   {
    "id": "acer-negundo",
@@ -4612,6 +4753,21 @@
      "en": "Opposite, small and white-downy on green or purple, often bloomy twigs.",
      "uk": "Супротивні, дрібні, біло-опушені, на зелених або фіолетових, часто з восковим нальотом гілочках."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth",
+     "furrowed"
+    ]
    }
   },
   {
@@ -4653,6 +4809,20 @@
      "en": "Opposite pairs, reddish; a snapped twig bleeds milky sap.",
      "uk": "Супротивні пари, червонуваті; зламана гілочка виділяє молочний сік."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "furrowed"
+    ]
    }
   },
   {
@@ -4694,6 +4864,21 @@
      "en": "Opposite pairs, plump and green with dark-edged scales.",
      "uk": "Супротивні пари, пухкі, зелені, з темною облямівкою лусок."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth",
+     "peeling"
+    ]
    }
   },
   {
@@ -4734,6 +4919,21 @@
      "en": "Large, dark red-brown and very sticky, above horseshoe-shaped leaf scars.",
      "uk": "Великі, темно-червоно-бурі, дуже липкі, над підковоподібними листковими рубцями."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth",
+     "peeling"
+    ]
    }
   },
   {
@@ -4775,6 +4975,20 @@
      "en": "Purple and stalked; last year’s small woody cones and this year’s catkins hang together.",
      "uk": "Фіолетові, на ніжках; торішні дерев’янисті шишечки й нові сережки висять разом."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "furrowed"
+    ]
    }
   },
   {
@@ -4816,6 +5030,21 @@
      "en": "Small, pointed and slightly sticky on thin, drooping twigs dotted with warts.",
      "uk": "Дрібні, загострені, трохи липкі, на тонких звислих гілочках з бородавочками."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "peeling",
+     "furrowed"
+    ]
    }
   },
   {
@@ -4856,6 +5085,21 @@
      "en": "Small and pointed on twigs that are downy, not warty, and grow upwards.",
      "uk": "Дрібні, загострені, на опушених, а не бородавчастих гілочках, що ростуть угору."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "peeling",
+     "smooth"
+    ]
    }
   },
   {
@@ -4896,6 +5140,20 @@
      "en": "Small, pointed and pressed against the twig.",
      "uk": "Дрібні, загострені, притиснуті до гілочки."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth"
+    ]
    }
   },
   {
@@ -4936,6 +5194,20 @@
      "en": "Rounded green-brown buds; long pale catkins are already hanging in winter.",
      "uk": "Округлі зелено-бурі бруньки; довгі бліді сережки висять уже взимку."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth"
+    ]
    }
   },
   {
@@ -4976,6 +5248,20 @@
      "en": "Long, thin and cigar-shaped, sticking out from the twig.",
      "uk": "Довгі, тонкі, веретеноподібні, відстовбурчені від гілочки."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth"
+    ]
    }
   },
   {
@@ -5017,6 +5303,21 @@
      "en": "Black, velvety and opposite on stout grey twigs: the easiest winter bud to name.",
      "uk": "Чорні, оксамитові, супротивні, на товстих сірих гілочках — найлегша зимова брунька."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth",
+     "furrowed"
+    ]
    }
   },
   {
@@ -5057,6 +5358,15 @@
      "en": "A bare conifer in winter: knobbly short shoots and small upright cones on the twigs.",
      "uk": "Взимку хвойне дерево без хвої: горбкуваті вкорочені пагони й дрібні шишки вгору."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "bark": [
+     "peeling",
+     "furrowed"
+    ]
    }
   },
   {
@@ -5097,6 +5407,14 @@
      "en": "Single short, square-sectioned needles on little pegs; long cones hang down.",
      "uk": "Поодинокі короткі чотиригранні хвоїнки на горбочках; довгі шишки звисають донизу."
     }
+   },
+   "key": {
+    "needles": [
+     "yes"
+    ],
+    "bark": [
+     "peeling"
+    ]
    }
   },
   {
@@ -5137,6 +5455,15 @@
      "en": "Resinous buds; blue-green needles in pairs, a few centimetres long.",
      "uk": "Смолисті бруньки; синьо-зелена хвоя по дві, завдовжки кілька сантиметрів."
     }
+   },
+   "key": {
+    "needles": [
+     "yes"
+    ],
+    "bark": [
+     "peeling",
+     "furrowed"
+    ]
    }
   },
   {
@@ -5178,6 +5505,20 @@
      "en": "Long, pointed and sticky with a balsam smell.",
      "uk": "Довгі, загострені, липкі, з бальзамічним запахом."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "furrowed"
+    ]
    }
   },
   {
@@ -5218,6 +5559,20 @@
      "en": "Pointed, brown and slightly sticky, pressed to the twig.",
      "uk": "Загострені, бурі, трохи липкі, притиснуті до гілочки."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth"
+    ]
    }
   },
   {
@@ -5259,6 +5614,20 @@
      "en": "Long, pointed, brown buds pressed to the twig.",
      "uk": "Довгі, загострені, бурі бруньки, притиснуті до гілочки."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth"
+    ]
    }
   },
   {
@@ -5298,6 +5667,21 @@
      "en": "Small, shiny and reddish-brown; the twig smells of bitter almond.",
      "uk": "Дрібні, блискучі, червонувато-бурі; гілочка пахне гірким мигдалем."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth",
+     "peeling"
+    ]
    }
   },
   {
@@ -5338,6 +5722,20 @@
      "en": "Rounded, brown and clustered at the twig tips; dry leaves often hang on all winter.",
      "uk": "Округлі, бурі, скупчені на кінцях гілочок; сухе листя часто висить усю зиму."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "furrowed"
+    ]
    }
   },
   {
@@ -5378,6 +5776,21 @@
      "en": "Pointed, reddish-brown and clustered at the twig tips.",
      "uk": "Загострені, червонувато-бурі, скупчені на кінцях гілочок."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth",
+     "furrowed"
+    ]
    }
   },
   {
@@ -5419,6 +5832,17 @@
      "en": "Hidden under the leaf scar, flanked by a pair of sharp thorns.",
      "uk": "Сховані під листковим рубцем, обабіч — пара гострих колючок."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "bark": [
+     "furrowed"
+    ]
    }
   },
   {
@@ -5460,6 +5884,20 @@
      "en": "Each bud under a single cap-like scale, pressed to long, flexible twigs.",
      "uk": "Кожна брунька під однією лускою-ковпачком, притиснута до довгих гнучких гілок."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "one"
+    ],
+    "bark": [
+     "furrowed"
+    ]
    }
   },
   {
@@ -5501,6 +5939,20 @@
      "en": "Dark purple and woolly with white hairs; berries may hang on into winter.",
      "uk": "Темно-фіолетові, вкриті білими волосками; ягоди можуть висіти й узимку."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "smooth"
+    ]
    }
   },
   {
@@ -5542,6 +5994,21 @@
      "en": "Rounded, red and shiny, with two visible scales, on zigzag twigs.",
      "uk": "Округлі, червоні, блискучі, з двома помітними лусками, на зигзагоподібних гілочках."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "furrowed",
+     "smooth"
+    ]
    }
   },
   {
@@ -5582,6 +6049,21 @@
      "en": "Red and rounded like small-leaved lime, but on hairy twigs.",
      "uk": "Червоні й округлі, як у липи серцелистої, але на опушених гілочках."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "furrowed",
+     "smooth"
+    ]
    }
   },
   {
@@ -5623,6 +6105,21 @@
      "en": "Pointed, cone-shaped, brown with paler-edged scales, on zigzag twigs.",
      "uk": "Загострені, конусоподібні, бурі, з блідішою облямівкою лусок, на зигзагоподібних гілочках."
     }
+   },
+   "key": {
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "budScales": [
+     "several"
+    ],
+    "bark": [
+     "peeling",
+     "furrowed"
+    ]
    }
   }
  ]

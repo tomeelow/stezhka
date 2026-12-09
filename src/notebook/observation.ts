@@ -50,3 +50,14 @@ export function leadingTaxonId(find: Observation): string | null {
     ? (find.identification.candidates[0]?.taxonId ?? null)
     : null;
 }
+
+/**
+ * A photo waiting for an identifier that needs the network (Pl@ntNet). It lives on this
+ * device only: a backup carries the find, with the answer it had when it was exported.
+ */
+export interface Pending {
+  observationId: string;
+  status: 'waiting' | 'asking' | 'offline' | 'noKey' | 'badKey' | 'forbidden' | 'quota' | 'server';
+  /** Epoch ms: not asked again before this (after a quota or server error) */
+  tryAfter: number;
+}
