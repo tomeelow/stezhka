@@ -1,11 +1,15 @@
 import { IntlProvider } from 'react-intl';
+import { notebook } from '../notebook/db';
+import { saveFind } from '../notebook/finds';
+import { fixtureFind } from '../notebook/fixtures';
+import { PACK } from '../pack/pack';
 import { catalogues, intlTag, LOCALES, type Locale } from '../i18n/locale';
 import { useT } from '../i18n/useT';
 import { DrawnButton, Frame, GraphPaper, InkLine, Wash } from '../ui/draw/Drawn';
 import { Icon, ICON_NAMES } from '../ui/icons';
 import { SKETCHES } from '../pack/schema';
 import { SketchImage } from '../pack/SketchImage';
-import { href } from './route';
+import { findHref, href } from './route';
 import { SENSES } from './Home';
 
 // Latin names are data, not interface text: the same in every language.
@@ -20,6 +24,7 @@ export function Specimen() {
         ← {t('nav.back')}
       </a>
       <h1>{t('specimen.title')}</h1>
+      <SampleFind />
       {LOCALES.map((locale) => (
         <IntlProvider key={locale} locale={intlTag[locale]} messages={catalogues[locale]}>
           <SpecimenSheet locale={locale} />
@@ -83,5 +88,24 @@ function SpecimenSheet({ locale }: { locale: Locale }) {
         ))}
       </div>
     </section>
+  );
+}
+
+/** Saves the fixture great tit as a new find, so the journal can be tried before any sense */
+function SampleFind() {
+  const t = useT();
+  const add = async () => {
+    const { observation, media } = fixtureFind(crypto.randomUUID());
+    await saveFind(
+      notebook,
+      { ...observation, observedAt: new Date().toISOString(), packVersion: PACK.version },
+      [media],
+    );
+    location.hash = findHref(observation.id);
+  };
+  return (
+    <DrawnButton seed="add-sample" onClick={() => void add()}>
+      {t('specimen.addSample')}
+    </DrawnButton>
   );
 }

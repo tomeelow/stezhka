@@ -17,14 +17,14 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 3 (field journal and species pages). Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 4 (Listen). Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
 | 0 | Setup and risk spikes | Winter | in progress |
 | 1 | Foundations: notebook look, languages, storage, species pack | Winter | in progress |
 | 2 | Honest identification core | Winter | done |
-| 3 | Field journal and species pages | Winter | todo |
+| 3 | Field journal and species pages | Winter | in progress |
 | 4 | Listen: birds with the live spectrogram | Winter | todo |
 | 5 | Snap: trees from bark and buds | Winter | todo |
 | 6 | Tracks in the snow | Winter | todo |
@@ -344,15 +344,17 @@ function decide(scored: Scored[], cfg: DecisionConfig): Identification {
 
 **Goal:** every find becomes a notebook page, before any sense produces real finds.
 
-- [ ] Species page:
+- [x] Species page (`#/find/<id>`):
   - a sketch
   - the name in the user's language with the Latin name in italic
-  - how to recognise it (looks, song, tracks)
-  - *the clues behind this identification*, linked to the user's own clip or photo
-- [ ] Margin notes in Caveat. Date, time and place are written in automatically. Place is a coarse named area, or a name the user gives it; exact coordinates are kept privately.
-- [ ] Journal: finds in order, with a page-turn transition (View Transitions where supported, a plain fade elsewhere)
-- [ ] The user can confirm or change an identification. Unconfirmed finds keep a dashed outline.
-- [ ] A new species in the collection gets the ink draw-in, plus the haptic tap where supported
+  - how to recognise it (looks, song, tracks), set apart under "From the field guide, not from your find". Trees show their bark and buds; every species shows where to look and its months from the pack. **Open:** written descriptions for birds and mammals need a licensed source.
+  - *the clues behind this identification*, each beside its evidence: a button that plays the clip's span, the photo, the measurement, or "place and season"
+- [x] Margin notes in Caveat. Date, time and place are written in automatically. Place is a coarse named area, or a name the user gives it; exact coordinates are kept privately. Without a name the diary writes the 0.1° grid cell (`src/config/place.ts`); naming happens on the device, since a place-name lookup would send the location away. Schema v2 adds `placeName`, with a tested migration.
+- [x] Journal (`#/journal`): finds in order, with a page-turn transition (View Transitions where supported, a plain fade elsewhere)
+- [x] The user can confirm or change an identification (the candidates first, then every pack species the sense can find, searchable). Unconfirmed finds keep a dashed outline.
+- [x] A new species in the collection (the species of every confirmed find) gets the ink draw-in, plus the haptic tap where supported
+
+Until a sense saves real finds, the type specimen page adds a sample find from the test fixture.
 
 **Done when:** a find built from a fixture identification can be saved, given a margin note, reopened and exported, in both languages and in airplane mode. Its page shows the clues together with the evidence they came from.
 
@@ -625,3 +627,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-09 | Storage: Dexie schema v1 with forward-only migrations, persistent storage and install nudge, whole-notebook export and import (a fixture find survives closing and moves to a fresh profile in Chromium) | `feat/notebook-storage` |
 | 2026-12-09 | Species pack v1: 115 birds, 26 mammals, 26 trees with names from BirdNET's taxonomy and Wikidata, geomodel presence, habitats, sensitivity, group sketches; zero gaps; generated credits page | `feat/species-pack` |
 | 2026-12-09 | Identification core: place-and-season prior, temperature calibration, decision rule with "I don't know", whole-percent display, property tests; `pnpm eval` prints the honesty table on a synthetic fixture set and refuses to calibrate on it (ADR-007 accepted) | `feat/identify-core` |
+| 2026-12-09 | Field journal: find pages with clues beside their evidence, margin note and place name, confirm or change, journal with page turns, new-species ink and tap. Done when holds in Chromium end-to-end (offline, both languages, export); real-phone check pending. Bird and mammal descriptions wait for a licensed source | `feat/field-journal` |

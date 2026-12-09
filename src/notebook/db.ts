@@ -18,6 +18,22 @@ export const SCHEMA: readonly {
       media: 'id, observationId',
     },
   },
+  {
+    version: 2,
+    stores: {
+      observations: 'id, observedAt, kind, confirmedTaxonId',
+      media: 'id, observationId',
+    },
+    // Finds saved before place names existed get none
+    upgrade: async (tx) => {
+      await tx
+        .table('observations')
+        .toCollection()
+        .modify((find: Record<string, unknown>) => {
+          find.placeName ??= null;
+        });
+    },
+  },
 ];
 
 export type NotebookDb = Dexie & {
