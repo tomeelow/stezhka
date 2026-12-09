@@ -45,6 +45,8 @@ export const en = {
   'kind.plant': 'Plants and trees',
   'kind.track': 'Tracks and animals',
 
+  'clue.seasonUsual': 'Usually here at this time of year',
+  'clue.seasonRare': 'Seldom here at this time of year, so less likely',
   'clue.songBand': 'Song between {lowKhz} and {highKhz} kHz',
 
   'home.backup': 'Backup',

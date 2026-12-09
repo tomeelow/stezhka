@@ -47,6 +47,8 @@ export const uk: Catalogue = {
   'kind.plant': 'Рослини й дерева',
   'kind.track': 'Сліди й тварини',
 
+  'clue.seasonUsual': 'Зазвичай тут у цю пору року',
+  'clue.seasonRare': 'Рідко буває тут у цю пору року, тож менш імовірно',
   'clue.songBand': 'Спів між {lowKhz} і {highKhz} кГц',
 
   'home.backup': 'Резервна копія',

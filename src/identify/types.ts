@@ -4,9 +4,6 @@ import { en, type MessageKey } from '../i18n/messages/en';
 /**
  * The canonical record of an identification, as the plan specifies it. Each type is a zod
  * schema first, because the notebook import checks every record it reads with these.
- *
- * Evidence, EvidenceRef and HelpHint are first drafts: Phase 2 may refine them, which is
- * free until the first sense saves real finds.
  */
 
 const messageKey = z.enum(Object.keys(en) as [MessageKey, ...MessageKey[]]);
