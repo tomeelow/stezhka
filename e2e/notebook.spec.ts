@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 test.use({ locale: 'en-GB' });
 
-const PAGES = ['/', '/#/listen', '/#/snap', '/#/tracks', '/#/specimen'];
+const PAGES = ['/', '/#/listen', '/#/snap', '/#/tracks', '/#/backup', '/#/specimen'];
 
 async function smallTargets(page: Page): Promise<string[]> {
   return page.evaluate(() =>

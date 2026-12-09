@@ -5,6 +5,8 @@ import { useT } from '../i18n/useT';
 import { Frame, InkLine, Wash } from '../ui/draw/Drawn';
 import { Icon, type IconName } from '../ui/icons';
 import type { DiscoveryKind } from '../ui/tokens';
+import { InstallNudge } from './InstallNudge';
+import { RecentFinds } from './RecentFinds';
 import { href } from './route';
 
 export const SENSES = [
@@ -29,6 +31,8 @@ export function Home() {
         <h1>{t('home.title')}</h1>
       </header>
 
+      <InstallNudge />
+
       <nav aria-label={t('home.senses')}>
         <ul className="senses">
           {SENSES.map(({ route, kind, icon }) => (
@@ -52,12 +56,16 @@ export function Home() {
       <section className="section" aria-labelledby="recent">
         <h2 id="recent">{t('home.recent')}</h2>
         <InkLine seed="home-recent" />
-        <p className="faded">{t('home.empty')}</p>
+        <RecentFinds />
       </section>
 
       <footer className="page-foot">
         <LanguageSwitch />
         <span>
+          <a className="text-link small" href={href('backup')}>
+            {t('home.backup')}
+          </a>
+          {' · '}
           <a className="text-link small" href={href('specimen')}>
             {t('nav.specimen')}
           </a>

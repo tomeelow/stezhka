@@ -80,7 +80,7 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 
 **Decision.** Records go in IndexedDB through Dexie, with media as blobs. The app asks for persistent storage. Export and import of the whole notebook is the backup. There are no accounts.
 
-**Evidence so far.** Desktop Chromium: a 1 MiB blob round-trips through IndexedDB (end-to-end test). Phones:
+**Evidence so far.** Desktop Chromium: a 1 MiB blob round-trips through IndexedDB (end-to-end test). Playwright's WebKit can't store Blobs in IndexedDB: its contexts behave like private browsing, as Safari's private mode does. Import reports that as a storage failure and writes nothing. The phone runs below decide whether real Safari keeps media as Blobs; if not, store media as ArrayBuffers instead. Phones:
 
 | Device | Browser | Installed | `persist()` granted | Quota | Blob round trip | Model still cached next day |
 |---|---|---|---|---|---|---|
