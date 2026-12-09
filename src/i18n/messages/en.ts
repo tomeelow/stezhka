@@ -45,6 +45,36 @@ export const en = {
   'kind.plant': 'Plants and trees',
   'kind.track': 'Tracks and animals',
 
+  'clue.songBand': 'Song between {lowKhz} and {highKhz} kHz',
+
+  'home.backup': 'Backup',
+
+  'find.unknown': 'Not sure yet',
+  'find.how.bird': 'heard',
+  'find.how.plant': 'photo',
+  'find.how.track': 'tracks',
+
+  'install.note': 'Add Stezhka to your home screen, so your phone keeps this notebook safe.',
+  'install.ios': 'In Safari, tap Share, then “Add to Home Screen”.',
+  'install.button': 'Install',
+  'install.dismiss': 'Not now',
+
+  'backup.title': 'Keep your notebook safe',
+  'backup.intro':
+    'Your notebook lives only on this phone. A backup file is the only copy anywhere else: save one now and then, somewhere you trust.',
+  'backup.count': '{count, plural, one {# find in this notebook} other {# finds in this notebook}}',
+  'backup.persisted': 'This browser has promised to keep the notebook.',
+  'backup.notPersisted': 'This browser may clear the notebook when space runs low.',
+  'backup.persist': 'Ask to keep it',
+  'backup.export': 'Save a backup file',
+  'backup.import': 'Restore from a backup file',
+  'backup.imported': '{count, plural, one {Restored # find.} other {Restored # finds.}}',
+  'backup.kept':
+    '{count, plural, one {# find was already here and was kept as it is.} other {# finds were already here and were kept as they are.}}',
+  'backup.storageFailed':
+    'This browser couldn’t store the notebook (in private browsing it can’t). Nothing was changed.',
+  'backup.notANotebook': 'That file isn’t a Stezhka backup, or it is damaged. Nothing was changed.',
+
   'language.label': 'Language',
   'language.en': 'English',
   'language.uk': 'Українська',

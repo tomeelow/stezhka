@@ -261,9 +261,13 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 
 ### Storage
 
-- [ ] Dexie schema v1: observations, media blobs, notes; forward-only migrations with tests
-- [ ] Ask for persistent storage; gentle "install to home screen" nudge
-- [ ] Export and import the whole notebook as one file (JSON + media)
+- [x] Dexie schema v1: observations, media blobs, notes; forward-only migrations with tests
+  - The margin note is the observation's `note` field, so v1 has two stores. A test fails if a version drops a store or skips a number.
+  - `src/identify/types.ts` holds the plan's `Identification`, `Candidate` and `Clue` as zod schemas, with first drafts of `Evidence`, `EvidenceRef` and `HelpHint` for Phase 2 to settle.
+- [x] Ask for persistent storage; gentle "install to home screen" nudge
+  - Asked automatically in the installed app, after a restore, and from the Backup page. The nudge shows Chromium's install prompt, or Share → Add to Home Screen on iOS, until dismissed.
+- [x] Export and import the whole notebook as one file (JSON + media)
+  - Media inline as base64. Import validates every record, never overwrites or deletes a find already in the notebook, and writes nothing if anything fails.
 
 ### Species pack v1 (winter scope)
 
@@ -611,3 +615,4 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | 2026-12-08 | Phase 0 code: PWA shell with lint, format, unit and end-to-end tests, CI and deploy workflows; streaming 32 kHz resampler; BirdNET+ V3.0 and geomodel worker; checked model cache; three spike pages. The spikes pass on desktop Chromium. Deploy and phone runs are next. | — |
 | 2026-12-09 | Languages: `react-intl` with `en` and `uk` catalogues, a language switch, tested Ukrainian plurals and diary dates in the capture time zone | `feat/i18n` |
 | 2026-12-09 | Notebook look: tokens with contrast and lightness tests, self-hosted fonts (ADR-008: Literata), seeded drawn primitives, icon family, type specimen, home screen with the three senses | `feat/notebook-look` |
+| 2026-12-09 | Storage: Dexie schema v1 with forward-only migrations, persistent storage and install nudge, whole-notebook export and import (a fixture find survives closing and moves to a fresh profile in Chromium) | `feat/notebook-storage` |
