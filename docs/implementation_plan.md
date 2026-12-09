@@ -17,12 +17,12 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 0. The code is done and verified on desktop; it waits on the first deploy and on the real-phone spike runs.
+**Current focus:** Phase 1 (foundations), while Phase 0 waits on the real-phone spike runs. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
 | 0 | Setup and risk spikes | Winter | in progress |
-| 1 | Foundations: notebook look, languages, storage, species pack | Winter | todo |
+| 1 | Foundations: notebook look, languages, storage, species pack | Winter | in progress |
 | 2 | Honest identification core | Winter | todo |
 | 3 | Field journal and species pages | Winter | todo |
 | 4 | Listen: birds with the live spectrogram | Winter | todo |
@@ -253,8 +253,10 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 
 ### Languages
 
-- [ ] FormatJS (`react-intl`) with ICU messages; `en` and `uk` catalogues; language switch
-- [ ] Tests for Ukrainian plurals (1 / 2–4 / 5+ / 11–14) and for locale-aware dates
+- [x] FormatJS (`react-intl`) with ICU messages; `en` and `uk` catalogues; language switch
+  - `uk` must have every `en` key (compiler); a test checks both parse, take the same arguments and cover every plural category.
+- [x] Tests for Ukrainian plurals (1 / 2–4 / 5+ / 11–14) and for locale-aware dates
+  - Dates and times are written in the capture time zone, on a 24-hour clock, with `en-GB` forms ("7 December").
 
 ### Storage
 
@@ -606,3 +608,4 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | 2026-12-08 | Product brief, `CLAUDE.md` and this plan written; web stack recommended (ADR-001 proposed) | — |
 | 2026-12-08 | Winter order set back to the brief's: Listen → Snap → Tracks (least data last); Fieldbook mockups linked | — |
 | 2026-12-08 | Phase 0 code: PWA shell with lint, format, unit and end-to-end tests, CI and deploy workflows; streaming 32 kHz resampler; BirdNET+ V3.0 and geomodel worker; checked model cache; three spike pages. The spikes pass on desktop Chromium. Deploy and phone runs are next. | — |
+| 2026-12-09 | Languages: `react-intl` with `en` and `uk` catalogues, a language switch, tested Ukrainian plurals and diary dates in the capture time zone | `feat/i18n` |
