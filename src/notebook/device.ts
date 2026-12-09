@@ -68,3 +68,11 @@ export function nudgeDismissed(): boolean {
 export function dismissNudge(): void {
   localStorage.setItem(NUDGE_KEY, '1');
 }
+
+/**
+ * The app's only haptic: one light tap when a new species joins the collection, where the
+ * browser can vibrate (iOS Safari can't).
+ */
+export function lightTap(): void {
+  if ('vibrate' in navigator) navigator.vibrate(12);
+}

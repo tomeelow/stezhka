@@ -57,6 +57,9 @@ export function Home() {
         <h2 id="recent">{t('home.recent')}</h2>
         <InkLine seed="home-recent" />
         <RecentFinds />
+        <a className="text-link small" href={href('journal')}>
+          {t('home.journal')} →
+        </a>
       </section>
 
       <footer className="page-foot">

@@ -297,17 +297,31 @@ button {
   padding: 0;
   list-style: none;
 }
+.finds {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+}
 .find {
   display: flex;
   align-items: center;
   gap: var(--space-m);
-  padding: var(--space-s) 0;
+  padding: var(--space-m) var(--space-l);
+  text-decoration: none;
+}
+.find-when {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-align: end;
 }
 .find-name {
   flex: 1;
   display: flex;
   flex-direction: column;
   color: var(--text-ink);
+}
+.find-name > :first-child {
   font-weight: 600;
 }
 .today {
@@ -401,4 +415,222 @@ button {
   display: flex;
   flex-direction: column;
   gap: var(--space-m);
+}
+
+/* A find's page */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-s);
+}
+.new-species {
+  align-self: flex-start;
+  display: flex;
+  flex-direction: column;
+  color: var(--text-ink);
+  font-size: calc(var(--size-hand) * 1.2);
+  font-weight: 700;
+}
+.find-sketch {
+  margin: 0;
+  min-height: 10rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.candidates,
+.clues,
+.hints,
+.choices {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.candidates {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-l);
+}
+.candidate {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  color: var(--text-ink);
+}
+.candidate-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-m);
+}
+.candidate-name {
+  font-weight: 600;
+}
+.leading .candidate-name {
+  font-family: var(--font-heading);
+  font-size: var(--size-h3);
+}
+:lang(uk) .leading .candidate-name {
+  font-family: var(--font-heading-cyrillic);
+}
+.share {
+  height: 0.5rem;
+  border: 1px solid var(--mark-rule);
+  border-radius: 2px;
+}
+.candidate:not(.leading) .share {
+  border-style: dashed;
+}
+.share > span {
+  display: block;
+  height: 100%;
+  background: currentColor;
+  opacity: 0.55;
+}
+.clues {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  padding-left: var(--space-m);
+  border-left: 2px solid var(--mark-rule);
+}
+.clues > li,
+.evidence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs) var(--space-s);
+}
+.evidence-photo {
+  max-width: 100%;
+  max-height: 14rem;
+  border: 1px solid var(--mark-rule);
+}
+.hints {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.margin-input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: var(--touch-target);
+  padding: var(--space-xs) 0;
+  border: 0;
+  border-bottom: 1.5px dashed var(--mark-rule);
+  background: transparent;
+  color: var(--text-ink);
+  font-family: var(--font-hand);
+  font-size: var(--size-hand);
+  line-height: 1.3;
+  resize: vertical;
+}
+.margin-input:focus-visible {
+  outline-offset: 2px;
+}
+.chooser {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.chooser input {
+  box-sizing: border-box;
+  min-height: var(--touch-target);
+  padding: 0 var(--space-m);
+  border: 1.5px solid var(--mark-ink);
+  border-radius: 2px;
+  background: var(--surface-card);
+  color: var(--text-ink);
+  font: inherit;
+}
+.choice {
+  width: 100%;
+  min-height: var(--touch-target);
+  padding: var(--space-xs) 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-m);
+  border: 0;
+  border-bottom: 1px solid var(--mark-grid);
+  background: none;
+  text-align: start;
+  cursor: pointer;
+}
+.guide {
+  gap: var(--space-s);
+}
+.guide-facts {
+  margin: 0;
+}
+.guide-facts dt {
+  font-weight: 600;
+}
+.guide-facts dd {
+  margin: 0 0 var(--space-s);
+}
+.season {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+.season-bars {
+  height: 4rem;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 3px;
+}
+.season-month {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: stretch;
+  gap: 2px;
+}
+.season-bar {
+  min-height: 2px;
+  background: currentColor;
+  opacity: 0.5;
+}
+.season-letter {
+  font-size: var(--size-small);
+  text-align: center;
+  color: var(--text-faded);
+}
+
+/* Turning pages: a View Transition where there is one, a fade elsewhere */
+::view-transition-old(root) {
+  animation: 220ms ease-in both page-out;
+}
+::view-transition-new(root) {
+  animation: 320ms ease-out both page-in;
+}
+@keyframes page-out {
+  to {
+    opacity: 0;
+    transform: translateX(-6%) rotateY(8deg);
+  }
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateX(6%);
+  }
+}
+@supports not (view-transition-name: none) {
+  .page {
+    animation: 200ms ease-out page-fade;
+  }
+}
+@keyframes page-fade {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page {
+    animation: none;
+  }
 }

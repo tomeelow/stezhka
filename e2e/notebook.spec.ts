@@ -1,21 +1,18 @@
-import { expect, test, type Page } from '@playwright/test';
+import { expect, test } from '@playwright/test';
+import { smallTargets } from './targets';
 
 test.use({ locale: 'en-GB' });
 
-const PAGES = ['/', '/#/listen', '/#/snap', '/#/tracks', '/#/backup', '/#/credits', '/#/specimen'];
-
-async function smallTargets(page: Page): Promise<string[]> {
-  return page.evaluate(() =>
-    [...document.querySelectorAll<HTMLElement>('a, button, input, select, [role="button"]')]
-      .filter((element) => element.offsetParent !== null)
-      .map((element) => ({ element, box: element.getBoundingClientRect() }))
-      .filter(({ box }) => box.width < 44 || box.height < 44)
-      .map(
-        ({ element, box }) =>
-          `${element.getAttribute('aria-label') ?? element.textContent.trim()} ${String(Math.round(box.width))}×${String(Math.round(box.height))}`,
-      ),
-  );
-}
+const PAGES = [
+  '/',
+  '/#/listen',
+  '/#/snap',
+  '/#/tracks',
+  '/#/journal',
+  '/#/backup',
+  '/#/credits',
+  '/#/specimen',
+];
 
 for (const path of PAGES) {
   test(`touch targets on ${path} are at least 44×44`, async ({ page }) => {

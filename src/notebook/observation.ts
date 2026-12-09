@@ -18,6 +18,11 @@ export const observation = z.object({
       accuracyM: z.number().nonnegative(),
     })
     .nullable(),
+  /**
+   * What the user calls the place ("the pond in Pole Mokotowskie"). Backups from before the
+   * field existed read as null.
+   */
+  placeName: z.string().nullable().default(null),
   evidence: z.array(evidence),
   identification,
   /** What the user settled on, if anything */

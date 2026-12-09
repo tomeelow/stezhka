@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { Backup } from './app/Backup';
 import { Credits } from './app/Credits';
+import { FindPage } from './app/FindPage';
+import { Journal } from './app/Journal';
 import { Home, SENSES } from './app/Home';
 import { useRoute } from './app/route';
 import { SensePage } from './app/SensePage';
@@ -15,15 +17,19 @@ export function App() {
     // Installed apps are granted persistence without a prompt; elsewhere, ask on Backup
     if (isInstalled()) void requestPersistence();
   }, []);
-  const sense = SENSES.find((candidate) => candidate.route === route);
+  const sense = SENSES.find((candidate) => candidate.route === route.page);
   return (
     <>
       <InkDefs />
-      {route === 'specimen' ? (
+      {route.page === 'find' ? (
+        <FindPage key={route.id} id={route.id} />
+      ) : route.page === 'journal' ? (
+        <Journal />
+      ) : route.page === 'specimen' ? (
         <Specimen />
-      ) : route === 'backup' ? (
+      ) : route.page === 'backup' ? (
         <Backup />
-      ) : route === 'credits' ? (
+      ) : route.page === 'credits' ? (
         <Credits />
       ) : sense ? (
         <SensePage sense={sense} />

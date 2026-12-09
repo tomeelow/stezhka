@@ -2,7 +2,10 @@
 import type { BackupFile } from './backup';
 import type { Media, Observation } from './observation';
 
-/** A heard great tit with a clip, as Listen will save one. For tests only. */
+/**
+ * A heard great tit with a clip, as Listen will save one: for tests, and for the sample find
+ * the type specimen page can add before any sense saves real ones.
+ */
 export function fixtureFind(id = 'find-1'): { observation: Observation; media: Media } {
   const mediaId = `${id}-clip`;
   return {
@@ -12,6 +15,7 @@ export function fixtureFind(id = 'find-1'): { observation: Observation; media: M
       observedAt: '2026-12-07T08:12:00.000Z',
       timeZone: 'Europe/Warsaw',
       place: { lat: 52.2129, lon: 20.9871, accuracyM: 12 },
+      placeName: null,
       evidence: [{ id: `${id}-ev`, type: 'clip', mediaId, durationS: 9 }],
       identification: {
         status: 'candidates',
