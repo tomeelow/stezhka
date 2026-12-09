@@ -7,8 +7,19 @@ const webManifest = z.object({
   icons: z.array(z.object({ sizes: z.string(), purpose: z.string().optional() })),
 });
 
+test.use({ locale: 'en-GB' });
+
 test('opens the shell', async ({ page }) => {
   await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Stezhka' })).toBeVisible();
+});
+
+test('switches to Ukrainian and remembers it', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Українська' }).click();
+  await expect(page.getByRole('heading', { name: 'Стежка' })).toBeVisible();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
+  await page.reload();
   await expect(page.getByRole('heading', { name: 'Стежка' })).toBeVisible();
 });
 
@@ -31,7 +42,7 @@ test('opens offline after the first visit', async ({ page, context, browserName 
   await context.setOffline(true);
 
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Стежка' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Stezhka' })).toBeVisible();
   await page.goto('/spikes/');
   await expect(page.getByRole('heading', { name: 'Phase 0 spikes' })).toBeVisible();
 });
