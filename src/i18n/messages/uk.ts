@@ -49,7 +49,50 @@ export const uk: Catalogue = {
 
   'clue.seasonUsual': 'Зазвичай тут у цю пору року',
   'clue.seasonRare': 'Рідко буває тут у цю пору року, тож менш імовірно',
-  'clue.songBand': 'Спів між {lowKhz} і {highKhz} кГц',
+  'clue.songBand': 'Спів між {lowKhz, number} і {highKhz, number} кГц',
+  'clue.bestMatch': 'Найбільше схоже ось тут',
+  'clue.matchedWindows':
+    '{count, plural, one {Збіг у # трисекундному відрізку} few {Збіг у # трисекундних відрізках} many {Збіг у # трисекундних відрізках} other {Збіг у # трисекундного відрізка}}',
+  'clue.phrases':
+    '{count, plural, one {# фраза} few {# фрази} many {# фраз} other {# фрази}} за {seconds, number} с',
+  'clue.repeats': 'Повторюється кожні {seconds, number} с',
+  'hint.moreSong': 'Ще кілька секунд співу',
+  'hint.quieter': 'Тихіша хвилина, подалі від дороги',
+
+  'listen.modelTitle': 'Модель птахів',
+  'listen.modelNeeded':
+    'Стежка впізнає птахів просто на телефоні, без зв’язку. Для цього модель треба один раз завантажити ({mb, number} МБ); далі все працює офлайн.',
+  'listen.download': 'Завантажити модель птахів',
+  'listen.downloading': 'Завантажую модель птахів: {percent, number}%',
+  'listen.loading': 'Модель птахів прокидається…',
+  'listen.failed': 'Модель птахів не завантажилася: {reason}',
+  'listen.insecure':
+    'Щоб слухати, мікрофону потрібне захищене з’єднання: відкрийте Стежку через https або на localhost цього комп’ютера.',
+  'listen.retry': 'Спробувати ще',
+  'listen.start': 'Слухати',
+  'listen.stop': 'Зупинити',
+  'listen.listening': 'Слухаю · {elapsed}',
+  'listen.stopped': 'Зупинено · {elapsed}',
+  'listen.paused': 'Мікрофон перервали.',
+  'listen.resume': 'Продовжити',
+  'listen.micDenied':
+    'Щоб слухати, Стежці потрібен мікрофон. Дозвольте його в налаштуваннях браузера й спробуйте ще.',
+  'listen.micGone': 'Мікрофон зупинився; можливо, його забрав інший застосунок.',
+  'listen.full':
+    'Зупинено через {minutes, plural, one {# хвилину} few {# хвилини} many {# хвилин} other {# хвилини}}, щоб запис помістився на телефоні.',
+  'listen.spectrogram': 'Живий звук від 0 до 12 кГц, останні 10 секунд',
+  'listen.khz': '{value, number} кГц',
+  'listen.heard': 'Почуто',
+  'listen.nothingYet': 'Поки нічого. Спрямуйте телефон до співу й завмріть.',
+  'listen.notSure': 'Щось співало; не знаю, що саме',
+  'listen.at': 'о {time}',
+  'listen.ruledOut': 'Виключено, бо тут не трапляються: {names}',
+  'listen.save': 'Зберегти в щоденник',
+  'listen.keepWhole': 'Зберегти весь запис ({minutes, number} хв), а не лише цей спів',
+  'listen.saved': 'Збережено в щоденник.',
+  'listen.openFind': 'Відкрити сторінку',
+  'listen.close': 'Закрити',
+  'listen.credit': 'Птахів упізнає BirdNET+ просто на вашому телефоні.',
 
   'home.backup': 'Резервна копія',
 
@@ -100,6 +143,7 @@ export const uk: Catalogue = {
   'find.unconfirmed': 'Ще не підтверджено',
   'find.confirmed': 'Підтверджено',
   'find.new': 'Нове у вашій колекції!',
+  'find.measured': 'Що виміряно',
   'find.why': 'Чому ми так думаємо',
   'find.share': '{percent}%',
   'find.somethingElse': 'Щось інше',

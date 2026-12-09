@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 4 (Listen). Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 4 (Listen) waits on the xeno-canto evaluation and a field session; Phase 5 (Snap) is next. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -25,7 +25,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 | 1 | Foundations: notebook look, languages, storage, species pack | Winter | in progress |
 | 2 | Honest identification core | Winter | done |
 | 3 | Field journal and species pages | Winter | in progress |
-| 4 | Listen: birds with the live spectrogram | Winter | todo |
+| 4 | Listen: birds with the live spectrogram | Winter | in progress |
 | 5 | Snap: trees from bark and buds | Winter | todo |
 | 6 | Tracks in the snow | Winter | todo |
 | W | Winter release | Winter | todo |
@@ -169,6 +169,7 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 | 006 | Tracks: a measurement-driven scoring key over a hand-built feature table, not an image classifier. There is no open dataset of central-European tracks, and the measurements double as the clues. | proposed |
 | 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | accepted; thresholds provisional |
 | 008 | Heading font for Cyrillic: Literata for Ukrainian headings, beside Fraunces | accepted |
+| 009 | Listen: overlapping windows grouped into sound events, one identification per event, clues measured from the event's audio, the pack (not the geomodel) as the live prior | proposed |
 
 ---
 
@@ -364,17 +365,17 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 
 **Goal:** the flagship. Hold up the phone, watch the sound drawn on graph paper, and see each bird's song circled and labelled by hand.
 
-- [ ] Capture: AudioWorklet with voice processing off; explicit resampling to 32 kHz; Wake Lock; handling for interruptions. Phase 0 built the first three: `src/listen/capture.ts`, `pcm.worklet.ts` and `resample.ts`, with tests.
-- [ ] Live spectrogram on graph paper: Canvas 2D, scrolling, frequency axis of about 0–12 kHz
-- [ ] 3 s windows with overlap, sent to the BirdNET worker. Detections are aggregated over the session.
-- [ ] Clues measured from the audio: when, frequency band, number of phrases (energy onsets), repetition. They come from measurement, not from the species description.
-- [ ] Annotation: a circle sketched around the detected song with a handwritten label; tapping it opens the candidates and their clues
-- [ ] A list under the spectrogram grows as new species are heard
-- [ ] "A few more seconds of song" when the evidence is thin
-- [ ] Save only the detection's clip to the journal. The whole session is saved only if the user asks.
-- [ ] Model: fetched on first use with a progress bar, checksum verified, then cached for offline use
-- [ ] Playwright end-to-end test: Chromium's fake mic plays a CC-licensed fixture recording, and the expected species appears
-- [ ] Evaluation set of winter birds from xeno-canto (central Europe, licences recorded); calibration fitted; evaluation table filled with and without the prior
+- [x] Capture: AudioWorklet with voice processing off; explicit resampling to 32 kHz; Wake Lock; handling for interruptions. `src/listen/session.ts` holds the screen awake (re-taken when the page shows again), pauses with a "carry on" button when the audio context is interrupted, stops cleanly when the track ends, and stops itself after 10 minutes so the recording fits in memory. Real-phone check pending.
+- [x] Live spectrogram on graph paper: Canvas 2D, scrolling, frequency axis of about 0–12 kHz. Ink on a transparent canvas over the graph paper, scrolled by the recording's own clock so annotations stay on their song.
+- [x] 3 s windows with overlap, sent to the BirdNET worker. Detections are aggregated over the session. Windows start every 1.5 s, one in flight at a time; a phone that falls behind skips the oldest waiting windows (counted in the log), and stopping hears out the tail. Windows with birdsong group into sound events of at most 15 s (`src/listen/events.ts`, ADR-009).
+- [x] Clues measured from the audio: when, frequency band, number of phrases (energy onsets), repetition. They come from measurement, not from the species description. `src/listen/measure.ts`, in a worker: the band holding 90% of the song's energy, phrases by hysteresis on the band's energy, a steady beat when there are 3+ evenly spaced phrases; plus, per candidate, where it matched best and in how many windows. Clues shared by every candidate show once, as "What was measured".
+- [x] Annotation: a circle sketched around the detected song with a handwritten label; tapping it opens the candidates and their clues. Seeded loop, dashed while the song goes on, inked in when it ends.
+- [x] A list under the spectrogram grows as new species are heard
+- [x] "A few more seconds of song" when the evidence is thin (and "a quieter moment" when nothing could be measured)
+- [x] Save only the detection's clip to the journal. The whole session is saved only if the user asks. The clip is the event with 1 s either side, as 16-bit WAV; "Keep the whole recording" saves the session instead, with the clues pointing into it.
+- [x] Model: fetched on first use with a progress bar, checksum verified, then cached for offline use. Only the audio model (69 MB): the live prior comes from the pack. ONNX Runtime's WebAssembly is put into the service worker's cache when the model loads.
+- [x] Playwright end-to-end test: Chromium's fake mic plays a CC-licensed fixture recording, and the expected species appears. `e2e/listen.spec.ts` plays XC405033 (Great Tit, CC BY-NC-SA, fetched and SHA-pinned by `pnpm fetch-fixtures`, not committed), checks the circle, the list, the clues and the save; a second test hears it again offline after one online visit.
+- [ ] Evaluation set of winter birds from xeno-canto (central Europe, licences recorded); calibration fitted; evaluation table filled with and without the prior. `pnpm eval-set:listen` builds `data/eval/listen-winter.json` (5 recordings for each of the 40 commonest winter birds, no ND licences, scored exactly as Listen scores an event) and `pnpm eval` now prints a "without the prior" row. Waits on `XENO_CANTO_API_KEY` in `.env`.
 
 **Done when:**
 
@@ -627,4 +628,5 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-09 | Storage: Dexie schema v1 with forward-only migrations, persistent storage and install nudge, whole-notebook export and import (a fixture find survives closing and moves to a fresh profile in Chromium) | `feat/notebook-storage` |
 | 2026-12-09 | Species pack v1: 115 birds, 26 mammals, 26 trees with names from BirdNET's taxonomy and Wikidata, geomodel presence, habitats, sensitivity, group sketches; zero gaps; generated credits page | `feat/species-pack` |
 | 2026-12-09 | Identification core: place-and-season prior, temperature calibration, decision rule with "I don't know", whole-percent display, property tests; `pnpm eval` prints the honesty table on a synthetic fixture set and refuses to calibrate on it (ADR-007 accepted) | `feat/identify-core` |
+| 2026-12-09 | Listen: live spectrogram on graph paper, overlapping windows into sound events, clues measured from the song (band, phrases, beat, where it matched), sketched annotations, a growing list, a sheet with the clues and save (clip or whole recording); model on first use with progress; wake lock and interruptions. End-to-end test hears a Great Tit through Chromium's fake mic, online and offline. Evaluation waits on the xeno-canto key; field session pending | `feat/listen` |
 | 2026-12-09 | Field journal: find pages with clues beside their evidence, margin note and place name, confirm or change, journal with page turns, new-species ink and tap. Done when holds in Chromium end-to-end (offline, both languages, export); real-phone check pending. Bird and mammal descriptions wait for a licensed source | `feat/field-journal` |

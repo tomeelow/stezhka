@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { RAW_AUDIO, startCapture, type Capture } from '../listen/capture';
 import { StreamResampler } from '../listen/resample';
-import { drawSpectrogramColumn } from '../listen/spectrogram';
+import { SpectrogramPainter } from '../listen/spectrogram';
 import { environment, round } from './environment';
 import { Report } from './Report';
 
@@ -84,12 +84,10 @@ export function MicSpike() {
         wakeLock,
       });
 
-      const spectrum = new Float32Array(c.analyser.frequencyBinCount);
-      const context2d = canvas.current?.getContext('2d') ?? null;
+      const painter = canvas.current ? new SpectrogramPainter(canvas.current) : null;
       let raf = 0;
       const draw = () => {
-        c.analyser.getFloatFrequencyData(spectrum);
-        if (context2d) drawSpectrogramColumn(context2d, spectrum, c.context.sampleRate);
+        painter?.draw(c.analyser, c.context.currentTime);
         frames++;
         raf = requestAnimationFrame(draw);
       };

@@ -42,13 +42,17 @@ async function handle(request: BirdnetRequest): Promise<void> {
       audio = { session, input: request.input, output: request.output };
       const sessionMs = performance.now() - started;
 
+      if (!request.geo) {
+        reply({ type: 'ready', sessionMs, geoSessionMs: null, backend: 'wasm' });
+        return;
+      }
       started = performance.now();
-      const geoSession = await ort.InferenceSession.create(new Uint8Array(request.geoModel), {
+      const geoSession = await ort.InferenceSession.create(new Uint8Array(request.geo.model), {
         executionProviders: ['wasm'],
         // Turns the INT8 weights into float once, at load, instead of on every run
         extra: { session: { disable_quant_qdq: '1' } },
       });
-      geo = { session: geoSession, input: request.geoInput, output: request.geoOutput };
+      geo = { session: geoSession, input: request.geo.input, output: request.geo.output };
       reply({
         type: 'ready',
         sessionMs,

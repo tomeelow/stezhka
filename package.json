@@ -23,7 +23,9 @@
     "fetch-names": "node scripts/fetch-names.ts",
     "test-notebook": "node scripts/test-notebook.ts",
     "phone": "pnpm build && pnpm test-notebook && node scripts/phone.ts",
-    "eval": "node scripts/eval.ts"
+    "eval": "node scripts/eval.ts",
+    "fetch-fixtures": "node scripts/fetch-fixtures.ts",
+    "eval-set:listen": "node --env-file-if-exists=.env scripts/build-eval-listen.ts"
   },
   "dependencies": {
     "@fontsource-variable/caveat": "5.3.1",

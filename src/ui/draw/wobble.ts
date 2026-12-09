@@ -86,3 +86,29 @@ export function rulePath(seed: string): string {
   const at = (x: number): Point => [x, 3 + (next() - 0.5) * 2.4];
   return `M${coords(at(0.5))} C${coords(at(25), at(50), at(66))} S${coords(at(90), at(99.5))}`;
 }
+
+/**
+ * A loop sketched around something, as a hand circles a note: an ellipse in the 100×100
+ * box whose radius wanders, drawn a little past where it began.
+ */
+export function loopPath(seed: string, points = 14, overshoot = 0.12): string {
+  const next = random(seed);
+  const turn = next() * Math.PI * 2;
+  const steps = Math.round(points * (1 + overshoot));
+  const at = (i: number): Point => {
+    const angle = turn + (i / points) * Math.PI * 2;
+    // Spirals slightly inwards, so the overshoot doesn't retrace the start
+    const shrink = 1 - (0.06 * i) / steps;
+    const radius = (0.9 + next() * 0.1) * shrink;
+    return [clamp(50 + Math.cos(angle) * 48 * radius), clamp(50 + Math.sin(angle) * 46 * radius)];
+  };
+  const vertices = Array.from({ length: steps + 1 }, (_, i) => at(i));
+  const segments = vertices.slice(1).map((p, i) => {
+    const [p0, p1] = [vertices[i - 1] ?? vertices[i] ?? p, vertices[i] ?? p];
+    const p3 = vertices[i + 2] ?? p;
+    const c1: Point = [clamp(p1[0] + (p[0] - p0[0]) / 6), clamp(p1[1] + (p[1] - p0[1]) / 6)];
+    const c2: Point = [clamp(p[0] - (p3[0] - p1[0]) / 6), clamp(p[1] - (p3[1] - p1[1]) / 6)];
+    return `C${coords(c1, c2, p)}`;
+  });
+  return `M${coords(vertices[0] ?? [50, 50])} ${segments.join(' ')}`;
+}

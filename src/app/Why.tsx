@@ -1,6 +1,7 @@
 import { useLocale } from '../i18n/I18nProvider';
 import { useT } from '../i18n/useT';
 import { wholePercents } from '../identify/decide';
+import type { Candidate, Clue } from '../identify/types';
 import type { Media, Observation } from '../notebook/observation';
 import { speciesById, speciesName } from '../pack/pack';
 import { EvidenceView } from './EvidenceView';
@@ -33,9 +34,23 @@ export function Why({ find, media }: { find: Observation; media: readonly Media[
   }
 
   const percents = wholePercents(identification);
+  const shared = sharedClues(identification.candidates);
   return (
     <section className="section" aria-labelledby="why">
       <h2 id="why">{t('find.why')}</h2>
+      {shared.size === 0 ? null : (
+        <>
+          <h3>{t('find.measured')}</h3>
+          <ul className="clues">
+            {[...shared.values()].map((clue, j) => (
+              <li key={j}>
+                <span>{t(clue.message, clue.values)}</span>
+                <EvidenceView reference={clue.evidence} find={find} media={media} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
       <ol className="candidates">
         {identification.candidates.map((candidate, i) => {
           const species = speciesById(candidate.taxonId);
@@ -52,12 +67,14 @@ export function Why({ find, media }: { find: Observation; media: readonly Media[
                 <span style={{ width: `${String(percent)}%` }} />
               </span>
               <ul className="clues">
-                {candidate.clues.map((clue, j) => (
-                  <li key={j}>
-                    <span>{t(clue.message, clue.values)}</span>
-                    <EvidenceView reference={clue.evidence} find={find} media={media} />
-                  </li>
-                ))}
+                {candidate.clues
+                  .filter((clue) => !shared.has(clueKey(clue)))
+                  .map((clue, j) => (
+                    <li key={j}>
+                      <span>{t(clue.message, clue.values)}</span>
+                      <EvidenceView reference={clue.evidence} find={find} media={media} />
+                    </li>
+                  ))}
               </ul>
             </li>
           );
@@ -71,4 +88,22 @@ export function Why({ find, media }: { find: Observation; media: readonly Media[
       </ol>
     </section>
   );
+}
+
+const clueKey = (clue: Clue) => JSON.stringify([clue.message, clue.values, clue.evidence]);
+
+/**
+ * What was measured in the evidence itself, the same for every candidate (a song's band,
+ * its phrases): shown once, above the candidates, instead of under each.
+ */
+function sharedClues(candidates: readonly Candidate[]): Map<string, Clue> {
+  const [first, ...rest] = candidates;
+  if (!first || rest.length === 0) return new Map();
+  const shared = new Map<string, Clue>();
+  for (const clue of first.clues) {
+    if (clue.evidence.type === 'prior') continue;
+    const key = clueKey(clue);
+    if (rest.every((c) => c.clues.some((other) => clueKey(other) === key))) shared.set(key, clue);
+  }
+  return shared;
 }

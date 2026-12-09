@@ -69,7 +69,17 @@ const fitted: Calibration = {
   evalSet: { name: set.name, sha256: setHash },
 };
 
-function stezhka(item: EvalSet['items'][number], calibration: Calibration): Identification {
+/** Every species the identifier names counts as here and in season: what the prior adds */
+const noPrior = (id: string) => {
+  const any = pack.species[0];
+  return any ? { ...any, id, presence: any.presence.map(() => 1) } : null;
+};
+
+function stezhka(
+  item: EvalSet['items'][number],
+  calibration: Calibration,
+  lookup = speciesById,
+): Identification {
   return identify(
     {
       scores: item.scores.map((s) => ({ ...s, clues: [] })),
@@ -78,7 +88,7 @@ function stezhka(item: EvalSet['items'][number], calibration: Calibration): Iden
       calibration,
       whatWouldHelp: [],
     },
-    speciesById,
+    lookup,
     { prior: PRIOR, decision: DECISION },
   ).identification;
 }
@@ -89,6 +99,7 @@ const rawReport = report(outcomes(raw));
 const configured: Calibration = CALIBRATION[set.identifier];
 const configuredReport = report(outcomes((item) => stezhka(item, configured)));
 const fittedReport = report(outcomes((item) => stezhka(item, fitted)));
+const noPriorReport = report(outcomes((item) => stezhka(item, fitted, noPrior)));
 
 // --- Output --------------------------------------------------------------------------------
 
@@ -115,6 +126,7 @@ console.log(
 console.log(
   row(`Stezhka ${set.identifier}, fitted (T=${fitted.temperature.toFixed(2)})`, fittedReport),
 );
+console.log(row(`Stezhka ${set.identifier}, fitted, without the prior`, noPriorReport));
 
 console.log('\nReliability, fitted: confidence of the top answer against how often it was right');
 for (const bin of fittedReport.reliability) {

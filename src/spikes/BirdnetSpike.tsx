@@ -77,7 +77,7 @@ export function BirdnetSpike() {
       geoFetchMs: Math.round(geoModel.ms),
       coldStartMs: Math.round(performance.now() - started),
       sessionMs: Math.round(ready.sessionMs),
-      geoSessionMs: Math.round(ready.geoSessionMs),
+      geoSessionMs: ready.geoSessionMs && Math.round(ready.geoSessionMs),
       backend: ready.backend,
     };
     loaded.current = { manifest, engine, labels, geoIndex, report };
