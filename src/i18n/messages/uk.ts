@@ -79,6 +79,17 @@ export const uk: Catalogue = {
     'Браузер не зміг зберегти щоденник (у приватному режимі це неможливо). Нічого не змінено.',
   'backup.notANotebook': 'Це не файл копії Стежки або він пошкоджений. Нічого не змінено.',
 
+  'home.credits': 'Подяки',
+  'credits.title': 'Подяки',
+  'credits.intro':
+    'Стежка спирається на чужу працю. Усі назви, карти сезонів і малюнки в ній — звідси.',
+  'credits.pack': 'Набір видів {version}',
+  'credits.packSummary':
+    '{birds, plural, one {# птах} few {# птахи} many {# птахів} other {# птаха}}, {mammals, plural, one {# ссавець} few {# ссавці} many {# ссавців} other {# ссавця}} і {trees, plural, one {# дерево} few {# дерева} many {# дерев} other {# дерева}}: {region}.',
+  'credits.app': 'У застосунку',
+  'credits.licence': 'Ліцензія: {licence}',
+  'specimen.sketches': 'Ескізи',
+
   'language.label': 'Мова',
   'language.en': 'English',
   'language.uk': 'Українська',

@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { Backup } from './app/Backup';
+import { Credits } from './app/Credits';
 import { Home, SENSES } from './app/Home';
 import { useRoute } from './app/route';
 import { SensePage } from './app/SensePage';
@@ -22,6 +23,8 @@ export function App() {
         <Specimen />
       ) : route === 'backup' ? (
         <Backup />
+      ) : route === 'credits' ? (
+        <Credits />
       ) : sense ? (
         <SensePage sense={sense} />
       ) : (

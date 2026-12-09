@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 1 (foundations), while Phase 0 waits on the real-phone spike runs. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 1's code is done and verified on desktop; it waits on the real-phone checks in its "Done when", as Phase 0 waits on the spike runs. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -108,7 +108,7 @@ If the snow is gone by the time Tracks ships, prints in mud and sand work the sa
 | **Bird sound ID** (also frogs and insects) | Listen | BirdNET+ V3.0, BirdNET Live's 10K FP16 build (68 MB), on ONNX Runtime Web in a Web Worker | Free. Apache-2.0 with BirdNET's acceptable use policy: no harm to wildlife, care with sensitive locations, no implied endorsement. Credit it in the app. |
 | **Bird place-and-week prior** | Listen priors; bird presence in the pack | BirdNET+ Geomodel V4.0 (10 MB), the same worker | Same as above |
 | **Plant ID from photos** | Snap | Pl@ntNet identification API (organs: bark, leaf, flower, fruit, auto) | Free up to 500 identifications a day; API key; online only. Key handling is decided in ADR-004. |
-| **Regional checklist and seasonality** | Plant and track priors, counts "around Warsaw", empty silhouettes | GBIF occurrence data for central Poland, aggregated by week (the geomodel covers birds) | Free; licence per dataset (CC0 / BY / BY-NC) |
+| **Regional checklist and seasonality** | Plant and track priors, counts "around Warsaw", empty silhouettes | GBIF occurrence data for central Poland, aggregated by week (the geomodel covers birds and mammals) | Free; licence per dataset (CC0 / BY / BY-NC) |
 | **Species names (en, uk)** | Everywhere | Birds: BirdNET's taxonomy (`common_name_uk`, also `_pl`). Others: Wikidata labels. All checked by hand. | Apache-2.0 / CC0 |
 | **What people are seeing now** | "What's around this week" | iNaturalist API, species counts near a coarse location | Free reads. Uploads need OAuth (optional citizen science). |
 | **Illustrations** | Species pages, silhouettes | Public-domain plates from the Biodiversity Heritage Library and Wikimedia Commons | Licence checked for each image |
@@ -271,15 +271,20 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 
 ### Species pack v1 (winter scope)
 
-- [ ] zod schema, shared by `scripts/build-pack` and the app's loader
-- [ ] `scripts/build-pack` for central Poland, covering:
+- [x] zod schema, shared by `scripts/build-pack` and the app's loader (`src/pack/schema.ts`)
+- [x] `scripts/build-pack` for central Poland, covering:
   - resident and wintering birds
   - common trees (with bark and bud descriptions)
   - mammals and birds that leave tracks
 
   Each species gets uk/en/Latin names, weekly presence, habitat hints, a sensitivity flag and an illustration with its licence. For birds, the names come from BirdNET's taxonomy (`common_name_uk`) and the weekly presence from the geomodel.
-- [ ] Validation report: missing Ukrainian names, missing licences, species without presence data. All must be zero.
-- [ ] Content hash as the pack version; credits page generated from the pack
+  - Pack v1: 115 birds (geomodel winter mean ≥ 0.2 at one of five points around Warsaw, `src/config/region.ts`), 26 mammals and 26 trees; 17 sensitive species, agreed 2026-12-09 and pinned by a test.
+  - The geomodel covers mammals too, so mammal presence comes from it instead of GBIF. Trees are present all year. GBIF stays the plan for plants beyond trees.
+  - Names for mammals missing from BirdNET's taxonomy, and for trees, are picked by hand from Wikidata's labels and common names (P1843); the build checks every pick is among them (`pnpm fetch-names` refreshes the candidates).
+  - Illustrations are Stezhka's own group sketches (CC0) until species plates arrive in Phase 3. Each sketch's hash is in the pack.
+  - Habitat hints are tags (forest, park, water…), translated through i18n, not prose.
+- [x] Validation report: missing Ukrainian names, missing licences, species without presence data. All must be zero.
+- [x] Content hash as the pack version; credits page generated from the pack (`#/credits`). A test fails if `pack.json` was edited without rebuilding.
 
 **Done when:**
 
@@ -616,3 +621,4 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | 2026-12-09 | Languages: `react-intl` with `en` and `uk` catalogues, a language switch, tested Ukrainian plurals and diary dates in the capture time zone | `feat/i18n` |
 | 2026-12-09 | Notebook look: tokens with contrast and lightness tests, self-hosted fonts (ADR-008: Literata), seeded drawn primitives, icon family, type specimen, home screen with the three senses | `feat/notebook-look` |
 | 2026-12-09 | Storage: Dexie schema v1 with forward-only migrations, persistent storage and install nudge, whole-notebook export and import (a fixture find survives closing and moves to a fresh profile in Chromium) | `feat/notebook-storage` |
+| 2026-12-09 | Species pack v1: 115 birds, 26 mammals, 26 trees with names from BirdNET's taxonomy and Wikidata, geomodel presence, habitats, sensitivity, group sketches; zero gaps; generated credits page | `feat/species-pack` |

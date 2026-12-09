@@ -15,6 +15,8 @@ pnpm fetch-models   # BirdNET+ models into public/models/, checked by SHA-256 (a
 pnpm dev            # http://localhost:5173
 pnpm verify         # typecheck, lint, format check, unit tests
 pnpm e2e            # Playwright on a production build, emulating Android Chromium and iPhone WebKit
+pnpm build-pack     # rebuild data/pack/pack.json from data/pack-sources/ (after fetch-models)
+pnpm fetch-names    # refresh Wikidata name candidates when the tree or mammal lists change
 ```
 
 ## Phase 0 spikes on a phone

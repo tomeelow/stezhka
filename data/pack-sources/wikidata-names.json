@@ -1,0 +1,666 @@
+{
+  "Acer negundo": {
+    "qid": "Q161166",
+    "en": [
+      "Box Elder",
+      "Boxelder",
+      "California boxelder",
+      "Manitoba Maple",
+      "Manitoba maple",
+      "ash-leaf maple",
+      "ash-leaved maple",
+      "ashleaf maple",
+      "box elder",
+      "box-elder",
+      "boxelder",
+      "boxelder maple",
+      "california boxelder",
+      "manitoba maple",
+      "three-leaf maple",
+      "western boxelder"
+    ],
+    "uk": [
+      "Американський клен",
+      "американський клен"
+    ]
+  },
+  "Acer platanoides": {
+    "qid": "Q26745",
+    "en": [
+      "Norway Maple",
+      "norway maple"
+    ],
+    "uk": [
+      "Клен звичайний"
+    ]
+  },
+  "Acer pseudoplatanus": {
+    "qid": "Q156944",
+    "en": [
+      "Sycamore",
+      "sycamore",
+      "sycamore maple"
+    ],
+    "uk": [
+      "Явір"
+    ]
+  },
+  "Aesculus hippocastanum": {
+    "qid": "Q26899",
+    "en": [
+      "Aesculus hippocastanum",
+      "Horse-chestnut"
+    ],
+    "uk": [
+      "Гіркокаштан звичайний"
+    ]
+  },
+  "Alces alces": {
+    "qid": "Q35517",
+    "en": [
+      "Elk",
+      "North American Elk",
+      "elk",
+      "moose"
+    ],
+    "uk": [
+      "лось звичайний"
+    ]
+  },
+  "Alnus glutinosa": {
+    "qid": "Q156904",
+    "en": [
+      "Alnus glutinosa",
+      "Black Alder",
+      "Black alder",
+      "Common Alder",
+      "European Alder",
+      "black alder"
+    ],
+    "uk": [
+      "Вільха чорна"
+    ]
+  },
+  "Betula pendula": {
+    "qid": "Q156895",
+    "en": [
+      "Common Birch",
+      "Silver Birch",
+      "silver birch"
+    ],
+    "uk": [
+      "Береза бородавчата",
+      "береза бородавчата"
+    ]
+  },
+  "Betula pubescens": {
+    "qid": "Q157624",
+    "en": [
+      "Betula pubescens",
+      "Brown Birch",
+      "Downy Birch",
+      "Mountain Birch",
+      "White Birch",
+      "downy birch"
+    ],
+    "uk": [
+      "Береза пухнаста"
+    ]
+  },
+  "Canis familiaris": {
+    "qid": "Q20717272",
+    "en": [
+      "Canis familiaris",
+      "Domestic Dog"
+    ],
+    "uk": [
+      "Canis familiaris"
+    ]
+  },
+  "Canis lupus": {
+    "qid": "Q18498",
+    "en": [
+      "Grey Wolf",
+      "common wolf",
+      "grey wolf",
+      "timber wolf",
+      "wolf"
+    ],
+    "uk": [
+      "вовк"
+    ]
+  },
+  "Capreolus capreolus": {
+    "qid": "Q122069",
+    "en": [
+      "European Roe",
+      "European Roe Deer",
+      "Roe Deer",
+      "Roe deer",
+      "Western Roe Deer",
+      "roe deer",
+      "roe deer, western roe deer"
+    ],
+    "uk": [
+      "Косуля",
+      "косуля"
+    ]
+  },
+  "Carpinus betulus": {
+    "qid": "Q158776",
+    "en": [
+      "Carpinus betulus",
+      "Caucasian Hornbeam",
+      "Common Hornbeam",
+      "European hornbeam",
+      "Hornbeam",
+      "european hornbeam"
+    ],
+    "uk": [
+      "Граб звичайний"
+    ]
+  },
+  "Castor fiber": {
+    "qid": "Q181191",
+    "en": [
+      "Castor fiber",
+      "Eurasian Beaver",
+      "Eurasian beaver",
+      "european beaver, eurasian beaver"
+    ],
+    "uk": [
+      "Бобер європейський"
+    ]
+  },
+  "Cervus elaphus": {
+    "qid": "Q79794",
+    "en": [
+      "West European red deer",
+      "red deer",
+      "western red deer"
+    ],
+    "uk": [
+      "олень благородний"
+    ]
+  },
+  "Corylus avellana": {
+    "qid": "Q124969",
+    "en": [
+      "Cobnut",
+      "Common Hazel",
+      "Corylus avellana",
+      "European hazel",
+      "Hazel",
+      "common hazel"
+    ],
+    "uk": [
+      "Ліщина звичайна"
+    ]
+  },
+  "Dama dama": {
+    "qid": "Q159857",
+    "en": [
+      "Common Fallow-deer",
+      "Dama dama",
+      "European Fallow Deer",
+      "Fallow Deer",
+      "Fallow deer",
+      "Mesopotamian Fallow Deer",
+      "Persian Fallow Deer",
+      "fallow deer"
+    ],
+    "uk": [
+      "Лань"
+    ]
+  },
+  "Erinaceus roumanicus": {
+    "qid": "Q903548",
+    "en": [
+      "Northern White-Breasted Hedgehog",
+      "Northern White-breasted Hedgehog",
+      "Northern White-breasted hedgehog",
+      "Northern white-breasted hedgehog"
+    ],
+    "uk": [
+      "Їжак білочеревий"
+    ]
+  },
+  "Fagus sylvatica": {
+    "qid": "Q146149",
+    "en": [
+      "European Beech",
+      "European beech",
+      "european beech, common beech"
+    ],
+    "uk": [
+      "Бук лісовий",
+      "бук звичайний"
+    ]
+  },
+  "Felis catus": {
+    "qid": "Q20980826",
+    "en": [
+      "Felis catus",
+      "cat"
+    ],
+    "uk": [
+      "Felis catus"
+    ]
+  },
+  "Fraxinus excelsior": {
+    "qid": "Q156907",
+    "en": [
+      "European ash",
+      "Fraxinus excelsior",
+      "ash"
+    ],
+    "uk": [
+      "Ясен звичайний",
+      "ясен звичайний"
+    ]
+  },
+  "Larix decidua": {
+    "qid": "Q146048",
+    "en": [
+      "European Larch",
+      "European larch",
+      "Larix decidua"
+    ],
+    "uk": [
+      "Модрина європейська"
+    ]
+  },
+  "Lepus europaeus": {
+    "qid": "Q26838",
+    "en": [
+      "Brown Hare",
+      "Brown hare",
+      "European Brown Hare",
+      "European Hare",
+      "Lepus europaeus",
+      "brown hare, european hare"
+    ],
+    "uk": [
+      "заєць сірий"
+    ]
+  },
+  "Lutra lutra": {
+    "qid": "Q29995",
+    "en": [
+      "Eurasian otter",
+      "European otter",
+      "European river otter",
+      "Old World otter",
+      "common otter"
+    ],
+    "uk": [
+      "видра річкова"
+    ]
+  },
+  "Lynx lynx": {
+    "qid": "Q43375",
+    "en": [
+      "Eurasian lynx"
+    ],
+    "uk": [
+      "Рись євразійська"
+    ]
+  },
+  "Martes foina": {
+    "qid": "Q27366",
+    "en": [
+      "Beech Marten",
+      "Stone Marten",
+      "Stone marten",
+      "beech marten",
+      "stone marten, beech marten"
+    ],
+    "uk": [
+      "Куниця кам'яна"
+    ]
+  },
+  "Martes martes": {
+    "qid": "Q26046",
+    "en": [
+      "European Pine Marten",
+      "European pine marten",
+      "Pine Marten",
+      "Pine marten",
+      "pine marten"
+    ],
+    "uk": [
+      "куниця лісова"
+    ]
+  },
+  "Meles meles": {
+    "qid": "Q27066",
+    "en": [
+      "Badger",
+      "Eurasian badger",
+      "European badger",
+      "Old World Badger",
+      "badger, eurasian badger"
+    ],
+    "uk": [
+      "борсук європейський"
+    ]
+  },
+  "Mustela erminea": {
+    "qid": "Q25345",
+    "en": [
+      "Ermine",
+      "Mustela erminea",
+      "Short-tailed Weasel",
+      "Stoat",
+      "stoat, ermine"
+    ],
+    "uk": [
+      "горностай"
+    ]
+  },
+  "Mustela nivalis": {
+    "qid": "Q25311",
+    "en": [
+      "Least Weasel",
+      "Mustela nivalis",
+      "Weasel",
+      "weasel, least weasel"
+    ],
+    "uk": [
+      "ласиця мала"
+    ]
+  },
+  "Mustela putorius": {
+    "qid": "Q26582",
+    "en": [
+      "European Polecat",
+      "European polecat",
+      "Mustela putorius",
+      "Western Polecat",
+      "western polecat, polecat"
+    ],
+    "uk": [
+      "тхір лісовий"
+    ]
+  },
+  "Neogale vison": {
+    "qid": "Q27179",
+    "en": [
+      "American Mink",
+      "American mink"
+    ],
+    "uk": [
+      "Візон річковий"
+    ]
+  },
+  "Nyctereutes procyonoides": {
+    "qid": "Q133189",
+    "en": [
+      "Nyctereutes procyonoides",
+      "Raccoon Dog",
+      "Raccoon dog",
+      "raccoon dog"
+    ],
+    "uk": [
+      "єнотоподібний собака"
+    ]
+  },
+  "Oryctolagus cuniculus": {
+    "qid": "Q25851",
+    "en": [
+      "European Rabbit",
+      "European rabbit",
+      "Old World Rabbit",
+      "Poponejo",
+      "Rabbit"
+    ],
+    "uk": [
+      "Кріль європейський"
+    ]
+  },
+  "Picea abies": {
+    "qid": "Q145992",
+    "en": [
+      "Norway Spruce",
+      "Norway spruce",
+      "Picea abies"
+    ],
+    "uk": [
+      "Ялина європейська",
+      "ялина європейська"
+    ]
+  },
+  "Pinus sylvestris": {
+    "qid": "Q133128",
+    "en": [
+      "Pinus sylvestris",
+      "Scots Pine",
+      "Scots pine",
+      "scots pine"
+    ],
+    "uk": [
+      "сосна звичайна"
+    ]
+  },
+  "Populus nigra": {
+    "qid": "Q147064",
+    "en": [
+      "Black Poplar",
+      "black poplar"
+    ],
+    "uk": [
+      "Осокор",
+      "тополя чорна"
+    ]
+  },
+  "Populus tremula": {
+    "qid": "Q146110",
+    "en": [
+      "Common Aspen",
+      "Eurasian Aspen",
+      "Populus tremula",
+      "aspen"
+    ],
+    "uk": [
+      "Осика",
+      "Тополя тремтяча (осика)"
+    ]
+  },
+  "Procyon lotor": {
+    "qid": "Q121439",
+    "en": [
+      "Common Raccoon",
+      "Northern Raccoon",
+      "Northern raccoon",
+      "Raccoon",
+      "raccoon",
+      "raccoon, northern raccoon"
+    ],
+    "uk": [
+      "Ракун звичайний",
+      "ракун звичайний"
+    ]
+  },
+  "Prunus padus": {
+    "qid": "Q165424",
+    "en": [
+      "Bird Cherry",
+      "European bird cherry",
+      "Prunus padus",
+      "bird cherry",
+      "birdcherry"
+    ],
+    "uk": [
+      "Черемха звичайна"
+    ]
+  },
+  "Prunus serotina": {
+    "qid": "Q158987",
+    "en": [
+      "American bird cherry",
+      "Black Cherry",
+      "Prunus serotina",
+      "black cherry",
+      "rum cherry, black cherry"
+    ],
+    "uk": [
+      "Prunus serotina",
+      "Черемха пізня"
+    ]
+  },
+  "Quercus robur": {
+    "qid": "Q165145",
+    "en": [
+      "English Oak",
+      "English oak",
+      "European Oak",
+      "French oak",
+      "Pedunculate Oak",
+      "Pedunculate oak",
+      "Truffle Oak",
+      "pedunculate oak"
+    ],
+    "uk": [
+      "дуб звичайний"
+    ]
+  },
+  "Quercus rubra": {
+    "qid": "Q147525",
+    "en": [
+      "Northern Red Oak",
+      "Quercus rubra",
+      "Red oak",
+      "northern red oak"
+    ],
+    "uk": [
+      "Дуб червоний"
+    ]
+  },
+  "Rattus norvegicus": {
+    "qid": "Q184224",
+    "en": [
+      "Brown Rat",
+      "Norway rat",
+      "brown rat",
+      "common rat"
+    ],
+    "uk": [
+      "пацюк сірий"
+    ]
+  },
+  "Robinia pseudoacacia": {
+    "qid": "Q157417",
+    "en": [
+      "Black Locust",
+      "False Acacia",
+      "black locust",
+      "false acacia",
+      "locust tree"
+    ],
+    "uk": [
+      "Акація біла",
+      "Біла акація",
+      "Робінія звичайна",
+      "Робінія псевдоакація"
+    ]
+  },
+  "Salix alba": {
+    "qid": "Q156918",
+    "en": [
+      "Salix alba",
+      "White Willow",
+      "golden willow",
+      "white willow"
+    ],
+    "uk": [
+      "Верба біла",
+      "верба біла"
+    ]
+  },
+  "Sciurus vulgaris": {
+    "qid": "Q4388",
+    "en": [
+      "Eurasian Red Squirrel",
+      "Red Squirrel",
+      "red squirrel"
+    ],
+    "uk": [
+      "Вивірка звичайна"
+    ]
+  },
+  "Sorbus aucuparia": {
+    "qid": "Q146198",
+    "en": [
+      "European Rowan",
+      "Rowan",
+      "Sorbus aucuparia"
+    ],
+    "uk": [
+      "Горобина звичайна"
+    ]
+  },
+  "Sus scrofa": {
+    "qid": "Q58697",
+    "en": [
+      "Eurasian Wild Pig",
+      "European Wild Pig",
+      "Ryukyu Islands Wild Pig",
+      "Wild Boar",
+      "Wild boar",
+      "wild boar",
+      "wild boar, eurasian wild boar"
+    ],
+    "uk": [
+      "свиня дика"
+    ]
+  },
+  "Tilia cordata": {
+    "qid": "Q158746",
+    "en": [
+      "Littleleaf Linden",
+      "Small-leaved Lime",
+      "small-leaved lime"
+    ],
+    "uk": [
+      "Липа серцелиста",
+      "липа дрібнолиста"
+    ]
+  },
+  "Tilia platyphyllos": {
+    "qid": "Q156831",
+    "en": [
+      "Large-leaved Lime",
+      "large-leaved lime"
+    ],
+    "uk": [
+      "Липа великолисна",
+      "Липа широколиста"
+    ]
+  },
+  "Ulmus laevis": {
+    "qid": "Q147492",
+    "en": [
+      "Eurasian elm",
+      "European White Elm",
+      "Ulmus laevis",
+      "european white elm"
+    ],
+    "uk": [
+      "В'яз гладенький",
+      "в'яз гладенький"
+    ]
+  },
+  "Vulpes vulpes": {
+    "qid": "Q8332",
+    "en": [
+      "European fox",
+      "cross fox",
+      "fox",
+      "red fox",
+      "silver fox"
+    ],
+    "uk": [
+      "лисиця звичайна"
+    ]
+  }
+}

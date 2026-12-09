@@ -66,6 +66,10 @@ export function Home() {
             {t('home.backup')}
           </a>
           {' · '}
+          <a className="text-link small" href={href('credits')}>
+            {t('home.credits')}
+          </a>
+          {' · '}
           <a className="text-link small" href={href('specimen')}>
             {t('nav.specimen')}
           </a>

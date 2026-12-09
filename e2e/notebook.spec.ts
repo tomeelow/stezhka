@@ -2,7 +2,7 @@ import { expect, test, type Page } from '@playwright/test';
 
 test.use({ locale: 'en-GB' });
 
-const PAGES = ['/', '/#/listen', '/#/snap', '/#/tracks', '/#/backup', '/#/specimen'];
+const PAGES = ['/', '/#/listen', '/#/snap', '/#/tracks', '/#/backup', '/#/credits', '/#/specimen'];
 
 async function smallTargets(page: Page): Promise<string[]> {
   return page.evaluate(() =>
@@ -60,4 +60,12 @@ test('frames are drawn the same on every render', async ({ page }) => {
   const first = await frames();
   await page.reload();
   expect(await frames()).toEqual(first);
+});
+
+test('credits list every source of the species pack', async ({ page }) => {
+  await page.goto('/#/credits');
+  await expect(page.getByRole('heading', { name: /^Species pack [0-9a-f]{12}$/ })).toBeVisible();
+  for (const source of ['BirdNET taxonomy (BirdNET Live)', 'BirdNET+ Geomodel V4.0', 'Wikidata']) {
+    await expect(page.getByRole('link', { name: source })).toBeVisible();
+  }
 });

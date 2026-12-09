@@ -15,7 +15,7 @@ export function fixtureFind(id = 'find-1'): { observation: Observation; media: M
         status: 'candidates',
         candidates: [
           {
-            taxonId: 'bird:Parus major',
+            taxonId: 'parus-major',
             probability: 0.86,
             clues: [
               {
