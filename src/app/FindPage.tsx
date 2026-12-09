@@ -7,6 +7,8 @@ import { notebook } from '../notebook/db';
 import { setNote, setPlaceName } from '../notebook/finds';
 import { leadingTaxonId, type Observation } from '../notebook/observation';
 import { coarsePlace } from '../notebook/place';
+import { setStatus } from '../notebook/queue';
+import { runQueue } from '../snap/queue-runner';
 import { findById, mediaOf } from '../notebook/queries';
 import { useLive } from '../notebook/useLive';
 import { speciesById, speciesName } from '../pack/pack';
@@ -68,6 +70,7 @@ export function FindPage({ id }: { id: string }) {
         </p>
       </header>
 
+      <PendingNote id={find.id} />
       <Why find={find} media={media ?? []} />
       <Confirm
         find={find}
@@ -91,6 +94,31 @@ export function FindPage({ id }: { id: string }) {
       />
       {species ? <Recognise species={species} kind={find.kind} /> : null}
     </main>
+  );
+}
+
+/** While Pl@ntNet hasn't looked at the photo yet: why, and a way to try again */
+function PendingNote({ id }: { id: string }) {
+  const t = useT();
+  const pending = useLive(
+    useMemo(() => async () => (await notebook.pending.get(id)) ?? null, [id]),
+  );
+  if (!pending) return null;
+  const status = pending.status === 'offline' ? 'waiting' : pending.status;
+  return (
+    <p className="pending-note hand" role="status">
+      <span>{t(`pending.${status}`)}</span>
+      {status === 'asking' ? null : (
+        <DrawnButton
+          seed={`retry-${id}`}
+          onClick={() => {
+            void setStatus(notebook, id, 'waiting').then(() => runQueue());
+          }}
+        >
+          {t('pending.retry')}
+        </DrawnButton>
+      )}
+    </p>
   );
 }
 

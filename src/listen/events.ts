@@ -37,10 +37,7 @@ export function birdHits(
   return topScores(masked, cfg.candidatesPerWindow, cfg.candidateFloor);
 }
 
-/** The pack's id for a BirdNET class: its Latin name in kebab case. */
-export function taxonIdOf(latin: string): string {
-  return latin.trim().toLowerCase().replace(/\s+/g, '-');
-}
+export { taxonIdOf } from '../pack/schema.ts';
 
 /**
  * Groups windows into events as they arrive. A window with birdsong extends the open event

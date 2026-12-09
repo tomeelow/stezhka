@@ -135,6 +135,54 @@ describe('identify: the honesty properties', () => {
   });
 });
 
+describe("the user's own observations, as a likelihood", () => {
+  const share = (id: string, s: EvidenceScore[]) => {
+    const { identification } = run(s, '2026-12-09T08:00:00Z', {
+      ...DECISION,
+      minTopProbability: 0,
+      maxSomethingElse: 1,
+    });
+    return identification.status === 'candidates'
+      ? (identification.candidates.find((c) => c.taxonId === id)?.probability ?? 0)
+      : 0;
+  };
+
+  it('changes nothing at 1', () => {
+    fc.assert(
+      fc.property(scores, instant, decision, (s, at, cfg) => {
+        expect(
+          run(
+            s.map((e) => ({ ...e, likelihood: 1 })),
+            at,
+            cfg,
+          ),
+        ).toEqual(run(s, at, cfg));
+      }),
+    );
+  });
+
+  it("never raises a species' share when its observations fit it less", () => {
+    fc.assert(
+      fc.property(scores, fc.double({ min: 0.01, max: 1, noNaN: true }), (s, likelihood) => {
+        const [first, ...rest] = s;
+        if (!first) return;
+        const before = share(first.taxonId, s);
+        const after = share(first.taxonId, [{ ...first, likelihood }, ...rest]);
+        expect(after).toBeLessThanOrEqual(before + 1e-9);
+      }),
+    );
+  });
+
+  it('turns a close call when an answer fits only one of two', () => {
+    const two = (first: number, second: number): EvidenceScore[] => [
+      { taxonId: 'in-1', score: 0.6, likelihood: first, clues: [songClue] },
+      { taxonId: 'in-2', score: 0.5, likelihood: second, clues: [songClue] },
+    ];
+    expect(share('in-1', two(1, 1))).toBeGreaterThan(share('in-2', two(1, 1)));
+    expect(share('in-2', two(0.1, 1))).toBeGreaterThan(share('in-1', two(0.1, 1)));
+  });
+});
+
 describe('the place-and-season prior', () => {
   const winterOnly = testSpecies(
     'redwing',

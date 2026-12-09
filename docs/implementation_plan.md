@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 4 (Listen) waits on the xeno-canto evaluation and a field session; Phase 5 (Snap) is next. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on the xeno-canto evaluation and a field session; Phase 6 (Tracks) is next. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -26,7 +26,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 | 2 | Honest identification core | Winter | done |
 | 3 | Field journal and species pages | Winter | in progress |
 | 4 | Listen: birds with the live spectrogram | Winter | in progress |
-| 5 | Snap: trees from bark and buds | Winter | todo |
+| 5 | Snap: trees from bark and buds | Winter | in progress |
 | 6 | Tracks in the snow | Winter | todo |
 | W | Winter release | Winter | todo |
 | 7 | Spring pack; Listen becomes the main mode | Spring | todo |
@@ -164,7 +164,7 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 | 001 | Installable PWA: Vite + React + TypeScript, client-only, no backend of our own | accepted |
 | 002 | BirdNET+ V3.0 and Geomodel V4.0 on the device, ONNX Runtime Web in a Web Worker, audio at 32 kHz | proposed: desktop numbers in, phone go/no-go pending |
 | 003 | Local-first storage: IndexedDB through Dexie, media as blobs, no accounts; export/import is the backup | proposed, pending Spike C on phones |
-| 004 | Snap through Pl@ntNet with an offline queue. Key handling: Pl@ntNet's "expose my API key" option, or a one-function proxy | open |
+| 004 | Snap through Pl@ntNet with an offline queue; the user's own key, entered in the app and kept on the device, with the site allowed under "expose my API key" | accepted |
 | 005 | Hosting: GitHub Pages, deployed by GitHub Actions. Cloudflare Pages caps files at 25 MiB, and the model is 68 MB. | proposed |
 | 006 | Tracks: a measurement-driven scoring key over a hand-built feature table, not an image classifier. There is no open dataset of central-European tracks, and the measurements double as the clues. | proposed |
 | 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | accepted; thresholds provisional |
@@ -389,13 +389,13 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 
 **Goal:** winter trees from bark and buds, honest about needing a signal for the photo model.
 
-- [ ] Capture with framing guidance: one part of the plant; the user picks the organ
-- [ ] Pl@ntNet call (ADR-004). Re-encoding the photo strips EXIF. A clear note says "this photo will be sent to Pl@ntNet".
+- [x] Capture with framing guidance: one part of the plant; the user picks the organ
+- [x] Pl@ntNet call (ADR-004). Re-encoding the photo strips EXIF. A clear note says "this photo will be sent to Pl@ntNet".
 - [ ] Buds have no organ type in Pl@ntNet, so test how it does on twigs with `auto` before relying on it
-- [ ] Offline: photos queue and are identified once the phone is back online; the journal page updates; the UI says it is waiting for signal
-- [ ] Results go through `src/identify/`: species absent from the region are ruled out (with the reason shown), and the rest are renormalised and calibrated
-- [ ] Bark-and-bud key: a few questions the user answers by looking (opposite or alternate buds, bud scales, bark smooth, furrowed or peeling). It works offline, and each answer becomes a real clue that updates the ranking.
-- [ ] Quota and error handling (500 a day)
+- [x] Offline: photos queue and are identified once the phone is back online; the journal page updates; the UI says it is waiting for signal
+- [x] Results go through `src/identify/`: species absent from the region are ruled out (with the reason shown), and the rest are renormalised and calibrated
+- [x] Bark-and-bud key: a few questions the user answers by looking (opposite or alternate buds, bud scales, bark smooth, furrowed or peeling). It works offline, and each answer becomes a real clue that updates the ranking.
+- [x] Quota and error handling (500 a day)
 
 **Done when:**
 
@@ -630,3 +630,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-09 | Identification core: place-and-season prior, temperature calibration, decision rule with "I don't know", whole-percent display, property tests; `pnpm eval` prints the honesty table on a synthetic fixture set and refuses to calibrate on it (ADR-007 accepted) | `feat/identify-core` |
 | 2026-12-09 | Listen: live spectrogram on graph paper, overlapping windows into sound events, clues measured from the song (band, phrases, beat, where it matched), sketched annotations, a growing list, a sheet with the clues and save (clip or whole recording); model on first use with progress; wake lock and interruptions. End-to-end test hears a Great Tit through Chromium's fake mic, online and offline. Evaluation waits on the xeno-canto key; field session pending | `feat/listen` |
 | 2026-12-09 | Field journal: find pages with clues beside their evidence, margin note and place name, confirm or change, journal with page turns, new-species ink and tap. Done when holds in Chromium end-to-end (offline, both languages, export); real-phone check pending. Bird and mammal descriptions wait for a licensed source | `feat/field-journal` |
+| 2026-12-09 | Snap: photo with framing guidance per part, re-encoded without EXIF and sent to Pl@ntNet with the user's own key (kept on the device, ADR-004); an offline queue (notebook v3) that resolves when back online; a winter tree key whose answers are saved as evidence and weigh the ranking as a likelihood (ADR-007), offline too; quota and refusals said on the find page. End-to-end test in Chromium with a mocked Pl@ntNet: offline queue, EXIF gone, the key turning Norway Maple into Sycamore. Bud photos with `auto` and the 15-tree field test pending | `feat/snap` |

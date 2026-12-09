@@ -90,6 +90,25 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 
 ---
 
+## ADR-004 — Snap through Pl@ntNet, with the user's own key and an offline queue
+
+**Status:** accepted (2026-12-09)
+
+**Context.** Pl@ntNet's identification API names plants from photos, free up to 500 identifications a day, but needs an API key and a signal. A `VITE_` variable would compile the key into the public bundle, and the project allows at most one tiny function of its own. Stezhka has one user for now.
+
+**Decision.**
+- **Key:** the user pastes their own key on the Snap page. It lives in this device's `localStorage`, never in the bundle, the repository or a notebook backup. Pl@ntNet answers browsers only from origins allowed under "expose my API key" in the user's account, so the deployed address (and `http://localhost:4173` for previews) must be listed there.
+- **Photo:** redrawn on a canvas and re-encoded as JPEG (long side 1600 px), so EXIF, including the place, never leaves the device. The Snap page says the photo will be sent to Pl@ntNet before the button that sends it.
+- **Queue:** a saved photo goes into a `pending` store (notebook schema v3, additive). It is asked when the app starts, when the phone comes back online, and on "Try now". An answer replaces the find's identification and leaves the queue in one transaction. Offline, a refused key and a refused site stop the run; a server error waits 5 minutes, the daily quota an hour.
+- **Scoring:** Pl@ntNet's results go through `src/identify/` like every sense: species outside the pack are ruled out with the reason, the rest are calibrated (`CALIBRATION.snap`, identity until an evaluation set exists) and weighted by the winter tree key (ADR-007).
+- Bud photos go as organ `auto`: Pl@ntNet has no bud organ.
+
+**Alternatives.** A one-function proxy holding the key (needed once other people use the app; Cloudflare Workers or a Pages Function, with rate limits per user); `VITE_` in the bundle (publishes the key).
+
+**What would change our mind.** Anyone but the owner using the app, or Pl@ntNet changing its browser access.
+
+---
+
 ## ADR-005 — Hosting on GitHub Pages
 
 **Status:** proposed (replaces Cloudflare Pages in the plan).
@@ -118,6 +137,8 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 3. **Normalise** over the candidates plus a fixed "something else" weight, keep the top `maxCandidates`, and fold anything below `displayFloor` into "something else".
 4. **Decide:** below `minTopProbability`, or above `maxSomethingElse`, the answer is `unknown` with the sense's hints.
 5. **Display** whole percents by largest remainder, so the shown numbers sum to 100.
+
+**The user's own observations** (2026-12-09, Snap). Answers in a key ("buds in opposite pairs") are evidence of their own type (`observation`), saved with the find. They enter as a likelihood multiplied after calibration and the prior: 1 when every answer fits a species, times `misread` (0.1, `src/config/snap.ts`) for each that doesn't. A misread answer therefore costs a species, never removes it. Without a photo verdict, every pack tree starts at the same raw score and only the answers move them. Property tests check that a likelihood of 1 changes nothing and that a lower one never raises a species' share.
 
 All numbers live in `src/config/identify.ts`. `scripts/eval` reports top-1, top-3, expected calibration error with a reliability plot, how often it answers, and accuracy when it does, measured on the half not used for fitting, beside the raw identifier.
 

@@ -20,7 +20,7 @@ import { z } from 'zod';
 import { BIRDS, EXCLUDED_BIRDS } from '../data/pack-sources/birds.ts';
 import { MAMMALS } from '../data/pack-sources/mammals.ts';
 import { SENSITIVE } from '../data/pack-sources/sensitive.ts';
-import { TREES } from '../data/pack-sources/trees.ts';
+import { TREE_KEYS, TREES } from '../data/pack-sources/trees.ts';
 import { REGION, WINTER_BIRD_THRESHOLD, WINTER_WEEKS } from '../src/config/region.ts';
 import {
   pack as packSchema,
@@ -197,6 +197,7 @@ for (const latin of birds) {
     sensitive: sensitive.has(latin),
     sketch: curation.sketch,
     winter: null,
+    key: null,
   });
 }
 for (const latin of Object.keys(BIRDS)) {
@@ -221,6 +222,7 @@ for (const [latin, curation] of Object.entries(MAMMALS)) {
     sensitive: sensitive.has(latin),
     sketch: curation.sketch,
     winter: null,
+    key: null,
   });
 }
 
@@ -239,7 +241,12 @@ for (const [latin, curation] of Object.entries(TREES)) {
     sensitive: sensitive.has(latin),
     sketch: curation.sketch,
     winter: { bark: curation.bark, buds: curation.buds },
+    key: TREE_KEYS[latin] ?? null,
   });
+  if (!TREE_KEYS[latin]) errors.push(`${latin}: no place in the winter key (TREE_KEYS)`);
+}
+for (const latin of Object.keys(TREE_KEYS)) {
+  if (!(latin in TREES)) errors.push(`${latin}: in TREE_KEYS but not in TREES`);
 }
 
 for (const latin of sensitive) {
