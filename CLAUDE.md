@@ -144,6 +144,16 @@ When unsure, stop and ask. Specifically:
 - On-device database changes that could lose someone's notebook
 - Anything that rewrites git history on shared branches
 
+## Handing work over for testing
+
+When a change is ready for the user to try, run `pnpm phone` in the background and give them:
+
+- the Mac and phone addresses it prints;
+- the absolute path of the test backup it writes (`.cache/test-notebook.json`), to restore on the Backup page;
+- what to check, screen by screen, on the Mac and on the phone.
+
+Only one preview can run per project: stop any earlier one first, and leave this one running until the user is done. Over plain http from the phone there's no install, offline or persistent storage; those need the Mac's localhost or the HTTPS deploy, so say which checks belong where.
+
 ## Tracking progress
 
 `docs/implementation_plan.md` is the progress record. When a change completes a checklist item, do all three in the same branch:

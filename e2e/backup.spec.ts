@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import { fixtureFind } from '../src/notebook/fixtures';
+import { fixtureBackupJson } from '../src/notebook/fixtures';
 
 test.use({ locale: 'en-GB' });
 
@@ -8,23 +8,7 @@ test.use({ locale: 'en-GB' });
 test.skip(({ browserName }) => browserName === 'webkit', 'No Blobs in ephemeral WebKit storage');
 
 async function fixtureBackup(): Promise<Buffer> {
-  const { observation, media } = fixtureFind();
-  const bytes = Buffer.from(await media.blob.arrayBuffer());
-  const file = {
-    format: 'stezhka-notebook',
-    version: 1,
-    exportedAt: '2026-12-09T10:00:00.000Z',
-    observations: [observation],
-    media: [
-      {
-        id: media.id,
-        observationId: media.observationId,
-        type: media.blob.type,
-        base64: bytes.toString('base64'),
-      },
-    ],
-  };
-  return Buffer.from(JSON.stringify(file));
+  return Buffer.from(await fixtureBackupJson());
 }
 
 async function restore(page: Page, buffer: Buffer) {
