@@ -1,0 +1,976 @@
+{
+  "name": "listen-fixture",
+  "identifier": "listen",
+  "synthetic": true,
+  "about": "Made-up scores for 48 winter recordings, to exercise scripts/eval. Not measurements: never fit calibration on this or quote its numbers.",
+  "items": [
+    {
+      "id": "fx-01",
+      "truth": "cyanistes-caeruleus",
+      "observedAt": "2026-12-16T11:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.907
+        },
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.18
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.238
+        }
+      ]
+    },
+    {
+      "id": "fx-02",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-02-01T15:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.401
+        },
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.191
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.33
+        }
+      ]
+    },
+    {
+      "id": "fx-03",
+      "truth": "sitta-europaea",
+      "observedAt": "2027-02-25T11:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.967
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.262
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.295
+        },
+        {
+          "taxonId": "phylloscopus-collybita",
+          "score": 0.423
+        }
+      ]
+    },
+    {
+      "id": "fx-04",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-01-28T08:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.545
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.195
+        }
+      ]
+    },
+    {
+      "id": "fx-05",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-02-09T13:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.902
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.118
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.18
+        }
+      ]
+    },
+    {
+      "id": "fx-06",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-01-28T14:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.491
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.386
+        },
+        {
+          "taxonId": "parus-major",
+          "score": 0.219
+        }
+      ]
+    },
+    {
+      "id": "fx-07",
+      "truth": "erithacus-rubecula",
+      "observedAt": "2027-02-18T12:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "erithacus-rubecula",
+          "score": 0.885
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.276
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.292
+        }
+      ]
+    },
+    {
+      "id": "fx-08",
+      "truth": "fringilla-coelebs",
+      "observedAt": "2027-02-08T10:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.695
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.326
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.173
+        }
+      ]
+    },
+    {
+      "id": "fx-09",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-01-04T06:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.955
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.157
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.096
+        }
+      ]
+    },
+    {
+      "id": "fx-10",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-01-28T14:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.768
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.403
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.187
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.292
+        }
+      ]
+    },
+    {
+      "id": "fx-11",
+      "truth": "turdus-iliacus",
+      "observedAt": "2027-01-03T13:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.942
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.304
+        }
+      ]
+    },
+    {
+      "id": "fx-12",
+      "truth": null,
+      "observedAt": "2027-01-27T06:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.374
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.052
+        }
+      ]
+    },
+    {
+      "id": "fx-13",
+      "truth": null,
+      "observedAt": "2027-01-01T07:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.274
+        },
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.261
+        },
+        {
+          "taxonId": "phylloscopus-collybita",
+          "score": 0.288
+        }
+      ]
+    },
+    {
+      "id": "fx-14",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-02-27T08:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.433
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.179
+        },
+        {
+          "taxonId": "phylloscopus-collybita",
+          "score": 0.181
+        }
+      ]
+    },
+    {
+      "id": "fx-15",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-02-03T12:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.858
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.871
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.04
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.152
+        }
+      ]
+    },
+    {
+      "id": "fx-16",
+      "truth": "fringilla-coelebs",
+      "observedAt": "2026-12-04T06:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.634
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.381
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.237
+        }
+      ]
+    },
+    {
+      "id": "fx-17",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2026-12-20T15:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.562
+        },
+        {
+          "taxonId": "erithacus-rubecula",
+          "score": 0.046
+        }
+      ]
+    },
+    {
+      "id": "fx-18",
+      "truth": "parus-major",
+      "observedAt": "2026-12-26T08:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "parus-major",
+          "score": 0.635
+        },
+        {
+          "taxonId": "erithacus-rubecula",
+          "score": 0.29
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.354
+        },
+        {
+          "taxonId": "turdus-philomelos",
+          "score": 0.418
+        }
+      ]
+    },
+    {
+      "id": "fx-19",
+      "truth": "certhia-familiaris",
+      "observedAt": "2026-12-21T08:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.611
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.413
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.209
+        }
+      ]
+    },
+    {
+      "id": "fx-20",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-01-23T10:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.654
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.758
+        },
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.342
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.108
+        }
+      ]
+    },
+    {
+      "id": "fx-21",
+      "truth": "turdus-merula",
+      "observedAt": "2027-01-28T11:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.956
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.31
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.102
+        },
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.256
+        }
+      ]
+    },
+    {
+      "id": "fx-22",
+      "truth": "fringilla-coelebs",
+      "observedAt": "2027-02-11T09:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.772
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.317
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.057
+        }
+      ]
+    },
+    {
+      "id": "fx-23",
+      "truth": "turdus-merula",
+      "observedAt": "2026-12-14T06:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.757
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.419
+        },
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.131
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.14
+        }
+      ]
+    },
+    {
+      "id": "fx-24",
+      "truth": "fringilla-coelebs",
+      "observedAt": "2026-12-09T06:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.611
+        },
+        {
+          "taxonId": "parus-major",
+          "score": 0.057
+        },
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.029
+        },
+        {
+          "taxonId": "phylloscopus-collybita",
+          "score": 0.511
+        }
+      ]
+    },
+    {
+      "id": "fx-25",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-01-10T13:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.374
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.251
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.246
+        }
+      ]
+    },
+    {
+      "id": "fx-26",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-02-25T07:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.779
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.38
+        },
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.155
+        }
+      ]
+    },
+    {
+      "id": "fx-27",
+      "truth": "fringilla-coelebs",
+      "observedAt": "2027-01-25T06:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.808
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.312
+        }
+      ]
+    },
+    {
+      "id": "fx-28",
+      "truth": "cyanistes-caeruleus",
+      "observedAt": "2027-02-08T11:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.452
+        },
+        {
+          "taxonId": "parus-major",
+          "score": 0.226
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.247
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.39
+        }
+      ]
+    },
+    {
+      "id": "fx-29",
+      "truth": "dendrocopos-major",
+      "observedAt": "2027-01-24T15:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.588
+        },
+        {
+          "taxonId": "erithacus-rubecula",
+          "score": 0.09
+        },
+        {
+          "taxonId": "phylloscopus-collybita",
+          "score": 0.53
+        }
+      ]
+    },
+    {
+      "id": "fx-30",
+      "truth": null,
+      "observedAt": "2027-01-02T08:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.202
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.12
+        }
+      ]
+    },
+    {
+      "id": "fx-31",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-02-19T15:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.374
+        },
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.218
+        }
+      ]
+    },
+    {
+      "id": "fx-32",
+      "truth": "turdus-iliacus",
+      "observedAt": "2026-12-08T06:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.387
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.556
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.157
+        }
+      ]
+    },
+    {
+      "id": "fx-33",
+      "truth": "sitta-europaea",
+      "observedAt": "2027-02-10T10:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.576
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.361
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.276
+        }
+      ]
+    },
+    {
+      "id": "fx-34",
+      "truth": "parus-major",
+      "observedAt": "2026-12-21T12:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "parus-major",
+          "score": 0.949
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.322
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.263
+        },
+        {
+          "taxonId": "phylloscopus-collybita",
+          "score": 0.324
+        }
+      ]
+    },
+    {
+      "id": "fx-35",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2026-12-18T07:05:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.543
+        },
+        {
+          "taxonId": "parus-major",
+          "score": 0.165
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.386
+        }
+      ]
+    },
+    {
+      "id": "fx-36",
+      "truth": "turdus-merula",
+      "observedAt": "2027-02-21T08:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.812
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.383
+        },
+        {
+          "taxonId": "parus-major",
+          "score": 0.082
+        },
+        {
+          "taxonId": "erithacus-rubecula",
+          "score": 0.131
+        }
+      ]
+    },
+    {
+      "id": "fx-37",
+      "truth": "parus-major",
+      "observedAt": "2027-01-15T08:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "parus-major",
+          "score": 0.884
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.329
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.363
+        }
+      ]
+    },
+    {
+      "id": "fx-38",
+      "truth": "turdus-merula",
+      "observedAt": "2027-02-07T08:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.548
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.22
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.274
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.288
+        }
+      ]
+    },
+    {
+      "id": "fx-39",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-01-17T07:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.447
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.394
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.204
+        }
+      ]
+    },
+    {
+      "id": "fx-40",
+      "truth": "cyanistes-caeruleus",
+      "observedAt": "2026-12-10T12:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.569
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.335
+        }
+      ]
+    },
+    {
+      "id": "fx-41",
+      "truth": null,
+      "observedAt": "2027-01-28T15:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.316
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.121
+        }
+      ]
+    },
+    {
+      "id": "fx-42",
+      "truth": "sitta-europaea",
+      "observedAt": "2026-12-22T11:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.553
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.139
+        },
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.095
+        }
+      ]
+    },
+    {
+      "id": "fx-43",
+      "truth": "pyrrhula-pyrrhula",
+      "observedAt": "2027-02-27T11:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "pyrrhula-pyrrhula",
+          "score": 0.59
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.302
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.27
+        },
+        {
+          "taxonId": "turdus-philomelos",
+          "score": 0.261
+        }
+      ]
+    },
+    {
+      "id": "fx-44",
+      "truth": "certhia-familiaris",
+      "observedAt": "2027-01-10T10:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.745
+        },
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.881
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.238
+        }
+      ]
+    },
+    {
+      "id": "fx-45",
+      "truth": "dendrocopos-major",
+      "observedAt": "2027-01-21T06:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "dendrocopos-major",
+          "score": 0.562
+        },
+        {
+          "taxonId": "turdus-iliacus",
+          "score": 0.216
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.181
+        }
+      ]
+    },
+    {
+      "id": "fx-46",
+      "truth": "fringilla-coelebs",
+      "observedAt": "2026-12-08T12:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "fringilla-coelebs",
+          "score": 0.702
+        },
+        {
+          "taxonId": "turdus-merula",
+          "score": 0.265
+        }
+      ]
+    },
+    {
+      "id": "fx-47",
+      "truth": null,
+      "observedAt": "2027-01-28T13:20:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "erithacus-rubecula",
+          "score": 0.271
+        },
+        {
+          "taxonId": "cyanistes-caeruleus",
+          "score": 0.378
+        }
+      ]
+    },
+    {
+      "id": "fx-48",
+      "truth": "sitta-europaea",
+      "observedAt": "2026-12-27T13:40:00Z",
+      "timeZone": "Europe/Warsaw",
+      "scores": [
+        {
+          "taxonId": "sitta-europaea",
+          "score": 0.4
+        },
+        {
+          "taxonId": "certhia-familiaris",
+          "score": 0.393
+        },
+        {
+          "taxonId": "parus-major",
+          "score": 0.079
+        }
+      ]
+    }
+  ]
+}

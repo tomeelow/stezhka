@@ -17,13 +17,13 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 1's code is done and verified on desktop; it waits on the real-phone checks in its "Done when", as Phase 0 waits on the spike runs. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 3 (field journal and species pages). Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
 | 0 | Setup and risk spikes | Winter | in progress |
 | 1 | Foundations: notebook look, languages, storage, species pack | Winter | in progress |
-| 2 | Honest identification core | Winter | todo |
+| 2 | Honest identification core | Winter | done |
 | 3 | Field journal and species pages | Winter | todo |
 | 4 | Listen: birds with the live spectrogram | Winter | todo |
 | 5 | Snap: trees from bark and buds | Winter | todo |
@@ -167,7 +167,7 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 | 004 | Snap through Pl@ntNet with an offline queue. Key handling: Pl@ntNet's "expose my API key" option, or a one-function proxy | open |
 | 005 | Hosting: GitHub Pages, deployed by GitHub Actions. Cloudflare Pages caps files at 25 MiB, and the model is 68 MB. | proposed |
 | 006 | Tracks: a measurement-driven scoring key over a hand-built feature table, not an image classifier. There is no open dataset of central-European tracks, and the measurements double as the clues. | proposed |
-| 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | proposed |
+| 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | accepted; thresholds provisional |
 | 008 | Heading font for Cyrillic: Literata for Ukrainian headings, beside Fraunces | accepted |
 
 ---
@@ -300,20 +300,20 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 
 **Goal:** `src/identify/`, a pure TypeScript module that every sense feeds. This is the heart of the project, and the most heavily tested code in the repo.
 
-- [ ] Types: `Identification`, `Candidate`, `Clue`, `Evidence`, `EvidenceRef`, `HelpHint`
-- [ ] Place-and-season prior from the pack:
+- [x] Types: `Identification`, `Candidate`, `Clue`, `Evidence`, `EvidenceRef`, `HelpHint` (`src/identify/types.ts`, zod schemas the notebook import also checks)
+- [x] Place-and-season prior from the pack (`prior.ts`, weeks on the find's local calendar in `week.ts`):
   - outside the region → *ruled out*, with the reason available to show
   - out of season → *unlikely*, down-weighted
-- [ ] Combine: weight ∝ calibrated evidence score × prior; normalise over the candidates plus "something else"
-- [ ] Calibration per identifier (temperature or isotonic scaling). Parameters are fitted by the evaluation script and stored in `src/config/` with the hash of the evaluation set.
-- [ ] Decision rule and "what would help" hints, sketched below
-- [ ] Display rounding: whole percents; candidates under the display floor fold into "something else"
-- [ ] Property tests:
+- [x] Combine: weight ∝ calibrated evidence score × prior; normalise over the candidates plus "something else"
+- [x] Calibration per identifier (temperature scaling, ADR-007). Parameters are fitted by the evaluation script and stored in `src/config/` with the hash of the evaluation set.
+- [x] Decision rule and "what would help" hints, sketched below (`decide.ts`; each sense supplies its hints)
+- [x] Display rounding: whole percents (largest remainder, summing to 100); candidates under the display floor fold into "something else"
+- [x] Property tests:
   - probabilities and "something else" sum to 1
   - a ruled-out species never appears
   - every candidate has at least one clue with an evidence reference
   - below the thresholds the result is `unknown`
-- [ ] Evaluation harness `scripts/eval`: imports `src/identify/` and reports top-1, top-3, calibration error with a reliability plot, how often it answers, and accuracy when it does
+- [x] Evaluation harness `scripts/eval`: imports `src/identify/` and reports top-1, top-3, calibration error with a reliability plot, how often it answers, and accuracy when it does
 
 ```ts
 function decide(scored: Scored[], cfg: DecisionConfig): Identification {
@@ -556,6 +556,8 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | **Stezhka Snap (bark and buds)** | — | — | — | — | — | — | — |
 | **Stezhka Tracks** | — | — | — | — | — | — | — |
 
+Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthetic: it tests the harness, and its numbers belong nowhere in this table.
+
 ---
 
 ## Common pitfalls
@@ -622,3 +624,4 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | 2026-12-09 | Notebook look: tokens with contrast and lightness tests, self-hosted fonts (ADR-008: Literata), seeded drawn primitives, icon family, type specimen, home screen with the three senses | `feat/notebook-look` |
 | 2026-12-09 | Storage: Dexie schema v1 with forward-only migrations, persistent storage and install nudge, whole-notebook export and import (a fixture find survives closing and moves to a fresh profile in Chromium) | `feat/notebook-storage` |
 | 2026-12-09 | Species pack v1: 115 birds, 26 mammals, 26 trees with names from BirdNET's taxonomy and Wikidata, geomodel presence, habitats, sensitivity, group sketches; zero gaps; generated credits page | `feat/species-pack` |
+| 2026-12-09 | Identification core: place-and-season prior, temperature calibration, decision rule with "I don't know", whole-percent display, property tests; `pnpm eval` prints the honesty table on a synthetic fixture set and refuses to calibrate on it (ADR-007 accepted) | `feat/identify-core` |

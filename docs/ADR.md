@@ -106,6 +106,29 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 
 ---
 
+## ADR-007 — Probabilities: prior × calibrated evidence, with "something else" and "I don't know"
+
+**Status:** accepted (2026-12-09); thresholds provisional until the first real evaluation in Phase 4.
+
+**Context.** Identifier scores aren't probabilities: BirdNET's are per-species sigmoids that don't sum to 1, Pl@ntNet's are uncalibrated, and the Tracks key will produce match scores. The app must show percentages that mean something, rule out species that don't live here, down-weight those out of season, and say "I don't know" when the evidence is thin.
+
+**Decision.** One scorer, `src/identify/`, used by the app and by `scripts/eval`:
+1. **Calibrate** each raw score by temperature scaling of its logit, one temperature per identifier, fitted on half of a real evaluation set and stored with the set's hash in `src/config/calibration.ts` (`pnpm eval <set> --write`, which refuses synthetic sets).
+2. **Prior** from the pack: a species not in the regional pack is ruled out and listed as such; otherwise its weight is multiplied by its presence that week (the pack's 48-week year, on the local calendar of the find), floored at `minSeasonWeight` so out of season is unlikely, never impossible. Every candidate carries the season clue.
+3. **Normalise** over the candidates plus a fixed "something else" weight, keep the top `maxCandidates`, and fold anything below `displayFloor` into "something else".
+4. **Decide:** below `minTopProbability`, or above `maxSomethingElse`, the answer is `unknown` with the sense's hints.
+5. **Display** whole percents by largest remainder, so the shown numbers sum to 100.
+
+All numbers live in `src/config/identify.ts`. `scripts/eval` reports top-1, top-3, expected calibration error with a reliability plot, how often it answers, and accuracy when it does, measured on the half not used for fitting, beside the raw identifier.
+
+**Alternatives.** Isotonic regression (more flexible, needs far more data than a first evaluation set has); softmax over BirdNET's logits (assumes exactly one species is singing); dropping out-of-season species (hides the reason, which the honesty rule forbids).
+
+**Known limit.** The winter pack lists only winter birds, so a summer visitor heard early (a Song Thrush in February) is ruled out as "not in the region" rather than down-weighted. The spring pack (Phase 7) widens the list to the whole year; until then the reason shown should say "not expected around here now".
+
+**What would change our mind.** A reliability plot that temperature scaling can't straighten (then isotonic, once the set is large enough), or a "something else" weight that has to differ by habitat or hour.
+
+---
+
 ## ADR-008 — Literata for Ukrainian headings
 
 **Status:** accepted (2026-12-09)
