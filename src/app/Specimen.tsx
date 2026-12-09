@@ -3,6 +3,8 @@ import { catalogues, intlTag, LOCALES, type Locale } from '../i18n/locale';
 import { useT } from '../i18n/useT';
 import { DrawnButton, Frame, GraphPaper, InkLine, Wash } from '../ui/draw/Drawn';
 import { Icon, ICON_NAMES } from '../ui/icons';
+import { SKETCHES } from '../pack/schema';
+import { SketchImage } from '../pack/SketchImage';
 import { href } from './route';
 import { SENSES } from './Home';
 
@@ -64,6 +66,15 @@ function SpecimenSheet({ locale }: { locale: Locale }) {
       </div>
       <InkLine seed={`specimen-dash-${locale}`} dashed />
       <GraphPaper />
+
+      <h3>{t('specimen.sketches')}</h3>
+      <ul className="sketches">
+        {SKETCHES.map((sketch) => (
+          <li key={sketch} className="swatch-track">
+            <SketchImage sketch={sketch} />
+          </li>
+        ))}
+      </ul>
 
       <h3>{t('specimen.icons')}</h3>
       <div className="icons">

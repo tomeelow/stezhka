@@ -36,7 +36,7 @@ export default tseslint.config(
     rules: reactHooks.configs.recommended.rules,
   },
   {
-    files: ['scripts/**', 'e2e/**', '*.config.{ts,js}'],
+    files: ['scripts/**', 'data/**', 'e2e/**', '*.config.{ts,js}'],
     languageOptions: { globals: globals.node },
   },
   // Module boundaries: network calls only in src/clients/, and src/identify/ stays pure.

@@ -1,0 +1,108 @@
+import { z } from 'zod';
+
+/**
+ * The species pack: the one source for names, weekly presence, habitats, sensitivity and
+ * illustration credits. `scripts/build-pack.ts` writes it and the app loads it, both
+ * through this schema.
+ */
+
+export const HABITATS = [
+  'forest',
+  'park',
+  'town',
+  'water',
+  'wetland',
+  'farmland',
+  'meadow',
+] as const;
+export type Habitat = (typeof HABITATS)[number];
+
+/** Stezhka's own group sketches, until species plates arrive with the species pages. */
+export const SKETCHES = [
+  'songbird',
+  'corvid',
+  'woodpecker',
+  'waterfowl',
+  'wader',
+  'raptor',
+  'owl',
+  'pigeon',
+  'gamebird',
+  'gull',
+  'canid',
+  'felid',
+  'deer',
+  'boar',
+  'hare',
+  'squirrel',
+  'mustelid',
+  'beaver',
+  'hedgehog',
+  'rodent',
+  'broadleaf',
+  'conifer',
+] as const;
+export type Sketch = (typeof SKETCHES)[number];
+
+export const WEEKS = 48; // BirdNET's year: four "weeks" a month
+
+const text = z.string().trim().min(1);
+const localised = z.object({ en: text, uk: text });
+
+/** Where a piece of data came from, under what licence. Credits are generated from these. */
+export const source = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  title: text,
+  url: z.url(),
+  licence: text,
+  attribution: text,
+});
+export type Source = z.infer<typeof source>;
+
+const nameRef = z.object({ source: z.string(), ref: z.string() });
+
+export const species = z
+  .object({
+    /** The Latin name in kebab case, e.g. `parus-major`: the taxonId finds refer to */
+    id: z.string().regex(/^[a-z]+(-[a-z]+)+$/),
+    latin: text,
+    group: z.enum(['bird', 'mammal', 'tree']),
+    /** The senses that can find it */
+    findBy: z.array(z.enum(['listen', 'snap', 'tracks'])).min(1),
+    names: localised,
+    /** Where each name was taken from: no machine translation */
+    nameRefs: z.object({ en: nameRef, uk: nameRef }),
+    /** How likely it is around here in each of the 48 weeks, 0–1 */
+    presence: z.array(z.number().min(0).max(1)).length(WEEKS),
+    presenceSource: z.string(),
+    habitats: z.array(z.enum(HABITATS)).min(1),
+    /** Locations are coarsened on every share (nests, dens, rare breeders) */
+    sensitive: z.boolean(),
+    sketch: z.enum(SKETCHES),
+    /** Winter features of a tree, for its species page (never a clue) */
+    winter: z.object({ bark: localised, buds: localised }).nullable(),
+  })
+  .refine((s) => (s.group === 'tree') === (s.winter !== null), {
+    error: 'Trees, and only trees, describe their bark and buds',
+  });
+export type Species = z.infer<typeof species>;
+
+export const pack = z.object({
+  /** A hash of everything below: finds record which pack produced them */
+  version: z.string().regex(/^[0-9a-f]{12}$/),
+  region: z.object({
+    name: localised,
+    points: z.array(z.object({ lat: z.number(), lon: z.number() })).min(1),
+  }),
+  sources: z.array(source).min(1),
+  /** Each drawing's hash, so changing a sketch changes the pack version */
+  sketches: z.array(
+    z.object({
+      id: z.enum(SKETCHES),
+      source: z.string(),
+      sha256: z.string().regex(/^[0-9a-f]{64}$/),
+    }),
+  ),
+  species: z.array(species).min(1),
+});
+export type Pack = z.infer<typeof pack>;

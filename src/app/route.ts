@@ -4,7 +4,15 @@ import { useEffect, useState } from 'react';
  * Hash routes: they work under any base path and from the home-screen app without
  * server rewrites, which GitHub Pages can't do.
  */
-export const ROUTES = ['home', 'listen', 'snap', 'tracks', 'backup', 'specimen'] as const;
+export const ROUTES = [
+  'home',
+  'listen',
+  'snap',
+  'tracks',
+  'backup',
+  'credits',
+  'specimen',
+] as const;
 export type Route = (typeof ROUTES)[number];
 
 function isRoute(name: string): name is Route {

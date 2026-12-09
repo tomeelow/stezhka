@@ -75,6 +75,17 @@ export const en = {
     'This browser couldn’t store the notebook (in private browsing it can’t). Nothing was changed.',
   'backup.notANotebook': 'That file isn’t a Stezhka backup, or it is damaged. Nothing was changed.',
 
+  'home.credits': 'Credits',
+  'credits.title': 'Credits',
+  'credits.intro':
+    'Stezhka stands on other people’s work. Every name, map of the seasons and drawing it uses comes from here.',
+  'credits.pack': 'Species pack {version}',
+  'credits.packSummary':
+    '{birds, plural, one {# bird} other {# birds}}, {mammals, plural, one {# mammal} other {# mammals}} and {trees, plural, one {# tree} other {# trees}} of {region}.',
+  'credits.app': 'In the app',
+  'credits.licence': 'Licence: {licence}',
+  'specimen.sketches': 'Sketches',
+
   'language.label': 'Language',
   'language.en': 'English',
   'language.uk': 'Українська',

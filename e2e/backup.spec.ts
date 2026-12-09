@@ -51,6 +51,8 @@ test('a find survives closing the app, then a backup into a fresh profile', asyn
   await page.goto('/');
   await expect(page.getByText(NOTE)).toBeVisible();
   await expect(page.getByText('heard · 9:12')).toBeVisible();
+  await expect(page.getByText('Great Tit')).toBeVisible();
+  await expect(page.getByText('Parus major')).toBeVisible();
 
   await page.goto('/#/backup');
   await expect(page.getByText('1 find in this notebook')).toBeVisible();

@@ -97,6 +97,7 @@ button {
   display: inline-flex;
   align-items: center;
   min-height: var(--touch-target);
+  min-width: var(--touch-target);
   font-weight: 600;
   text-decoration: none;
 }
@@ -368,4 +369,36 @@ button {
   ::view-transition-new(*) {
     animation: none;
   }
+}
+
+/* Species sketches */
+.sketch {
+  display: inline-block;
+  flex: none;
+  background-color: currentColor;
+  mask: var(--sketch) center / contain no-repeat;
+}
+.sketches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(4.5rem, 1fr));
+  gap: var(--space-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sketches li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+/* Credits */
+.credits {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
 }

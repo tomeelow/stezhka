@@ -18,7 +18,9 @@
     "test": "vitest run",
     "verify": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test",
     "e2e": "playwright test",
-    "fetch-models": "node scripts/fetch-models.ts"
+    "fetch-models": "node scripts/fetch-models.ts",
+    "build-pack": "node scripts/build-pack.ts",
+    "fetch-names": "node scripts/fetch-names.ts"
   },
   "dependencies": {
     "@fontsource-variable/caveat": "5.3.1",
