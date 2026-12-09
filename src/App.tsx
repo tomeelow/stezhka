@@ -1,18 +1,18 @@
-import { LanguageSwitch } from './i18n/LanguageSwitch';
-import { useT } from './i18n/useT';
+import { Home, SENSES } from './app/Home';
+import { useRoute } from './app/route';
+import { SensePage } from './app/SensePage';
+import { Specimen } from './app/Specimen';
 import { UpdatePrompt } from './pwa/UpdatePrompt';
+import { InkDefs } from './ui/draw/Drawn';
 
 export function App() {
-  const t = useT();
+  const route = useRoute();
+  const sense = SENSES.find((candidate) => candidate.route === route);
   return (
-    <main>
-      <h1>{t('app.name')}</h1>
-      <p>{t('app.tagline')}</p>
-      <LanguageSwitch />
-      <p>
-        <a href={`${import.meta.env.BASE_URL}spikes/`}>Phase 0 spikes</a>
-      </p>
+    <>
+      <InkDefs />
+      {route === 'specimen' ? <Specimen /> : sense ? <SensePage sense={sense} /> : <Home />}
       <UpdatePrompt />
-    </main>
+    </>
   );
 }

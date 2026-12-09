@@ -168,7 +168,7 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 | 005 | Hosting: GitHub Pages, deployed by GitHub Actions. Cloudflare Pages caps files at 25 MiB, and the model is 68 MB. | proposed |
 | 006 | Tracks: a measurement-driven scoring key over a hand-built feature table, not an image classifier. There is no open dataset of central-European tracks, and the measurements double as the clues. | proposed |
 | 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | proposed |
-| 008 | Heading font for Cyrillic: Fraunces has no Cyrillic, so pick a fallback serif that sits well beside it | open (Phase 1) |
+| 008 | Heading font for Cyrillic: Literata for Ukrainian headings, beside Fraunces | accepted |
 
 ---
 
@@ -235,21 +235,22 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 
 ### The notebook look
 
-- [ ] `src/ui/tokens.ts`: the brief's palette, type scale and spacing
-- [ ] Darker text variants of sky blue and ochre. Measured against paper: sky blue `#5B7F96` reaches 3.6:1 and ochre `#A8741F` 3.4:1, short of 4.5:1. Moss (5.1:1) and rust (5.2:1) pass.
-- [ ] Unit test: every text/background token pair reaches 4.5:1 on both paper colours
-- [ ] Lightness separation for discovery types. Moss and rust have almost the same relative luminance (0.124 and 0.121), so shift one until all three types are distinct in a greyscale screenshot.
-- [ ] Self-hosted fonts with Cyrillic subsets: Inter and Caveat have them. Fraunces doesn't, so settle ADR-008.
-- [ ] A type specimen page in English and Ukrainian
-- [ ] Drawn primitives:
+- [x] `src/ui/tokens.ts`: the brief's palette, type scale and spacing
+  - Exposed as CSS variables; a test fails on raw hex colours anywhere else in `src/` (spikes excepted).
+- [x] Darker text variants of sky blue and ochre (`#4C6B7E`, 4.8:1; `#8A5F19`, 4.8:1). Measured against paper: sky blue `#5B7F96` reaches 3.6:1 and ochre `#A8741F` 3.4:1, short of 4.5:1. Moss (5.1:1) and rust (5.2:1) pass.
+- [x] Unit test: every text/background token pair reaches 4.5:1 on both paper colours
+- [x] Lightness separation for discovery types. The mark rust is `#7A3A21` (text rust stays `#9C4A2A`); a test keeps every pair of discovery colours at 1.35:1 or more. Moss and rust have almost the same relative luminance (0.124 and 0.121), so shift one until all three types are distinct in a greyscale screenshot.
+- [x] Self-hosted fonts with Cyrillic subsets: Inter and Caveat have them. Fraunces doesn't, so settle ADR-008. (Literata, accepted.)
+- [x] A type specimen page in English and Ukrainian (`#/specimen`)
+- [x] Drawn primitives (`src/ui/draw/`, seeded by each element's name):
   - seeded wobbly frame and button
   - watercolour wash (SVG filter)
   - ink line with draw-in
   - dashed style for "not yet found / uncertain"
   - graph paper
-- [ ] Icon family as uneven-stroke SVG line drawings: bird, leaf, paw print, notebook, map
-- [ ] `prefers-reduced-motion` switches off draw-ins and page turns
-- [ ] Home screen: three senses, each one tap away
+- [x] Icon family as uneven-stroke SVG line drawings: bird, leaf, paw print, notebook, map (plus collection)
+- [x] `prefers-reduced-motion` switches off draw-ins and page turns (checked in Playwright)
+- [x] Home screen: three senses, each one tap away. Each leads to a placeholder until its phase lands; touch targets are checked in Playwright.
 
 ### Languages
 
@@ -609,3 +610,4 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | 2026-12-08 | Winter order set back to the brief's: Listen → Snap → Tracks (least data last); Fieldbook mockups linked | — |
 | 2026-12-08 | Phase 0 code: PWA shell with lint, format, unit and end-to-end tests, CI and deploy workflows; streaming 32 kHz resampler; BirdNET+ V3.0 and geomodel worker; checked model cache; three spike pages. The spikes pass on desktop Chromium. Deploy and phone runs are next. | — |
 | 2026-12-09 | Languages: `react-intl` with `en` and `uk` catalogues, a language switch, tested Ukrainian plurals and diary dates in the capture time zone | `feat/i18n` |
+| 2026-12-09 | Notebook look: tokens with contrast and lightness tests, self-hosted fonts (ADR-008: Literata), seeded drawn primitives, icon family, type specimen, home screen with the three senses | `feat/notebook-look` |

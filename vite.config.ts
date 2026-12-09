@@ -1,8 +1,9 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { surface } from './src/ui/tokens.ts';
 
-const PAPER = '#F3ECDC';
+const PAPER = surface.paper;
 
 export default defineConfig({
   // GitHub Pages serves the app under /<repository>/; the deploy workflow sets BASE_PATH
@@ -34,7 +35,7 @@ export default defineConfig({
       workbox: {
         // The shell is precached. Models are cached by src/clients/models.ts after a
         // checksum check, so the service worker leaves /models/ alone.
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest,woff2}'],
         globIgnores: ['models/**'],
         navigateFallbackDenylist: [/\/models\//],
         runtimeCaching: [
