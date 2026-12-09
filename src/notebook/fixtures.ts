@@ -1,3 +1,5 @@
+// Type-only imports: scripts/test-notebook.ts runs this file directly in Node
+import type { BackupFile } from './backup';
 import type { Media, Observation } from './observation';
 
 /** A heard great tit with a clip, as Listen will save one. For tests only. */
@@ -46,4 +48,25 @@ export function fixtureFind(id = 'find-1'): { observation: Observation; media: M
       blob: new Blob([new Uint8Array([82, 73, 70, 70, 0, 1, 2, 3, 255])], { type: 'audio/wav' }),
     },
   };
+}
+
+/** A backup file holding the fixture find, as the Backup page would save it. */
+export async function fixtureBackupJson(): Promise<string> {
+  const { observation, media } = fixtureFind();
+  const bytes = new Uint8Array(await media.blob.arrayBuffer());
+  const file: BackupFile = {
+    format: 'stezhka-notebook',
+    version: 1,
+    exportedAt: '2026-12-09T10:00:00.000Z',
+    observations: [observation],
+    media: [
+      {
+        id: media.id,
+        observationId: media.observationId,
+        type: media.blob.type,
+        base64: btoa(String.fromCharCode(...bytes)),
+      },
+    ],
+  };
+  return JSON.stringify(file);
 }

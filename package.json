@@ -20,7 +20,9 @@
     "e2e": "playwright test",
     "fetch-models": "node scripts/fetch-models.ts",
     "build-pack": "node scripts/build-pack.ts",
-    "fetch-names": "node scripts/fetch-names.ts"
+    "fetch-names": "node scripts/fetch-names.ts",
+    "test-notebook": "node scripts/test-notebook.ts",
+    "phone": "pnpm build && pnpm test-notebook && node scripts/phone.ts"
   },
   "dependencies": {
     "@fontsource-variable/caveat": "5.3.1",
