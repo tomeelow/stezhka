@@ -1,5 +1,6 @@
 import { useRegisterSW } from 'virtual:pwa-register/react';
 import { useT } from '../i18n/useT';
+import { DrawnButton, Frame } from '../ui/draw/Drawn';
 
 /** A new version waits until the user says so: reloading mid-recording would lose it. */
 export function UpdatePrompt() {
@@ -10,11 +11,12 @@ export function UpdatePrompt() {
   } = useRegisterSW();
   if (!needRefresh) return null;
   return (
-    <div className="update" role="status">
+    <div className="update framed" role="status">
+      <Frame seed="update-prompt" />
       <span>{t('update.ready')}</span>
-      <button type="button" onClick={() => void updateServiceWorker(true)}>
+      <DrawnButton seed="update-reload" onClick={() => void updateServiceWorker(true)}>
         {t('update.reload')}
-      </button>
+      </DrawnButton>
     </div>
   );
 }

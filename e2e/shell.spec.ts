@@ -11,16 +11,16 @@ test.use({ locale: 'en-GB' });
 
 test('opens the shell', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByRole('heading', { name: 'Stezhka' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Field notebook' })).toBeVisible();
 });
 
 test('switches to Ukrainian and remembers it', async ({ page }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Українська' }).click();
-  await expect(page.getByRole('heading', { name: 'Стежка' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Польовий щоденник' })).toBeVisible();
   await expect(page.locator('html')).toHaveAttribute('lang', 'uk');
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Стежка' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Польовий щоденник' })).toBeVisible();
 });
 
 test('is installable: a manifest with standalone display and 192/512 icons', async ({ page }) => {
@@ -42,7 +42,7 @@ test('opens offline after the first visit', async ({ page, context, browserName 
   await context.setOffline(true);
 
   await page.reload();
-  await expect(page.getByRole('heading', { name: 'Stezhka' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Field notebook' })).toBeVisible();
   await page.goto('/spikes/');
   await expect(page.getByRole('heading', { name: 'Phase 0 spikes' })).toBeVisible();
 });

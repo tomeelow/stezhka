@@ -1,3 +1,4 @@
+import { DrawnButton } from '../ui/draw/Drawn';
 import { useLocale } from './I18nProvider';
 import { LOCALES } from './locale';
 import { useT } from './useT';
@@ -8,9 +9,9 @@ export function LanguageSwitch() {
   return (
     <div className="language-switch" role="group" aria-label={t('language.label')}>
       {LOCALES.map((option) => (
-        <button
+        <DrawnButton
           key={option}
-          type="button"
+          seed={`language-${option}`}
           lang={option}
           aria-pressed={option === locale}
           onClick={() => {
@@ -18,7 +19,7 @@ export function LanguageSwitch() {
           }}
         >
           {t(`language.${option}`)}
-        </button>
+        </DrawnButton>
       ))}
     </div>
   );

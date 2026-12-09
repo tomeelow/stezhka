@@ -1,8 +1,19 @@
+import { mark, surface } from '../ui/tokens';
+
 /** Draws one spectrogram column per call at the right edge, scrolling the rest left. */
 
 const MAX_HZ = 12000; // birdsong lives below this
 const MIN_DB = -110;
 const MAX_DB = -30;
+
+function rgb(hex: string): [number, number, number] {
+  const n = Number.parseInt(hex.slice(1), 16);
+  return [n >> 16, (n >> 8) & 255, n & 255];
+}
+
+// Ink on paper: quiet is paper, loud is ink
+const QUIET = rgb(surface.paper);
+const LOUD = rgb(mark.ink);
 
 export function drawSpectrogramColumn(
   context: CanvasRenderingContext2D,
@@ -18,10 +29,7 @@ export function drawSpectrogramColumn(
   for (let bin = 0; bin < bins; bin++) {
     const db = spectrum[bin] ?? MIN_DB;
     const level = Math.min(1, Math.max(0, (db - MIN_DB) / (MAX_DB - MIN_DB)));
-    // Ink on paper: quiet is paper (#F3ECDC), loud is ink (#2A2722)
-    const r = Math.round(243 + (42 - 243) * level);
-    const g = Math.round(236 + (39 - 236) * level);
-    const b = Math.round(220 + (34 - 220) * level);
+    const [r, g, b] = QUIET.map((quiet, i) => Math.round(quiet + ((LOUD[i] ?? 0) - quiet) * level));
     context.fillStyle = `rgb(${String(r)} ${String(g)} ${String(b)})`;
     context.fillRect(
       width - columnWidth,

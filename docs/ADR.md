@@ -103,3 +103,17 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 - If ADR-004 needs a proxy for the Pl@ntNet key, that becomes a separate tiny function, decided in Phase 5.
 
 **What would change our mind.** Bandwidth limits, or a need for custom response headers (for example cross-origin isolation for multi-threaded inference).
+
+---
+
+## ADR-008 — Literata for Ukrainian headings
+
+**Status:** accepted (2026-12-09)
+
+**Context.** The brief sets headings in Fraunces, which ships Latin, Latin Extended and Vietnamese only. Ukrainian headings would otherwise fall back to whatever serif the phone has.
+
+**Decision.** Ukrainian headings (`:lang(uk)`) are set wholly in **Literata**, a book serif with Cyrillic and a variable optical-size axis like Fraunces'. English headings stay in Fraunces, with Literata behind it in the stack for any stray Cyrillic. Latin species names stay in Fraunces italic in both languages. All fonts are self-hosted through pinned `@fontsource-variable` packages; `src/ui/fonts.css` loads only the Latin, Latin Extended and Cyrillic subsets that are used (about 650 KB, precached).
+
+**Alternatives.** Lora (softer, more calligraphic), PT Serif (designed for Cyrillic first, more sober), EB Garamond.
+
+**What would change our mind.** Ukrainian headings that read as a different voice from the English ones on a real phone, or a Fraunces release with Cyrillic.
