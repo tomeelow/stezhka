@@ -28,7 +28,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 | 4 | Listen: birds with the live spectrogram | Winter | in progress |
 | 5 | Snap: trees from bark and buds | Winter | in progress |
 | 6 | Tracks in the snow | Winter | in progress |
-| W | Winter release | Winter | todo |
+| W | Winter release | Winter | in progress |
 | 7 | Spring pack; Listen becomes the main mode | Spring | todo |
 | 8 | Snap: leaves and flowers | Spring | todo |
 | 9 | Dawn chorus recorder | Spring | todo |
@@ -456,7 +456,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
   - time to interactive on a mid-range phone
   - the model loads only when Listen is first opened
 - [ ] Credits page complete; licences audited
-- [ ] Notebook export and import tested across a schema migration
+- [x] Notebook export and import tested across a schema migration: a notebook saved under version 1, upgraded, exports and imports whole, and a backup written before place names existed still imports (`src/notebook/backup.test.ts`)
 
 **Done when:** every item above is ticked and logged.
 
@@ -637,3 +637,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Tracks table, edition 2: cited rows for domestic dog, raccoon dog, moose, beaver, stone marten, polecat and pheasant (State Forests' "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile); fox gains its X-test and stride. The fox/dog and marten split tests replace their `todo`s. Then raccoon and brown rat (BioKIDS, Cornell IPM), and a "bird's foot?" question that weighs every species by its pack group, so the 10 birds without rows stop holding mammal prints at "I don't know" (ADR-006). A find page now shows a photo no clue points at (a measured print's), in its true proportions | `feat/tracks-more-rows` |
 | 2026-12-10 | Tracks table, edition 3: the rock dove's length from BioKIDS' bird key ("a little over 2 inches"), the same species as America's pigeon. 9 birds still have no size from any source found; a test checks a 5 cm bird's print ranks the pigeon first | `feat/tracks-pigeon-row` |
 | 2026-12-10 | axe through Playwright (`@axe-core/playwright`, dev only): no serious or critical WCAG 2.2 A/AA violation on any page in either language, nor on a find page. A check with an unlabelled button and an image without alt confirmed it catches them. The manual VoiceOver and TalkBack pass remains | `feat/a11y-axe` |
+| 2026-12-10 | Backup across a schema migration: a version-1 notebook, upgraded, exports and imports whole, and a pre-place-name backup file imports with no place name. Every field added since the first backup format is optional or defaulted, so old files stay readable; removing `placeName`'s default fails the test | `test/backup-across-migration` |

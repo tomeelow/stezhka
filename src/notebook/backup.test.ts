@@ -1,7 +1,8 @@
 import 'fake-indexeddb/auto';
+import { Dexie } from 'dexie';
 import { afterEach, describe, expect, it } from 'vitest';
 import { backupFile, backupFileName, exportNotebook, importNotebook } from './backup';
-import { openNotebook, type NotebookDb } from './db';
+import { openNotebook, SCHEMA, type NotebookDb } from './db';
 import { fixtureFind } from './fixtures';
 
 const open: NotebookDb[] = [];
@@ -111,6 +112,54 @@ describe('export and import', () => {
     expect(backupFileName(new Date('2026-12-09T10:00:00Z'))).toBe(
       'stezhka-notebook-2026-12-09.json',
     );
+  });
+});
+
+describe('export and import across a schema migration', () => {
+  /** A find as version 1 stored it: before place names existed */
+  function v1Find() {
+    const { observation, media } = fixtureFind();
+    const old: Partial<typeof observation> = { ...observation };
+    delete old.placeName;
+    return { old, observation: { ...observation, placeName: null }, media };
+  }
+
+  it('carries a notebook saved under version 1 whole, once upgraded, into a fresh one', async () => {
+    const name = `test-${crypto.randomUUID()}`;
+    const { old, observation, media } = v1Find();
+    const first = SCHEMA[0];
+    if (!first) throw new Error('no schema');
+    const v1 = new Dexie(name);
+    v1.version(first.version).stores(first.stores);
+    await v1.table('observations').add(old);
+    await v1.table('media').add(media);
+    v1.close();
+
+    const upgraded = openNotebook(name);
+    open.push(upgraded);
+    const target = fresh();
+    expect(await importNotebook(target, await exportNotebook(upgraded))).toEqual({
+      ok: true,
+      added: 1,
+      kept: 0,
+    });
+    expect(await target.observations.get(observation.id)).toEqual(observation);
+    const clip = await target.media.get(media.id);
+    expect(new Uint8Array(await (clip?.blob ?? new Blob()).arrayBuffer())).toEqual(
+      new Uint8Array(await media.blob.arrayBuffer()),
+    );
+  });
+
+  it('imports a backup written before place names existed, the finds getting none', async () => {
+    const { old, observation } = v1Find();
+    const file = backupFile.parse(
+      JSON.parse(await (await exportNotebook(await withFind())).text()),
+    );
+    const written = new Blob([JSON.stringify({ ...file, observations: [old] })]);
+
+    const target = fresh();
+    expect(await importNotebook(target, written)).toEqual({ ok: true, added: 1, kept: 0 });
+    expect(await target.observations.get(observation.id)).toEqual(observation);
   });
 });
 
