@@ -1,3 +1,4 @@
+import { LICENCES_FILE } from '../config/offline';
 import { useLocale } from '../i18n/I18nProvider';
 import { useT } from '../i18n/useT';
 import { PACK } from '../pack/pack';
@@ -15,6 +16,13 @@ const APP_SOURCES: Source[] = [
     licence: 'Apache-2.0, with the BirdNET acceptable use policy',
     attribution:
       'K. Lisa Yang Center for Conservation Bioacoustics and Chemnitz University of Technology. Neither endorses Stezhka.',
+  },
+  {
+    id: 'plantnet',
+    title: 'Pl@ntNet identification API',
+    url: 'https://my.plantnet.org/',
+    licence: 'Pl@ntNet API terms of use, through your own key',
+    attribution: 'Pl@ntNet, a project of Cirad, INRAE, Inria and IRD. It does not endorse Stezhka.',
   },
   ...[
     ['fraunces', 'Fraunces', 'Undercase Type, Phaedra Charles, Flavia Zimbardi'],
@@ -70,6 +78,9 @@ export function Credits() {
         <h2 id="credits-app">{t('credits.app')}</h2>
         <InkLine seed="credits-app" />
         <SourceList sources={APP_SOURCES} />
+        <a className="text-link" href={`${import.meta.env.BASE_URL}${LICENCES_FILE}`}>
+          {t('credits.code')}
+        </a>
       </section>
     </main>
   );

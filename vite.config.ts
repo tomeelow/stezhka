@@ -1,10 +1,12 @@
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
-import { RUNTIME_CACHE } from './src/config/offline.ts';
+import { licences } from './scripts/lib/licences.ts';
+import { LICENCES_FILE, RUNTIME_CACHE } from './src/config/offline.ts';
 import { surface } from './src/ui/tokens.ts';
 
 const PAPER = surface.paper;
+const LICENCES = licences();
 
 export default defineConfig({
   // GitHub Pages serves the app under /<repository>/; the deploy workflow sets BASE_PATH
@@ -36,7 +38,7 @@ export default defineConfig({
       workbox: {
         // The shell is precached. Models are cached by src/clients/models.ts after a
         // checksum check, so the service worker leaves /models/ alone.
-        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest,woff2}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,webmanifest,woff2}', LICENCES_FILE],
         globIgnores: ['models/**'],
         navigateFallbackDenylist: [/\/models\//],
         runtimeCaching: [
@@ -49,12 +51,13 @@ export default defineConfig({
         ],
       },
     }),
+    LICENCES.app,
   ],
   build: {
     rolldownOptions: {
       input: { main: 'index.html', spikes: 'spikes/index.html' },
     },
   },
-  worker: { format: 'es' },
+  worker: { format: 'es', plugins: () => [LICENCES.worker] },
   optimizeDeps: { exclude: ['onnxruntime-web'] },
 });

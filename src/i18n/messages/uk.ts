@@ -288,6 +288,7 @@ export const uk: Catalogue = {
     '{count, plural, one {Відбитки # виду} few {Відбитки # видів} many {Відбитки # видів} other {Відбитки # виду}}, кожен вимір узято з джерел нижче',
   'credits.app': 'У застосунку',
   'credits.licence': 'Ліцензія: {licence}',
+  'credits.code': 'Відкритий код, на якому він зроблений, з кожною ліцензією',
   'specimen.sketches': 'Ескізи',
 
   'home.journal': 'Усі знахідки',
