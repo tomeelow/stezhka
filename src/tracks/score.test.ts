@@ -190,11 +190,13 @@ describe('identifying a print', () => {
     const paw = run(input(fox, { ...answers, birdFoot: 'no' }));
     expect(paw.status).toBe('candidates');
     expect(share(paw)).toBeLessThan(share(run(input(fox, answers))));
-    // A 7 cm print with a bird's foot: the pheasant, the one bird with a row, leads
-    const bird = input({ length: 70 }, { birdFoot: 'yes' });
-    expect(rankPrints(bird, TRACK_TABLE, speciesById, TRACKS)[0]?.taxonId).toBe(
+    // A bird's foot ranks the birds with a row by length: 7 cm the pheasant, 5 cm the pigeon
+    const pheasant = input({ length: 70 }, { birdFoot: 'yes' });
+    expect(rankPrints(pheasant, TRACK_TABLE, speciesById, TRACKS)[0]?.taxonId).toBe(
       'phasianus-colchicus',
     );
+    const pigeon = input({ length: 52 }, { birdFoot: 'yes' });
+    expect(rankPrints(pigeon, TRACK_TABLE, speciesById, TRACKS)[0]?.taxonId).toBe('columba-livia');
   });
 
   test('"what would help" asks whether it is a bird\'s foot until that is answered', () => {

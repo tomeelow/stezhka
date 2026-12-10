@@ -127,7 +127,7 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 
 ## ADR-006 — Tracks: a scoring key over a cited table of prints
 
-**Status:** proposed (2026-12-10); the table covers 27 of the 37 species Tracks may meet (edition 2).
+**Status:** proposed (2026-12-10); the table covers 28 of the 37 species Tracks may meet (edition 3).
 
 **Context.** There is no open model or dataset of central-European prints, and a print's measurements are what a tracker reasons from anyway, so they can be the clues as well as the score.
 
@@ -136,7 +136,7 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 - **Scale** comes only from something of known size: taps round a coin's edge (a least-squares ellipse; its major axis is the true diameter, and an outline rounder than 0.85 warns of tilt), a line across the user's palm (its width measured once and kept on the device), or the user's own ruler. Without one there is no size and no size clue.
 - **Scoring** (`src/tracks/score.ts`, pure and lint-guarded): each measured feature gives a soft likelihood against a species' row: 1 inside the span, falling to 0.3 within 15% past a bound, 0.02 beyond. Toes, claws, the X-test, gait and line give 1 when they fit and `misread` when they don't. A feature a row leaves out is an even chance (0.5) and gives no clue. Every species starts at the same raw score; the product of its likelihoods goes through `identify()` with the place-and-season prior, as Snap's key does (ADR-007).
 - **Species with no row** still count. Their prior weight, times 0.3, joins "something else", so a fox-sized print can't read as a confident fox while the dog, the commonest print in a park, has no cited row. The screen names them.
-- **A bird's foot** (thin toe lines, no pads or hooves) is the first question. It is the one thing known about a species without a row: its group in the pack. The answer weighs every species, with a row or without, at 1 when it fits and `misread` when it doesn't, so "not a bird" takes most of the birds' share out of "something else". Added because the sources found give bird prints' shape but not their size, and the 10 birds without rows otherwise kept every mammal print at "I don't know".
+- **A bird's foot** (thin toe lines, no pads or hooves) is the first question. It is the one thing known about a species without a row: its group in the pack. The answer weighs every species, with a row or without, at 1 when it fits and `misread` when it doesn't, so "not a bird" takes most of the birds' share out of "something else". Added because the sources found give bird prints' shape but not their size, and the birds without rows (10 then, 9 now) otherwise kept every mammal print at "I don't know".
 - **What would help** picks the unmeasured feature that tells the leading candidates apart (two hooves or four marks for deer against boar), after asking for a scale, and the whole trail otherwise.
 
 **Consequences.** With the foot answered, a well-measured fox, roe deer or boar print gets an answer (about 50%, 54% and 42%, with 40–46% left to "something else"); a dog, a hare, a moose or a badger print still comes back "I don't know", with what fits so far listed beside it. Unanswered, every print is "I don't know": the key can't rule the birds out. Until they have rows, a bird print is "I don't know" too, except a pheasant-sized one. The 0.3 for species with no row is a guess no evaluation backs yet.
