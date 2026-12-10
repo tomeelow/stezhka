@@ -2,7 +2,7 @@
  "name": "listen-winter",
  "identifier": "listen",
  "synthetic": false,
- "about": "xeno-canto recordings of the 40 commonest winter birds of the pack (central Europe, A or B quality, no ND licences), each scored as one Listen event: its first 15 s in 1.5 s hops",
+ "about": "xeno-canto recordings of the 40 commonest winter birds of the pack (central Europe, A or B quality, no ND licences), each scored as one Listen event: its first 15 s in 1.5 s hops, split into singers and scored for the one heard longest",
  "sources": [
   {
    "id": "xc712689",
@@ -887,6 +887,36 @@
    "attribution": "Romuald Mikusek, Poland, 2024-03-19"
   },
   {
+   "id": "xc796099",
+   "url": "https://xeno-canto.org/796099",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2023-03-29"
+  },
+  {
+   "id": "xc687698",
+   "url": "https://xeno-canto.org/687698",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2020-03-15"
+  },
+  {
+   "id": "xc666772",
+   "url": "https://xeno-canto.org/666772",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc666771",
+   "url": "https://xeno-canto.org/666771",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc626497",
+   "url": "https://xeno-canto.org/626497",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2020-03-05"
+  },
+  {
    "id": "xc1087180",
    "url": "https://xeno-canto.org/1087180",
    "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
@@ -1281,16 +1311,16 @@
      "score": 0.6644
     },
     {
-     "taxonId": "prunella-modularis",
-     "score": 0.4285
-    },
-    {
      "taxonId": "periparus-ater",
      "score": 0.2968
     },
     {
-     "taxonId": "fringilla-coelebs",
-     "score": 0.1649
+     "taxonId": "parus-cinereus",
+     "score": 0.0688
+    },
+    {
+     "taxonId": "parus-monticolus",
+     "score": 0.048
     }
    ]
   },
@@ -1305,10 +1335,6 @@
      "score": 0.9084
     },
     {
-     "taxonId": "periparus-ater",
-     "score": 0.9024
-    },
-    {
      "taxonId": "cyanistes-caeruleus",
      "score": 0.8685
     },
@@ -1319,6 +1345,10 @@
     {
      "taxonId": "nannus-troglodytes",
      "score": 0.4333
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.3574
     }
    ]
   },
@@ -1337,16 +1367,16 @@
      "score": 0.8468
     },
     {
-     "taxonId": "parus-major",
-     "score": 0.759
-    },
-    {
      "taxonId": "bucephala-clangula",
      "score": 0.6787
     },
     {
      "taxonId": "anas-platyrhynchos",
      "score": 0.6086
+    },
+    {
+     "taxonId": "larus-michahellis",
+     "score": 0.232
     }
    ]
   },
@@ -1465,20 +1495,20 @@
      "score": 0.9688
     },
     {
-     "taxonId": "grus-grus",
-     "score": 0.8505
-    },
-    {
-     "taxonId": "certhia-brachydactyla",
-     "score": 0.5341
-    },
-    {
      "taxonId": "coragyps-atratus",
      "score": 0.1643
     },
     {
      "taxonId": "cyanistes-caeruleus",
      "score": 0.0811
+    },
+    {
+     "taxonId": "antigone-canadensis",
+     "score": 0.076
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.0716
     }
    ]
   },
@@ -1721,10 +1751,6 @@
      "score": 0.7234
     },
     {
-     "taxonId": "fulica-atra",
-     "score": 0.6492
-    },
-    {
      "taxonId": "podiceps-major",
      "score": 0.1226
     },
@@ -1735,6 +1761,10 @@
     {
      "taxonId": "fulica-armillata",
      "score": 0.0416
+    },
+    {
+     "taxonId": "podilymbus-podiceps",
+     "score": 0.0329
     }
    ]
   },
@@ -2025,10 +2055,6 @@
      "score": 0.5154
     },
     {
-     "taxonId": "corvus-corone",
-     "score": 0.3474
-    },
-    {
      "taxonId": "corvus-brachyrhynchos",
      "score": 0.2044
     },
@@ -2039,6 +2065,10 @@
     {
      "taxonId": "anas-platyrhynchos",
      "score": 0.038
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.0335
     }
    ]
   },
@@ -2048,10 +2078,6 @@
    "observedAt": "2021-02-05T07:00:00.000Z",
    "timeZone": "Europe/Warsaw",
    "scores": [
-    {
-     "taxonId": "corvus-cornix",
-     "score": 0.814
-    },
     {
      "taxonId": "corvus-corone",
      "score": 0.6418
@@ -2157,10 +2183,6 @@
      "score": 0.9732
     },
     {
-     "taxonId": "turdus-merula",
-     "score": 0.8454
-    },
-    {
      "taxonId": "certhia-brachydactyla",
      "score": 0.1856
     },
@@ -2171,6 +2193,10 @@
     {
      "taxonId": "dendrocopos-major",
      "score": 0.0729
+    },
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.058
     }
    ]
   },
@@ -2185,20 +2211,20 @@
      "score": 0.7495
     },
     {
-     "taxonId": "corvus-corone",
-     "score": 0.3834
-    },
-    {
-     "taxonId": "corvus-cornix",
-     "score": 0.1398
-    },
-    {
      "taxonId": "garrulus-glandarius",
-     "score": 0.1347
+     "score": 0.1263
     },
     {
      "taxonId": "nucifraga-columbiana",
      "score": 0.0642
+    },
+    {
+     "taxonId": "cyanocorax-chrysops",
+     "score": 0.029
+    },
+    {
+     "taxonId": "spilopelia-chinensis",
+     "score": 0.0261
     }
    ]
   },
@@ -2213,20 +2239,20 @@
      "score": 0.957
     },
     {
-     "taxonId": "corvus-cornix",
-     "score": 0.5452
-    },
-    {
-     "taxonId": "corvus-corone",
-     "score": 0.5064
-    },
-    {
      "taxonId": "pica-pica",
      "score": 0.2416
     },
     {
      "taxonId": "coloeus-monedula",
      "score": 0.1571
+    },
+    {
+     "taxonId": "cyanocorax-formosus",
+     "score": 0.0676
+    },
+    {
+     "taxonId": "cyanocitta-stelleri",
+     "score": 0.0467
     }
    ]
   },
@@ -2353,20 +2379,20 @@
      "score": 0.8889
     },
     {
-     "taxonId": "turdus-merula",
-     "score": 0.5349
-    },
-    {
-     "taxonId": "dryocopus-pileatus",
-     "score": 0.527
-    },
-    {
      "taxonId": "parus-major",
      "score": 0.1553
     },
     {
      "taxonId": "picoides-dorsalis",
      "score": 0.1344
+    },
+    {
+     "taxonId": "picoides-arcticus",
+     "score": 0.129
+    },
+    {
+     "taxonId": "picoides-tridactylus",
+     "score": 0.071
     }
    ]
   },
@@ -2401,20 +2427,20 @@
      "score": 0.87
     },
     {
-     "taxonId": "diopsittaca-nobilis",
-     "score": 0.6082
+     "taxonId": "cynanthus-latirostris",
+     "score": 0.0589
     },
     {
-     "taxonId": "spinus-tristis",
-     "score": 0.1398
+     "taxonId": "auriparus-flaviceps",
+     "score": 0.0544
     },
     {
-     "taxonId": "phoenicurus-ochruros",
-     "score": 0.1022
+     "taxonId": "myiarchus-swainsoni",
+     "score": 0.0379
     },
     {
-     "taxonId": "ptyonoprogne-rupestris",
-     "score": 0.0945
+     "taxonId": "zenaida-asiatica",
+     "score": 0.0379
     }
    ]
   },
@@ -2449,10 +2475,6 @@
      "score": 0.8614
     },
     {
-     "taxonId": "ardea-herodias",
-     "score": 0.6008
-    },
-    {
      "taxonId": "garrulus-glandarius",
      "score": 0.5238
     },
@@ -2463,6 +2485,10 @@
     {
      "taxonId": "alopochen-aegyptiaca",
      "score": 0.0902
+    },
+    {
+     "taxonId": "mareca-penelope",
+     "score": 0.0623
     }
    ]
   },
@@ -2477,12 +2503,8 @@
      "score": 0.8245
     },
     {
-     "taxonId": "ardea-cinerea",
-     "score": 0.7377
-    },
-    {
      "taxonId": "ardea-herodias",
-     "score": 0.2024
+     "score": 0.2
     },
     {
      "taxonId": "ardea-purpurea",
@@ -2491,6 +2513,10 @@
     {
      "taxonId": "anser-anser",
      "score": 0.0355
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.0252
     }
    ]
   },
@@ -2661,16 +2687,16 @@
      "score": 0.8255
     },
     {
-     "taxonId": "cyanistes-caeruleus",
-     "score": 0.6375
-    },
-    {
-     "taxonId": "corvus-corone",
-     "score": 0.567
-    },
-    {
      "taxonId": "coloeus-monedula",
      "score": 0.2203
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.1536
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.0912
     }
    ]
   },
@@ -2729,20 +2755,20 @@
      "score": 0.9745
     },
     {
-     "taxonId": "anas-platyrhynchos",
-     "score": 0.7704
-    },
-    {
      "taxonId": "branta-canadensis",
      "score": 0.3265
     },
     {
-     "taxonId": "phalacrocorax-carbo",
-     "score": 0.262
+     "taxonId": "nannopterum-auritum",
+     "score": 0.1691
     },
     {
-     "taxonId": "nannopterum-auritum",
-     "score": 0.2035
+     "taxonId": "fulica-americana",
+     "score": 0.1349
+    },
+    {
+     "taxonId": "bucephala-albeola",
+     "score": 0.1239
     }
    ]
   },
@@ -2865,10 +2891,6 @@
      "score": 0.7569
     },
     {
-     "taxonId": "pyrope-pyrope",
-     "score": 0.5679
-    },
-    {
      "taxonId": "myiarchus-cinerascens",
      "score": 0.1482
     },
@@ -2879,6 +2901,10 @@
     {
      "taxonId": "strix-aluco",
      "score": 0.1178
+    },
+    {
+     "taxonId": "melanotis-caerulescens",
+     "score": 0.0659
     }
    ]
   },
@@ -3049,20 +3075,20 @@
      "score": 0.9323
     },
     {
-     "taxonId": "emberiza-citrinella",
-     "score": 0.7777
-    },
-    {
-     "taxonId": "gallinula-chloropus",
-     "score": 0.2664
-    },
-    {
-     "taxonId": "bubo-virginianus",
-     "score": 0.1876
-    },
-    {
      "taxonId": "fulica-atra",
      "score": 0.1424
+    },
+    {
+     "taxonId": "zapornia-pusilla",
+     "score": 0.0855
+    },
+    {
+     "taxonId": "aegolius-funereus",
+     "score": 0.0465
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.0388
     }
    ]
   },
@@ -3169,20 +3195,20 @@
      "score": 0.9338
     },
     {
-     "taxonId": "pica-pica",
-     "score": 0.6021
-    },
-    {
-     "taxonId": "corvus-ossifragus",
-     "score": 0.3691
-    },
-    {
      "taxonId": "pica-serica",
      "score": 0.2417
     },
     {
      "taxonId": "corvus-cornix",
      "score": 0.0281
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.0259
+    },
+    {
+     "taxonId": "corvus-brachyrhynchos",
+     "score": 0.0259
     }
    ]
   },
@@ -3221,10 +3247,6 @@
    "timeZone": "Europe/Warsaw",
    "scores": [
     {
-     "taxonId": "phylloscopus-trochilus",
-     "score": 0.8522
-    },
-    {
      "taxonId": "phylloscopus-collybita",
      "score": 0.6447
     },
@@ -3239,6 +3261,10 @@
     {
      "taxonId": "turdus-merula",
      "score": 0.4345
+    },
+    {
+     "taxonId": "branta-bernicla",
+     "score": 0.1415
     }
    ]
   },
@@ -3369,10 +3395,6 @@
      "score": 0.9475
     },
     {
-     "taxonId": "spinus-barbatus",
-     "score": 0.8226
-    },
-    {
      "taxonId": "cyanistes-caeruleus",
      "score": 0.3731
     },
@@ -3383,6 +3405,10 @@
     {
      "taxonId": "spinus-pinus",
      "score": 0.1217
+    },
+    {
+     "taxonId": "spinus-atratus",
+     "score": 0.0906
     }
    ]
   },
@@ -3410,7 +3436,7 @@
     },
     {
      "taxonId": "periparus-ater",
-     "score": 0.084
+     "score": 0.0718
     }
    ]
   },
@@ -3425,10 +3451,6 @@
      "score": 0.9427
     },
     {
-     "taxonId": "chloris-chloris",
-     "score": 0.8651
-    },
-    {
      "taxonId": "acanthis-flammea",
      "score": 0.1061
     },
@@ -3439,6 +3461,10 @@
     {
      "taxonId": "cyanistes-caeruleus",
      "score": 0.0943
+    },
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.0646
     }
    ]
   },
@@ -3481,20 +3507,8 @@
      "score": 0.3819
     },
     {
-     "taxonId": "regulus-regulus",
-     "score": 0.3181
-    },
-    {
-     "taxonId": "erithacus-rubecula",
-     "score": 0.0812
-    },
-    {
      "taxonId": "glaucidium-gnoma",
-     "score": 0.0783
-    },
-    {
-     "taxonId": "parus-major",
-     "score": 0.0777
+     "score": 0.0463
     }
    ]
   },
@@ -3589,16 +3603,16 @@
      "score": 0.7719
     },
     {
-     "taxonId": "motacilla-alba",
-     "score": 0.6124
-    },
-    {
      "taxonId": "alauda-arvensis",
      "score": 0.4948
     },
     {
      "taxonId": "anthus-campestris",
      "score": 0.2547
+    },
+    {
+     "taxonId": "otus-elegans",
+     "score": 0.2389
     }
    ]
   },
@@ -3613,10 +3627,6 @@
      "score": 0.4415
     },
     {
-     "taxonId": "parus-major",
-     "score": 0.3566
-    },
-    {
      "taxonId": "aegithalos-caudatus",
      "score": 0.2255
     },
@@ -3627,6 +3637,10 @@
     {
      "taxonId": "cyanistes-caeruleus",
      "score": 0.1664
+    },
+    {
+     "taxonId": "schoeniclus-schoeniclus",
+     "score": 0.0717
     }
    ]
   },
@@ -3709,12 +3723,12 @@
      "score": 0.1181
     },
     {
-     "taxonId": "aegithalos-caudatus",
-     "score": 0.0858
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0301
     },
     {
-     "taxonId": "aegithalos-concinnus",
-     "score": 0.0793
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0268
     }
    ]
   },
@@ -3729,20 +3743,20 @@
      "score": 0.9905
     },
     {
-     "taxonId": "calypte-costae",
-     "score": 0.7064
-    },
-    {
-     "taxonId": "rhopias-gularis",
-     "score": 0.2425
-    },
-    {
      "taxonId": "aegithalos-concinnus",
      "score": 0.2391
     },
     {
-     "taxonId": "selasphorus-rufus",
-     "score": 0.1143
+     "taxonId": "rhopias-gularis",
+     "score": 0.1286
+    },
+    {
+     "taxonId": "aegithalos-caudatus",
+     "score": 0.0992
+    },
+    {
+     "taxonId": "anthus-pratensis",
+     "score": 0.0701
     }
    ]
   },
@@ -3869,20 +3883,8 @@
      "score": 0.8192
     },
     {
-     "taxonId": "carduelis-carduelis",
-     "score": 0.3321
-    },
-    {
-     "taxonId": "phylloscopus-collybita",
-     "score": 0.1322
-    },
-    {
-     "taxonId": "hirundo-rustica",
-     "score": 0.094
-    },
-    {
-     "taxonId": "melospiza-melodia",
-     "score": 0.0604
+     "taxonId": "fringilla-coelebs",
+     "score": 0.022
     }
    ]
   },
@@ -3945,10 +3947,6 @@
      "score": 0.9449
     },
     {
-     "taxonId": "cygnus-olor",
-     "score": 0.7513
-    },
-    {
      "taxonId": "rallus-antarcticus",
      "score": 0.1094
     },
@@ -3959,6 +3957,10 @@
     {
      "taxonId": "zapornia-parva",
      "score": 0.0283
+    },
+    {
+     "taxonId": "saltatricula-multicolor",
+     "score": 0.0245
     }
    ]
   },
@@ -4053,20 +4055,20 @@
      "score": 0.973
     },
     {
-     "taxonId": "emberiza-calandra",
-     "score": 0.3
-    },
-    {
-     "taxonId": "branta-leucopsis",
-     "score": 0.2677
-    },
-    {
-     "taxonId": "podiceps-cristatus",
-     "score": 0.0984
-    },
-    {
      "taxonId": "motacilla-alba",
      "score": 0.0829
+    },
+    {
+     "taxonId": "acrocephalus-schoenobaenus",
+     "score": 0.0666
+    },
+    {
+     "taxonId": "locustella-luscinioides",
+     "score": 0.0501
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0348
     }
    ]
   },
@@ -4221,14 +4223,6 @@
    "timeZone": "Europe/Warsaw",
    "scores": [
     {
-     "taxonId": "phoenicurus-ochruros",
-     "score": 0.9497
-    },
-    {
-     "taxonId": "streptopelia-decaocto",
-     "score": 0.9268
-    },
-    {
      "taxonId": "hirundo-rustica",
      "score": 0.9134
     },
@@ -4239,6 +4233,14 @@
     {
      "taxonId": "passer-domesticus",
      "score": 0.0682
+    },
+    {
+     "taxonId": "yuhina-brunneiceps",
+     "score": 0.0466
+    },
+    {
+     "taxonId": "columba-palumbus",
+     "score": 0.0408
     }
    ]
   },
@@ -4265,8 +4267,8 @@
      "score": 0.3326
     },
     {
-     "taxonId": "branta-leucopsis",
-     "score": 0.2595
+     "taxonId": "parus-major",
+     "score": 0.2459
     }
    ]
   },
@@ -4309,10 +4311,6 @@
      "score": 0.9764
     },
     {
-     "taxonId": "podiceps-major",
-     "score": 0.4819
-    },
-    {
      "taxonId": "dryocopus-martius",
      "score": 0.3274
     },
@@ -4323,6 +4321,10 @@
     {
      "taxonId": "nannus-troglodytes",
      "score": 0.2819
+    },
+    {
+     "taxonId": "anthracoceros-albirostris",
+     "score": 0.1527
     }
    ]
   },
@@ -4365,10 +4367,6 @@
      "score": 0.9517
     },
     {
-     "taxonId": "gavia-immer",
-     "score": 0.5802
-    },
-    {
      "taxonId": "turdus-merula",
      "score": 0.2096
     },
@@ -4378,7 +4376,11 @@
     },
     {
      "taxonId": "dryocopus-martius",
-     "score": 0.0734
+     "score": 0.0451
+    },
+    {
+     "taxonId": "astur-gentilis",
+     "score": 0.0446
     }
    ]
   },
@@ -4393,20 +4395,8 @@
      "score": 0.7151
     },
     {
-     "taxonId": "antigone-canadensis",
-     "score": 0.6064
-    },
-    {
-     "taxonId": "anas-platyrhynchos",
-     "score": 0.4035
-    },
-    {
-     "taxonId": "urile-penicillatus",
-     "score": 0.2579
-    },
-    {
-     "taxonId": "ninox-novaeseelandiae",
-     "score": 0.1977
+     "taxonId": "grus-japonensis",
+     "score": 0.0262
     }
    ]
   },
@@ -4505,20 +4495,20 @@
      "score": 0.9341
     },
     {
-     "taxonId": "turdus-pilaris",
-     "score": 0.5291
-    },
-    {
-     "taxonId": "cygnus-columbianus",
-     "score": 0.2003
-    },
-    {
      "taxonId": "grus-japonensis",
      "score": 0.1844
     },
     {
      "taxonId": "passer-domesticus",
      "score": 0.1506
+    },
+    {
+     "taxonId": "antigone-vipio",
+     "score": 0.1164
+    },
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.0863
     }
    ]
   },
@@ -4605,20 +4595,20 @@
      "score": 0.9495
     },
     {
-     "taxonId": "anas-platyrhynchos",
-     "score": 0.8956
-    },
-    {
-     "taxonId": "pyrrhula-pyrrhula",
-     "score": 0.2935
-    },
-    {
      "taxonId": "mareca-strepera",
      "score": 0.1581
     },
     {
      "taxonId": "grallaria-gravesi",
      "score": 0.0889
+    },
+    {
+     "taxonId": "agelaius-phoeniceus",
+     "score": 0.0681
+    },
+    {
+     "taxonId": "haematopus-ostralegus",
+     "score": 0.0629
     }
    ]
   },
@@ -4633,20 +4623,20 @@
      "score": 0.9991
     },
     {
-     "taxonId": "anas-platyrhynchos",
-     "score": 0.9334
-    },
-    {
      "taxonId": "mareca-strepera",
      "score": 0.1185
     },
     {
-     "taxonId": "icteria-virens",
-     "score": 0.0797
-    },
-    {
      "taxonId": "anas-rubripes",
      "score": 0.0741
+    },
+    {
+     "taxonId": "zenaida-macroura",
+     "score": 0.0391
+    },
+    {
+     "taxonId": "mergus-merganser",
+     "score": 0.0309
     }
    ]
   },
@@ -4881,20 +4871,20 @@
      "score": 0.832
     },
     {
-     "taxonId": "larus-cachinnans",
-     "score": 0.6167
-    },
-    {
      "taxonId": "corvus-corone",
      "score": 0.5119
     },
     {
-     "taxonId": "larus-michahellis",
-     "score": 0.4057
+     "taxonId": "cygnus-olor",
+     "score": 0.294
     },
     {
-     "taxonId": "corvus-cornix",
-     "score": 0.3866
+     "taxonId": "larus-smithsonianus",
+     "score": 0.2516
+    },
+    {
+     "taxonId": "larus-argentatus",
+     "score": 0.202
     }
    ]
   },
@@ -4923,6 +4913,142 @@
     {
      "taxonId": "clangula-hyemalis",
      "score": 0.1072
+    }
+   ]
+  },
+  {
+   "id": "xc796099",
+   "truth": "nannus-troglodytes",
+   "observedAt": "2023-03-29T04:40:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.9558
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.2315
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.2086
+    },
+    {
+     "taxonId": "nannus-hiemalis",
+     "score": 0.17
+    },
+    {
+     "taxonId": "turdus-migratorius",
+     "score": 0.1515
+    }
+   ]
+  },
+  {
+   "id": "xc687698",
+   "truth": "nannus-troglodytes",
+   "observedAt": "2020-03-15T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.8499
+    },
+    {
+     "taxonId": "curruca-curruca",
+     "score": 0.0726
+    },
+    {
+     "taxonId": "aegithalos-caudatus",
+     "score": 0.0386
+    },
+    {
+     "taxonId": "ficedula-albicilla",
+     "score": 0.0248
+    }
+   ]
+  },
+  {
+   "id": "xc666772",
+   "truth": "nannus-troglodytes",
+   "observedAt": "2021-03-05T04:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.9504
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.9207
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.6707
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.5652
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0465
+    }
+   ]
+  },
+  {
+   "id": "xc666771",
+   "truth": "nannus-troglodytes",
+   "observedAt": "2021-03-05T04:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.9453
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.9316
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.3382
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.1039
+    },
+    {
+     "taxonId": "sylvia-atricapilla",
+     "score": 0.0804
+    }
+   ]
+  },
+  {
+   "id": "xc626497",
+   "truth": "nannus-troglodytes",
+   "observedAt": "2020-03-05T04:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.9478
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.9164
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.7268
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.49
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0358
     }
    ]
   },
@@ -5013,20 +5139,20 @@
      "score": 0.948
     },
     {
-     "taxonId": "poecile-montanus",
-     "score": 0.6606
-    },
-    {
-     "taxonId": "poecile-gambeli",
-     "score": 0.4573
-    },
-    {
-     "taxonId": "grus-grus",
-     "score": 0.3757
-    },
-    {
      "taxonId": "anser-brachyrhynchus",
      "score": 0.1906
+    },
+    {
+     "taxonId": "branta-canadensis",
+     "score": 0.1672
+    },
+    {
+     "taxonId": "mimus-saturninus",
+     "score": 0.1119
+    },
+    {
+     "taxonId": "chauna-torquata",
+     "score": 0.1009
     }
    ]
   },
@@ -5087,22 +5213,6 @@
     {
      "taxonId": "chroicocephalus-ridibundus",
      "score": 0.9421
-    },
-    {
-     "taxonId": "botaurus-minutus",
-     "score": 0.2576
-    },
-    {
-     "taxonId": "turdus-iliacus",
-     "score": 0.0692
-    },
-    {
-     "taxonId": "columba-palumbus",
-     "score": 0.0604
-    },
-    {
-     "taxonId": "ardea-cinerea",
-     "score": 0.0603
     }
    ]
   },
@@ -5117,20 +5227,20 @@
      "score": 0.6816
     },
     {
-     "taxonId": "anser-albifrons",
-     "score": 0.5257
-    },
-    {
-     "taxonId": "dryobates-minor",
-     "score": 0.3114
+     "taxonId": "dendrocopos-major",
+     "score": 0.0958
     },
     {
      "taxonId": "clamator-glandarius",
-     "score": 0.2135
+     "score": 0.0855
     },
     {
-     "taxonId": "anser-brachyrhynchus",
-     "score": 0.1619
+     "taxonId": "chroicocephalus-serranus",
+     "score": 0.0795
+    },
+    {
+     "taxonId": "chroicocephalus-novaehollandiae",
+     "score": 0.0432
     }
    ]
   },
@@ -5141,10 +5251,6 @@
    "timeZone": "Europe/Warsaw",
    "scores": [
     {
-     "taxonId": "coloeus-monedula",
-     "score": 0.8286
-    },
-    {
      "taxonId": "chroicocephalus-ridibundus",
      "score": 0.8192
     },
@@ -5153,12 +5259,16 @@
      "score": 0.7127
     },
     {
-     "taxonId": "fulica-atra",
-     "score": 0.5252
+     "taxonId": "corvus-frugilegus",
+     "score": 0.1105
     },
     {
-     "taxonId": "pica-pica",
-     "score": 0.4924
+     "taxonId": "leucophaeus-atricilla",
+     "score": 0.0741
+    },
+    {
+     "taxonId": "rallus-aquaticus",
+     "score": 0.0425
     }
    ]
   },
@@ -5227,22 +5337,6 @@
     {
      "taxonId": "picus-viridis",
      "score": 0.9399
-    },
-    {
-     "taxonId": "carduelis-carduelis",
-     "score": 0.6008
-    },
-    {
-     "taxonId": "hirundo-rustica",
-     "score": 0.2111
-    },
-    {
-     "taxonId": "turdus-iliacus",
-     "score": 0.1723
-    },
-    {
-     "taxonId": "certhia-familiaris",
-     "score": 0.1097
     }
    ]
   },
@@ -5257,20 +5351,16 @@
      "score": 0.4434
     },
     {
-     "taxonId": "megascops-kennicottii",
-     "score": 0.3117
-    },
-    {
-     "taxonId": "bubo-virginianus",
-     "score": 0.2581
-    },
-    {
-     "taxonId": "zonotrichia-capensis",
-     "score": 0.15
-    },
-    {
      "taxonId": "strix-uralensis",
      "score": 0.1269
+    },
+    {
+     "taxonId": "bubo-bubo",
+     "score": 0.1214
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.0962
     }
    ]
   },
@@ -5317,16 +5407,16 @@
      "score": 0.3012
     },
     {
-     "taxonId": "fringilla-coelebs",
-     "score": 0.27
-    },
-    {
      "taxonId": "parus-major",
      "score": 0.1925
     },
     {
      "taxonId": "actitis-hypoleucos",
      "score": 0.06
+    },
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.0531
     }
    ]
   },
@@ -5337,10 +5427,6 @@
    "timeZone": "Europe/Warsaw",
    "scores": [
     {
-     "taxonId": "chroicocephalus-ridibundus",
-     "score": 0.8454
-    },
-    {
      "taxonId": "larus-delawarensis",
      "score": 0.722
     },
@@ -5349,12 +5435,16 @@
      "score": 0.4028
     },
     {
-     "taxonId": "thalasseus-maximus",
-     "score": 0.3372
-    },
-    {
      "taxonId": "leucophaeus-atricilla",
      "score": 0.1821
+    },
+    {
+     "taxonId": "chroicocephalus-novaehollandiae",
+     "score": 0.1028
+    },
+    {
+     "taxonId": "larus-brachyrhynchus",
+     "score": 0.0536
     }
    ]
   },
@@ -5493,20 +5583,20 @@
      "score": 0.7005
     },
     {
-     "taxonId": "corvus-corone",
-     "score": 0.3999
-    },
-    {
-     "taxonId": "ortalis-vetula",
-     "score": 0.347
-    },
-    {
      "taxonId": "corvus-cornix",
      "score": 0.1075
     },
     {
      "taxonId": "corvus-ossifragus",
      "score": 0.0659
+    },
+    {
+     "taxonId": "caracara-plancus",
+     "score": 0.0498
+    },
+    {
+     "taxonId": "andigena-nigrirostris",
+     "score": 0.0362
     }
    ]
   },
@@ -5537,20 +5627,20 @@
      "score": 0.8677
     },
     {
-     "taxonId": "fulica-atra",
-     "score": 0.8227
-    },
-    {
-     "taxonId": "ardea-alba",
-     "score": 0.4028
-    },
-    {
-     "taxonId": "anas-platyrhynchos",
-     "score": 0.3021
-    },
-    {
      "taxonId": "acrocephalus-schoenobaenus",
-     "score": 0.2255
+     "score": 0.1105
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.0916
+    },
+    {
+     "taxonId": "alauda-arvensis",
+     "score": 0.0342
+    },
+    {
+     "taxonId": "tringa-totanus",
+     "score": 0.0303
     }
    ]
   },
@@ -5601,12 +5691,12 @@
      "score": 0.3291
     },
     {
-     "taxonId": "tachybaptus-dominicus",
-     "score": 0.249
-    },
-    {
      "taxonId": "grallaria-ruficapilla",
      "score": 0.2216
+    },
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.1924
     }
    ]
   },
@@ -5649,20 +5739,20 @@
      "score": 0.6517
     },
     {
-     "taxonId": "lanius-ludovicianus",
-     "score": 0.3333
-    },
-    {
-     "taxonId": "lanius-borealis",
-     "score": 0.2611
-    },
-    {
      "taxonId": "turdus-migratorius",
      "score": 0.2206
     },
     {
      "taxonId": "lanius-meridionalis",
-     "score": 0.1369
+     "score": 0.0456
+    },
+    {
+     "taxonId": "lanius-excubitor",
+     "score": 0.0253
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.0229
     }
    ]
   },
@@ -5821,20 +5911,20 @@
      "score": 0.9117
     },
     {
-     "taxonId": "astur-gentilis",
-     "score": 0.8836
-    },
-    {
-     "taxonId": "accipiter-nisus",
-     "score": 0.8574
-    },
-    {
      "taxonId": "dryocopus-martius",
      "score": 0.2054
     },
     {
-     "taxonId": "vireo-olivaceus",
-     "score": 0.1662
+     "taxonId": "picus-viridis",
+     "score": 0.0893
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0668
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0609
     }
    ]
   },
@@ -5873,16 +5963,8 @@
    "timeZone": "Europe/Warsaw",
    "scores": [
     {
-     "taxonId": "cygnus-columbianus",
-     "score": 0.9027
-    },
-    {
      "taxonId": "anser-albifrons",
      "score": 0.8939
-    },
-    {
-     "taxonId": "anser-caerulescens",
-     "score": 0.3787
     },
     {
      "taxonId": "anser-serrirostris",
@@ -5891,6 +5973,14 @@
     {
      "taxonId": "panurus-biarmicus",
      "score": 0.2373
+    },
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.2086
+    },
+    {
+     "taxonId": "cygnus-cygnus",
+     "score": 0.1149
     }
    ]
   },
@@ -5965,16 +6055,16 @@
      "score": 0.6759
     },
     {
-     "taxonId": "anser-rossii",
-     "score": 0.2861
-    },
-    {
      "taxonId": "anser-albifrons",
      "score": 0.2782
     },
     {
-     "taxonId": "anser-caerulescens",
-     "score": 0.2329
+     "taxonId": "anser-fabalis",
+     "score": 0.1852
+    },
+    {
+     "taxonId": "anser-anser",
+     "score": 0.1295
     }
    ]
   },
@@ -6085,10 +6175,6 @@
      "score": 0.8465
     },
     {
-     "taxonId": "tympanuchus-phasianellus",
-     "score": 0.3637
-    },
-    {
      "taxonId": "myophonus-horsfieldii",
      "score": 0.0761
     },
@@ -6099,6 +6185,10 @@
     {
      "taxonId": "corvus-cornix",
      "score": 0.0348
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.0322
     }
    ]
   }

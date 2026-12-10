@@ -202,3 +202,17 @@ export function ownHits(singer: Singer): WindowResult[] {
     hits: window.hits.filter((hit) => !singer.others.includes(hit.index)),
   }));
 }
+
+/**
+ * The singer heard longest: the windows where one of its own birds reached the detection
+ * score, then its best score. What an evaluation recording is of, chosen without its label.
+ */
+export function mainSinger(
+  found: readonly Singer[],
+  cfg: Pick<ListenConfig, 'detectScore'>,
+): Singer | null {
+  const windows = (s: Singer) =>
+    ownHits(s).filter((w) => (w.hits[0]?.score ?? 0) >= cfg.detectScore).length;
+  const best = (s: Singer) => Math.max(0, ...ownHits(s).flatMap((w) => w.hits.map((h) => h.score)));
+  return found.toSorted((a, b) => windows(b) - windows(a) || best(b) - best(a))[0] ?? null;
+}

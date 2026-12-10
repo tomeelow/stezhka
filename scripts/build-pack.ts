@@ -39,6 +39,7 @@ import {
   type Source,
   type Species,
 } from '../src/pack/schema.ts';
+import { bestRun, seasonMean } from '../src/pack/season.ts';
 import { packProblems, taxonId } from '../src/pack/validate.ts';
 import { parseCsv } from './lib/csv.ts';
 import { download, ROOT, sha256 } from './lib/download.ts';
@@ -136,19 +137,8 @@ async function regionalPresence(): Promise<Map<string, number[]>> {
 }
 
 const round3 = (value: number) => Math.round(value * 1000) / 1000;
-const winterMean = (presence: number[]) =>
-  WINTER_WEEKS.reduce((sum, week) => sum + (presence[week - 1] ?? 0), 0) / WINTER_WEEKS.length;
-/** The best mean over SPRING_RUN_WEEKS consecutive spring weeks */
-const springRun = (presence: number[]) =>
-  Math.max(
-    ...SPRING_WEEKS.slice(0, SPRING_WEEKS.length - SPRING_RUN_WEEKS + 1).map(
-      (_, start) =>
-        SPRING_WEEKS.slice(start, start + SPRING_RUN_WEEKS).reduce(
-          (sum, week) => sum + (presence[week - 1] ?? 0),
-          0,
-        ) / SPRING_RUN_WEEKS,
-    ),
-  );
+const winterMean = (presence: number[]) => seasonMean(presence, WINTER_WEEKS);
+const springRun = (presence: number[]) => bestRun(presence, SPRING_WEEKS, SPRING_RUN_WEEKS);
 
 // --- Names ---------------------------------------------------------------------------------
 

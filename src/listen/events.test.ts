@@ -6,6 +6,7 @@ import {
   birdMask,
   EventTracker,
   heardIn,
+  mainSinger,
   ownHits,
   singers,
   taxonIdOf,
@@ -204,5 +205,33 @@ describe('singers', () => {
         for (const s of found) expect(s.windows.every((w) => e.windows.includes(w))).toBe(true);
       }),
     );
+  });
+});
+
+describe('mainSinger', () => {
+  const windows = (rows: [number, number][][]): SoundEvent => {
+    const list = rows.map((hits, i) => at(i * 1.5, hits));
+    return { id: 'rec', startS: 0, endS: list.at(-1)?.endS ?? 3, windows: list };
+  };
+
+  test('is the singer heard in the most windows, whatever its label', () => {
+    // Label 2 sings windows 0–1, label 1 windows 1–6: label 1 is the recording's bird
+    const rows: [number, number][][] = [
+      [[2, SONG]],
+      [
+        [2, SONG],
+        [1, SONG],
+      ],
+      [[1, SONG]],
+      [[1, SONG]],
+      [[1, SONG]],
+      [[1, SONG]],
+      [[1, SONG]],
+    ];
+    expect(mainSinger(singers(windows(rows), LISTEN), LISTEN)?.id).toBe('rec-1');
+  });
+
+  test('is none when nothing sang', () => {
+    expect(mainSinger([], LISTEN)).toBeNull();
   });
 });
