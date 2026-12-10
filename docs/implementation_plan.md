@@ -191,13 +191,13 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
   - Vitest + fast-check
   - Playwright emulating Pixel 7 (Chromium, fake mic) and iPhone 15 (WebKit)
 - [x] `pnpm verify` = typecheck + lint + format check + unit tests
-- [ ] GitHub Actions: `pnpm verify` and Playwright on every pull request. `.github/workflows/ci.yml` is written; it ticks once it has run green on GitHub.
-- [ ] Deploy the shell to HTTPS hosting (ADR-005); service worker with prompt-to-update
-  - Done: the prompt-to-update, the manifest and icons, and `.github/workflows/deploy.yml`.
-  - Waiting: a GitHub repository with Pages set to "GitHub Actions". The app works under any base path (`BASE_PATH`).
+- [x] GitHub Actions: `pnpm verify` and Playwright on every pull request (`.github/workflows/ci.yml`), green on GitHub since PR #11; CI fetches the models and fixtures, so Listen's end-to-end test runs there
+- [x] Deploy the shell to HTTPS hosting (ADR-005); service worker with prompt-to-update
+  - The prompt-to-update (`src/pwa/UpdatePrompt.tsx`), the manifest and icons, and `.github/workflows/deploy.yml`, which deploys every push to `main`.
+  - Live at https://tomeelow.github.io/stezhka/ (the app works under any base path, `BASE_PATH`).
 - [x] `docs/ADR.md` started: ADR-001 (accepted), ADR-002, ADR-003 and ADR-005 (proposed)
 - [x] `.env.example`
-- [ ] Register for Pl@ntNet and xeno-canto keys (needed in Phases 4–5)
+- [ ] Register for Pl@ntNet and xeno-canto keys (needed in Phases 4–5). The xeno-canto key is in `.env` and works (the Listen evaluation used it); the Pl@ntNet key is the user's own, entered in the app (ADR-004)
 - [x] Add the Fieldbook mockups link (design canvas) to the brief
 
 **Spike tooling:** `/spikes/` has three pages, each producing a JSON report to paste into `docs/ADR.md`. Delete `src/spikes/` once ADR-002 and ADR-003 are decided.
@@ -640,3 +640,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Backup across a schema migration: a version-1 notebook, upgraded, exports and imports whole, and a pre-place-name backup file imports with no place name. Every field added since the first backup format is optional or defaulted, so old files stay readable; removing `placeName`'s default fails the test | `test/backup-across-migration` |
 | 2026-12-10 | Performance budget, the parts a desktop can check: the home page shows within 500 KiB gzipped (425 measured), and the bird model is never requested outside Listen, where only its manifest loads until asked. The 95 KiB `spectrogram-*.js` chunk preloaded on home is React DOM, zod and the mic setup shared with the spikes page; only its name is misleading. Time to interactive waits on a phone | `test/performance-budget` |
 | 2026-12-10 | Licence audit: the deployed bundle carried no licence notice for React, react-intl, Dexie, zod, Workbox or ONNX Runtime Web. The build now collects every package it bundles and writes their licences to `licences.txt` (22 packages, fonts included; ONNX Runtime Web publishes only a banner, which is used), precached and linked from Credits. Pl@ntNet joins the credits. An e2e test checks the service worker's Workbox modules against the list | `feat/credits-licences` |
+| 2026-12-10 | Phase 0 housekeeping: CI and the deploy with its update prompt ticked, both having run green on GitHub for every PR since #11 | `docs/tick-ci-and-deploy` |
