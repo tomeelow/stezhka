@@ -14,6 +14,12 @@ export interface ListenConfig {
   candidateFloor: number;
   /** A long chorus is cut into events no longer than this */
   maxEventS: number;
+  /**
+   * Two birds in one event are one sound (one bird, read two ways) when one's windows lie
+   * within the other's, or when they share at least this share of their windows together
+   * (Jaccard). Otherwise each sang where the other didn't: two singers, two circles.
+   */
+  sameSoundOverlap: number;
   /** Silence kept either side of an event in its saved clip */
   clipPadS: number;
   /** A session stops by itself after this, so the recording fits in memory */
@@ -26,6 +32,7 @@ export const LISTEN: ListenConfig = {
   candidatesPerWindow: 5,
   candidateFloor: 0.02,
   maxEventS: 15,
+  sameSoundOverlap: 0.5,
   clipPadS: 1,
   maxSessionS: 600,
 };

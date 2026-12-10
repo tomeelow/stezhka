@@ -171,10 +171,12 @@ function Session({ model }: { model: BirdModel }) {
     setOpen(null);
     try {
       const started = await ListenSession.start(model, {
-        onEvent: (event) => {
+        onSound: (soundId, singers) => {
           setEvents((list) => {
-            const at = list.findIndex((e) => e.id === event.id);
-            return at < 0 ? [...list, event] : list.with(at, event);
+            // A sound keeps its place in the list; its singers replace what it showed before
+            const at = list.findIndex((e) => e.soundId === soundId);
+            const rest = list.filter((e) => e.soundId !== soundId);
+            return at < 0 ? [...list, ...singers] : rest.toSpliced(at, 0, ...singers);
           });
         },
         onState: setState,
@@ -231,7 +233,11 @@ function Session({ model }: { model: BirdModel }) {
       {problem ? <p role="alert">{problem}</p> : null}
 
       <LiveSound session={session} events={events} onOpen={setOpen} />
-      <HeardList events={events} onOpen={setOpen} />
+      <HeardList
+        events={events}
+        stoppedAfter={state?.status === 'stopped' ? elapsed : null}
+        onOpen={setOpen}
+      />
       {session && openEvent ? (
         <EventSheet
           session={session}
@@ -306,6 +312,12 @@ function LiveSound({
 
   const pxPerS = size.width / VISIBLE_S;
   const y = (hz: number) => (1 - hz / MAX_HZ) * size.height;
+  // Every other singer of a sound writes its name below, so overlapping names don't collide
+  const second = new Set(
+    events
+      .filter((e, i) => events.slice(0, i).filter((o) => o.soundId === e.soundId).length % 2 === 1)
+      .map((e) => e.id),
+  );
   const axis = [2, 4, 6, 8, 10];
 
   return (
@@ -334,7 +346,11 @@ function LiveSound({
               <button
                 key={event.id}
                 type="button"
-                className={event.closed ? 'annotation' : 'annotation growing'}
+                className={[
+                  'annotation',
+                  event.closed ? '' : 'growing',
+                  second.has(event.id) ? 'second' : '',
+                ].join(' ')}
                 style={{
                   left: `${String(event.evidence.startS * pxPerS)}px`,
                   width: `${String((event.evidence.endS - event.evidence.startS) * pxPerS)}px`,
@@ -360,26 +376,36 @@ function LiveSound({
   );
 }
 
-/** Every species heard so far, in the order they were first heard; and the songs not placed. */
+/**
+ * Every species heard so far, in the order they were first heard, with how many songs; and
+ * the songs not placed. Once the session stops, a summary line heads it.
+ */
 function HeardList({
   events,
+  stoppedAfter,
   onOpen,
 }: {
   events: readonly HeardEvent[];
+  /** The session's length once it has stopped */
+  stoppedAfter: number | null;
   onOpen: (id: string) => void;
 }) {
   const t = useT();
   const { locale } = useLocale();
   const rows = useMemo(() => {
-    const byName = new Map<string, { event: HeardEvent; percent: number }>();
+    const byName = new Map<string, { event: HeardEvent; percent: number; songs: number }>();
     for (const event of events) {
       const identification = event.result.identification;
       const key = eventName(event, locale) ?? '';
       const percent =
         identification.status === 'candidates' ? (wholePercents(identification)[0] ?? 0) : 0;
       const seen = byName.get(key);
+      const songs = (seen?.songs ?? 0) + 1;
       // A row keeps its place in the list, and shows its most confident song
-      if (!seen || percent >= seen.percent) byName.set(key, { event, percent });
+      byName.set(
+        key,
+        !seen || percent >= seen.percent ? { event, percent, songs } : { ...seen, songs },
+      );
     }
     return [...byName.entries()];
   }, [events, locale]);
@@ -387,11 +413,20 @@ function HeardList({
   return (
     <section className="section" aria-labelledby="heard">
       <h2 id="heard">{t('listen.heard')}</h2>
+      {stoppedAfter !== null && events.length > 0 ? (
+        <p className="hand" data-testid="listen-summary">
+          {t('listen.summary', {
+            species: rows.filter(([key]) => key !== '').length,
+            songs: events.length,
+            duration: clock(stoppedAfter),
+          })}
+        </p>
+      ) : null}
       {rows.length === 0 ? (
         <p className="hand faded">{t('listen.nothingYet')}</p>
       ) : (
         <ul className="heard-list">
-          {rows.map(([key, { event, percent }]) => (
+          {rows.map(([key, { event, percent, songs }]) => (
             <li key={key || 'unknown'}>
               <button
                 type="button"
@@ -404,6 +439,7 @@ function HeardList({
                 <span className="hand">
                   {key ? `${t('find.share', { percent })} · ` : ''}
                   {t('listen.at', { time: clock(event.evidence.startS) })}
+                  {songs > 1 ? ` · ${t('listen.songs', { count: songs })}` : ''}
                 </span>
               </button>
             </li>

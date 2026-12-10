@@ -7,16 +7,18 @@ import type { Media, Observation } from '../notebook/observation';
 import { PACK, speciesById } from '../pack/pack';
 import type { BirdModel } from './bird-model';
 import { startCapture, type Capture } from './capture';
-import { birdHits, EventTracker, heardIn, type SoundEvent } from './events';
+import { birdHits, EventTracker, heardIn, ownHits, singers, type SoundEvent } from './events';
 import { identifyEvent, type ClipBase, type EventEvidence } from './identify-event';
 import type { MeasureRequest, MeasureResponse } from './measure.worker';
 import { Recording } from './recording';
 import { StreamResampler } from './resample';
 import { encodeWav } from './wav';
 
-/** A sound event as the page shows it: identified, with clues pointing into its clip. */
+/** One singer of a sound event as the page shows it: identified, with clues pointing into its clip. */
 export interface HeardEvent {
   id: string;
+  /** The sound event it belongs to; overlapping singers share one */
+  soundId: string;
   evidence: EventEvidence;
   clipStartS: number;
   clipEndS: number;
@@ -31,7 +33,8 @@ export type SessionState =
   | { status: 'stopped'; reason: 'user' | 'full' | 'micGone' };
 
 export interface SessionCallbacks {
-  onEvent: (event: HeardEvent) => void;
+  /** Every singer of a sound event as it stands now: replaces what that event showed before */
+  onSound: (soundId: string, singers: HeardEvent[]) => void;
   onState: (state: SessionState) => void;
 }
 
@@ -41,7 +44,7 @@ const CLIP_ID = 'clip';
  * One Listen session: the microphone, resampled to the model's rate and kept in memory;
  * overlapping 3 s windows sent to BirdNET, at most one at a time (when the phone falls
  * behind, the oldest waiting windows are skipped, never the newest); windows grouped
- * into events; each event measured and identified.
+ * into events, each split into its singers; each singer measured and identified.
  */
 export class ListenSession {
   readonly startedAt = new Date();
@@ -239,27 +242,32 @@ export class ListenSession {
     });
   }
 
+  /** Identifies each singer of the event, each from its own span and its own birds. */
   private async emit(event: SoundEvent, closed: boolean): Promise<void> {
     const version = (this.versions.get(event.id) ?? 0) + 1;
     this.versions.set(event.id, version);
-    const measurement = await this.measure(event);
+    const heard = await Promise.all(
+      singers(event, LISTEN).map(async (singer): Promise<HeardEvent> => {
+        const evidence: EventEvidence = {
+          startS: singer.startS,
+          endS: singer.endS,
+          heard: heardIn(ownHits(singer), LISTEN.detectScore, LISTEN.candidatesPerWindow),
+          measurement: await this.measure(singer),
+        };
+        const clipStartS = Math.max(0, singer.startS - LISTEN.clipPadS);
+        return {
+          id: singer.id,
+          soundId: event.id,
+          evidence,
+          clipStartS,
+          clipEndS: Math.min(this.recording.seconds, singer.endS + LISTEN.clipPadS),
+          result: this.identify(evidence, { evidenceId: CLIP_ID, startS: clipStartS }),
+          closed,
+        };
+      }),
+    );
     if (this.versions.get(event.id) !== version) return;
-
-    const evidence: EventEvidence = {
-      startS: event.startS,
-      endS: event.endS,
-      heard: heardIn(event.windows, LISTEN.detectScore, LISTEN.candidatesPerWindow),
-      measurement,
-    };
-    const clipStartS = Math.max(0, event.startS - LISTEN.clipPadS);
-    this.callbacks.onEvent({
-      id: event.id,
-      evidence,
-      clipStartS,
-      clipEndS: Math.min(this.recording.seconds, event.endS + LISTEN.clipPadS),
-      result: this.identify(evidence, { evidenceId: CLIP_ID, startS: clipStartS }),
-      closed,
-    });
+    this.callbacks.onSound(event.id, heard);
   }
 
   private identify(evidence: EventEvidence, clip: ClipBase): IdentifyResult {
@@ -272,9 +280,9 @@ export class ListenSession {
     );
   }
 
-  private measure(event: SoundEvent): Promise<MeasureResponse['measurement']> {
+  private measure(span: { startS: number; endS: number }): Promise<MeasureResponse['measurement']> {
     const id = this.nextMeasure++;
-    const samples = this.recording.between(event.startS, event.endS);
+    const samples = this.recording.between(span.startS, span.endS);
     return new Promise((resolve) => {
       this.measuring.set(id, resolve);
       const request: MeasureRequest = { id, samples, sampleRate: this.recording.sampleRate };

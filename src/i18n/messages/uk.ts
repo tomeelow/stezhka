@@ -240,6 +240,9 @@ export const uk: Catalogue = {
   'listen.nothingYet': 'Поки нічого. Спрямуйте телефон до співу й завмріть.',
   'listen.notSure': 'Щось співало; не знаю, що саме',
   'listen.at': 'о {time}',
+  'listen.songs': '{count, plural, one {# пісня} few {# пісні} many {# пісень} other {# пісні}}',
+  'listen.summary':
+    '{species, plural, one {# вид} few {# види} many {# видів} other {# виду}}, {songs, plural, one {# пісня} few {# пісні} many {# пісень} other {# пісні}} за {duration}',
   'listen.ruledOut': 'Виключено, бо тут не трапляються: {names}',
   'listen.save': 'Зберегти в щоденник',
   'listen.keepWhole': 'Зберегти весь запис ({minutes, number} хв), а не лише цей спів',

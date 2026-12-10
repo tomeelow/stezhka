@@ -44,6 +44,8 @@ test('a Great Tit sings into the microphone and is heard, explained and saved', 
 
   await page.getByRole('button', { name: 'Stop' }).click();
   await expect(page.getByText(/^Stopped · /)).toBeVisible();
+  // The session's summary: species named, songs heard, how long
+  await expect(heard.getByText(/^\d+ species?, \d+ songs? in \d+:\d\d$/)).toBeVisible();
 
   // Why: clues taken from this recording, each with the stretch to play
   await row.click();
