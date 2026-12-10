@@ -2,6 +2,7 @@ pnpm-lock.yaml
 public/models/
 .cache/
 dist/
+dist-e2e/
 dev-dist/
 playwright-report/
 test-results/
