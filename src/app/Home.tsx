@@ -15,6 +15,9 @@ export const SENSES = [
   { route: 'tracks', kind: 'track', icon: 'paw' },
 ] as const satisfies readonly { route: string; kind: DiscoveryKind; icon: IconName }[];
 
+// Outside JSX: jsx-a11y can't resolve `import.meta` in a prop, and warns on every lint
+const SPIKES_HREF = `${import.meta.env.BASE_URL}spikes/`;
+
 export function Home() {
   const t = useT();
   const { locale } = useLocale();
@@ -77,7 +80,7 @@ export function Home() {
             {t('nav.specimen')}
           </a>
           {' · '}
-          <a className="text-link small" href={`${import.meta.env.BASE_URL}spikes/`}>
+          <a className="text-link small" href={SPIKES_HREF}>
             {t('nav.spikes')}
           </a>
         </span>
