@@ -75,8 +75,8 @@ describe('the cited table', () => {
 
   test('the species it has no row for are known, not forgotten', () => {
     const missing = uncovered(TRACK_TABLE, PACK.species).map((s) => s.id);
-    expect(missing).toContain('canis-familiaris');
-    expect(missing).not.toContain('vulpes-vulpes');
+    expect(missing).toContain('procyon-lotor');
+    expect(missing).not.toContain('canis-familiaris');
     expect(missing.length + TRACK_TABLE.prints.length).toBe(
       PACK.species.filter((s) => s.findBy.includes('tracks')).length,
     );
@@ -148,22 +148,45 @@ describe('identifying a print', () => {
     expect(four.status === 'candidates' ? four.candidates[0]?.taxonId : null).toBe('sus-scrofa');
   });
 
-  test('a fox-sized print is no confident fox while the dog has no row', () => {
-    const fox = input({ length: 50, width: 38, toes: 4 }, { claws: 'yes', line: 'straight' });
-    const keyOnly = run(fox, COVERED);
-    expect(keyOnly.status === 'candidates' ? keyOnly.candidates[0]?.taxonId : null).toBe(
-      'vulpes-vulpes',
+  test('fox and dog come back split, and the X-test tells them apart', () => {
+    const fox = { length: 50, width: 38, toes: 4 };
+    const likelihood = (r: ReturnType<typeof rankPrints>, id: string) =>
+      r.find((p) => p.taxonId === id)?.likelihood ?? 0;
+    const unsure = rankPrints(input(fox, { claws: 'yes' }), TRACK_TABLE, speciesById, TRACKS);
+    expect(likelihood(unsure, 'canis-familiaris')).toBeGreaterThan(0.2);
+    const fits = rankPrints(
+      input(fox, { claws: 'yes', xTest: 'yes' }),
+      TRACK_TABLE,
+      speciesById,
+      TRACKS,
     );
-    // With the species the table can't weigh, their share keeps the answer modest
-    const honest = run(fox);
-    const share = (r: typeof honest) =>
-      r.status === 'candidates' ? (r.candidates[0]?.probability ?? 0) : 0;
-    expect(share(honest)).toBeLessThan(share(keyOnly));
-    if (honest.status === 'candidates') expect(honest.somethingElse).toBeGreaterThan(0.3);
+    expect(likelihood(fits, 'vulpes-vulpes')).toBeGreaterThan(likelihood(fits, 'canis-familiaris'));
+    const crosses = rankPrints(
+      input(fox, { claws: 'yes', xTest: 'no' }),
+      TRACK_TABLE,
+      speciesById,
+      TRACKS,
+    );
+    expect(likelihood(crosses, 'canis-familiaris')).toBeGreaterThan(
+      likelihood(crosses, 'vulpes-vulpes'),
+    );
   });
 
-  test.todo('fox and dog come back split: needs a cited row for the domestic dog');
-  test.todo('pine and stone marten come back split: needs a cited row for the stone marten');
+  test('pine and stone marten come back split: no cited feature in a photo tells them apart', () => {
+    const marten = input({ length: 42, toes: 5 }, { gait: 'bounds' });
+    const ranked = rankPrints(marten, TRACK_TABLE, speciesById, TRACKS);
+    const of = (id: string) => ranked.find((r) => r.taxonId === id)?.likelihood;
+    expect(of('martes-martes')).toBe(of('martes-foina'));
+    const result = run(marten, COVERED);
+    if (result.status === 'candidates') expect(result.candidates[0]?.probability).toBeLessThan(0.8);
+  });
+
+  test('species the table cannot weigh keep the answer modest', () => {
+    const fox = input({ length: 50, width: 38, toes: 4 }, { claws: 'yes', xTest: 'yes' });
+    const share = (r: ReturnType<typeof run>) =>
+      r.status === 'candidates' ? (r.candidates[0]?.probability ?? 0) : 0;
+    expect(share(run(fox))).toBeLessThan(share(run(fox, COVERED)));
+  });
 
   test('measurements outside every range give "I don\'t know"', () => {
     expect(run(input({ length: 400, width: 300, toes: 3 })).status).toBe('unknown');

@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 18 of 37 species, and waits on the missing rows (the dog first) and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 25 of 37 species, and waits on the birds (a decision on how to weigh a bird's foot), raccoon, rat and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -113,7 +113,7 @@ If the snow is gone by the time Tracks ships, prints in mud and sand work the sa
 | **What people are seeing now** | "What's around this week" | iNaturalist API, species counts near a coarse location | Free reads. Uploads need OAuth (optional citizen science). |
 | **Illustrations** | Species pages, silhouettes | Public-domain plates from the Biodiversity Heritage Library and Wikimedia Commons | Licence checked for each image |
 | **Reference recordings** | Evaluation; Learn by ear | xeno-canto | Licence per recording. Check the current API key requirement. |
-| **Track measurements** | Tracks key | Compiled by hand into `data/tracks/tracks.json`, each row quoting its sources: Woodland Trust, KORA, WWF Polska and Lasy Państwowe so far | Facts, with citations; no text or images reused |
+| **Track measurements** | Tracks key | Compiled by hand into `data/tracks/tracks.json`, each row quoting its sources: Woodland Trust, KORA, WWF Polska, Lasy Państwowe, Kampinos NP and Countryfile so far | Facts, with citations; no text or images reused |
 | **Weather** | Today's note ("fresh snow last night") | Open-Meteo forecast API | Free, no key, non-commercial |
 | **Sunrise and seasons** | Dawn chorus, priors | Computed on the device (`suncalc`) | — |
 
@@ -419,7 +419,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
   - claw marks yes/no
   - an X-test overlay for the pads
 - [ ] Optional trail photo when the answer is ambiguous: stride, straddle and gait pattern (walk, trot, bound, hop). The trail photo, gait (walking, trotting, groups of four), line and a typed stride are in; straddle waits on a source that gives it.
-- [ ] `data/tracks/`: a feature table with ranges and citations for about 30 species of central Poland. `data/tracks/tracks.json` has 18, each quoting its sources (Woodland Trust, KORA, WWF Polska, three Lasy Państwowe pages). Still without a source: domestic dog, raccoon dog, stone marten, polecat, beaver, moose, rodents and every bird:
+- [ ] `data/tracks/`: a feature table with ranges and citations for about 30 species of central Poland. `data/tracks/tracks.json` has 25, each quoting its sources (Woodland Trust, KORA, WWF Polska, four Lasy Państwowe pages including the "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile). Still without a source: raccoon, brown rat and every bird but the pheasant (the sources found give bird prints' shape, not their size):
   - wild canids: red fox, raccoon dog, grey wolf
   - pets and domestic animals: domestic dog, domestic cat
   - lynx
@@ -430,9 +430,9 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
   - common birds: corvids, pigeons, pheasant, mallard, grey heron
 - [x] Scorer: soft likelihood per feature (inside the range, at its edge, outside it), fed to `src/identify/` (ADR-006). A feature a row doesn't state is an even chance; species with no row join "something else".
 - [x] "What would help" picks the measurement that best separates the leading candidates, e.g. "photograph the whole trail"
-- [ ] Tests (`src/tracks/score.test.ts`, `e2e/tracks.spec.ts`); all but the two splits that wait on missing rows, kept as named `todo`s:
+- [x] Tests (`src/tracks/score.test.ts`, `e2e/tracks.spec.ts`):
   - each species' reference print ranks in its top 3
-  - fox/dog and the marten species come back split, not overconfident
+  - fox/dog and the marten species come back split, not overconfident (the X-test tells fox from dog; no photographable feature in the sources tells the martens apart)
   - measurements outside every range give `unknown`
   - no scale gives no length clue
 
@@ -558,7 +558,7 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | Stezhka Listen, without the prior | same | 48% | 51% | 20% | 61% | 79% | The place-and-season prior adds 18 points of top-1 |
 | Pl@ntNet raw (bark and buds) | — | — | — | — | — | — | — |
 | **Stezhka Snap (bark and buds)** | — | — | — | — | — | — | — |
-| **Stezhka Tracks** | — (no field set yet) | — | — | — | — | — | With 19 track-makers still lacking a cited row, nearly every print is "I don't know" by design |
+| **Stezhka Tracks** | — (no field set yet) | — | — | — | — | — | With 12 track-makers still lacking a cited row (10 of them birds), every print is still "I don't know" by design |
 
 Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthetic: it tests the harness, and its numbers belong nowhere in this table.
 
@@ -634,3 +634,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-09 | Snap: photo with framing guidance per part, re-encoded without EXIF and sent to Pl@ntNet with the user's own key (kept on the device, ADR-004); an offline queue (notebook v3) that resolves when back online; a winter tree key whose answers are saved as evidence and weigh the ranking as a likelihood (ADR-007), offline too; quota and refusals said on the find page. End-to-end test in Chromium with a mocked Pl@ntNet: offline queue, EXIF gone, the key turning Norway Maple into Sycamore. Bud photos with `auto` and the 15-tree field test pending | `feat/snap` |
 | 2026-12-10 | Listen evaluation: `pnpm eval-set:listen` built 192 xeno-canto recordings of 39 winter birds; calibration fitted (T=1.09); honesty table filled with and without the prior: 66% top-1, answers 83% of the time and is right 80% of those; misses listed | `feat/listen-eval` |
 | 2026-12-10 | Tracks: print photo with scale from a coin (fitted ellipse, tilt warning), a palm or a ruler; pencil length and width lines in cm, toe taps, an X overlay; claws, X-test, gait, line and stride; a cited table of 18 species' prints; a soft-likelihood scorer through `identify()` that counts species without a row as "something else" (ADR-006); "what would help" picks the telling feature; "I don't know" pages now list the evidence recorded. Missing rows (dog first) and the field test pending | `feat/tracks` |
+| 2026-12-10 | Tracks table, edition 2: cited rows for domestic dog, raccoon dog, moose, beaver, stone marten, polecat and pheasant (State Forests' "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile); fox gains its X-test and stride. The fox/dog and marten split tests replace their `todo`s. Prints still come back "I don't know" while 10 birds have no row | `feat/tracks-more-rows` |
