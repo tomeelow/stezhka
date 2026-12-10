@@ -11,6 +11,7 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
+import { format, resolveConfig } from 'prettier';
 import { CALIBRATION } from '../src/config/calibration.ts';
 import { DECISION, PRIOR } from '../src/config/identify.ts';
 import { fitTemperature, type Calibration, type Labelled } from '../src/identify/calibrate.ts';
@@ -150,11 +151,13 @@ if (flags.includes('--write')) {
   }
   const path = join(ROOT, 'src', 'config', 'calibration.ts');
   const source = readFileSync(path, 'utf8');
-  const line = new RegExp(`^  ${set.identifier}: \\{.*\\},$`, 'm');
+  // One entry, on one line or as Prettier wraps it (ending in `},` at the same indent)
+  const line = new RegExp(`^  ${set.identifier}: \\{(?:.*\\},|[\\s\\S]*?\\n  \\},)$`, 'm');
   if (!line.test(source)) throw new Error(`No ${set.identifier} line in ${path}`);
   const entry =
     `  ${set.identifier}: { method: 'temperature', temperature: ${fitted.temperature.toFixed(4)}, ` +
     `evalSet: { name: '${set.name}', sha256: '${setHash}' } },`;
-  writeFileSync(path, source.replace(line, entry));
+  const config = await resolveConfig(path);
+  writeFileSync(path, await format(source.replace(line, entry), { ...config, filepath: path }));
   console.log(`\nWrote ${set.identifier} calibration to src/config/calibration.ts`);
 }

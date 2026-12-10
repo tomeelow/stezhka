@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on the xeno-canto evaluation and a field session; Phase 6 (Tracks) is next. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) is next. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -375,7 +375,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 - [x] Save only the detection's clip to the journal. The whole session is saved only if the user asks. The clip is the event with 1 s either side, as 16-bit WAV; "Keep the whole recording" saves the session instead, with the clues pointing into it.
 - [x] Model: fetched on first use with a progress bar, checksum verified, then cached for offline use. Only the audio model (69 MB): the live prior comes from the pack. ONNX Runtime's WebAssembly is put into the service worker's cache when the model loads.
 - [x] Playwright end-to-end test: Chromium's fake mic plays a CC-licensed fixture recording, and the expected species appears. `e2e/listen.spec.ts` plays XC405033 (Great Tit, CC BY-NC-SA, fetched and SHA-pinned by `pnpm fetch-fixtures`, not committed), checks the circle, the list, the clues and the save; a second test hears it again offline after one online visit.
-- [ ] Evaluation set of winter birds from xeno-canto (central Europe, licences recorded); calibration fitted; evaluation table filled with and without the prior. `pnpm eval-set:listen` builds `data/eval/listen-winter.json` (5 recordings for each of the 40 commonest winter birds, no ND licences, scored exactly as Listen scores an event) and `pnpm eval` now prints a "without the prior" row. Waits on `XENO_CANTO_API_KEY` in `.env`.
+- [x] Evaluation set of winter birds from xeno-canto (central Europe, licences recorded); calibration fitted; evaluation table filled with and without the prior. `pnpm eval-set:listen` builds `data/eval/listen-winter.json` (5 recordings for each of the 40 commonest winter birds, no ND licences, scored exactly as Listen scores an event) and `pnpm eval` now prints a "without the prior" row. Built on 2026-12-10: 192 recordings of 39 species (no Wren, see the honesty table); temperature 1.09 fitted on one half and written to `src/config/calibration.ts`.
 
 **Done when:**
 
@@ -553,8 +553,9 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 
 | Identifier | Evaluation set | Top-1 | Top-3 | Calibration error | Answers given | Accuracy when answering | Where it fails |
 |---|---|---|---|---|---|---|---|
-| BirdNET raw (winter birds) | — | — | — | — | — | — | — |
-| **Stezhka Listen (winter birds)** | — | — | — | — | — | — | — |
+| BirdNET raw (winter birds) | listen-winter, held-out half (95) | 67% | 81% | 16% | 100% | 67% | Its scores read as percentages are overconfident and it always answers |
+| **Stezhka Listen (winter birds)** | listen-winter, held-out half (95), T=1.09 | 66% | 74% | 16% | 83% | 80% | Look-alike calls: Tree → House Sparrow, Common → Black-headed Gull, Rook → Jackdaw, Taiga → Greater White-fronted Goose. Great Grey Shrike read as Raven (3 of 5). Quiet or distant birds (Blue Tit, Blackbird, Siskin) get "I don't know". The Wren is missing: xeno-canto files it as *Troglodytes troglodytes*, the pack as *Nannus troglodytes* |
+| Stezhka Listen, without the prior | same | 48% | 51% | 20% | 61% | 79% | The place-and-season prior adds 18 points of top-1 |
 | Pl@ntNet raw (bark and buds) | — | — | — | — | — | — | — |
 | **Stezhka Snap (bark and buds)** | — | — | — | — | — | — | — |
 | **Stezhka Tracks** | — | — | — | — | — | — | — |
@@ -631,3 +632,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-09 | Listen: live spectrogram on graph paper, overlapping windows into sound events, clues measured from the song (band, phrases, beat, where it matched), sketched annotations, a growing list, a sheet with the clues and save (clip or whole recording); model on first use with progress; wake lock and interruptions. End-to-end test hears a Great Tit through Chromium's fake mic, online and offline. Evaluation waits on the xeno-canto key; field session pending | `feat/listen` |
 | 2026-12-09 | Field journal: find pages with clues beside their evidence, margin note and place name, confirm or change, journal with page turns, new-species ink and tap. Done when holds in Chromium end-to-end (offline, both languages, export); real-phone check pending. Bird and mammal descriptions wait for a licensed source | `feat/field-journal` |
 | 2026-12-09 | Snap: photo with framing guidance per part, re-encoded without EXIF and sent to Pl@ntNet with the user's own key (kept on the device, ADR-004); an offline queue (notebook v3) that resolves when back online; a winter tree key whose answers are saved as evidence and weigh the ranking as a likelihood (ADR-007), offline too; quota and refusals said on the find page. End-to-end test in Chromium with a mocked Pl@ntNet: offline queue, EXIF gone, the key turning Norway Maple into Sycamore. Bud photos with `auto` and the 15-tree field test pending | `feat/snap` |
+| 2026-12-10 | Listen evaluation: `pnpm eval-set:listen` built 192 xeno-canto recordings of 39 winter birds; calibration fitted (T=1.09); honesty table filled with and without the prior: 66% top-1, answers 83% of the time and is right 80% of those; misses listed | `feat/listen-eval` |
