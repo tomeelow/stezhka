@@ -58,6 +58,8 @@ export function Credits() {
             birds: count('bird'),
             mammals: count('mammal'),
             trees: count('tree'),
+            shrubs: count('shrub'),
+            flowers: count('wildflower'),
             region: PACK.region.name[locale],
           })}
         </p>

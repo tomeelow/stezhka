@@ -327,7 +327,7 @@ export const uk: Catalogue = {
     'Стежка спирається на чужу працю. Усі назви, карти сезонів і малюнки в ній — звідси.',
   'credits.pack': 'Набір видів {version}',
   'credits.packSummary':
-    '{birds, plural, one {# птах} few {# птахи} many {# птахів} other {# птаха}}, {mammals, plural, one {# ссавець} few {# ссавці} many {# ссавців} other {# ссавця}} і {trees, plural, one {# дерево} few {# дерева} many {# дерев} other {# дерева}}: {region}.',
+    '{birds, plural, one {# птах} few {# птахи} many {# птахів} other {# птаха}}, {mammals, plural, one {# ссавець} few {# ссавці} many {# ссавців} other {# ссавця}} {trees, plural, one {# дерево} few {# дерева} many {# дерев} other {# дерева}}, {shrubs, plural, one {# кущ} few {# кущі} many {# кущів} other {# куща}} і {flowers, plural, one {# дика квітка} few {# дикі квітки} many {# диких квіток} other {# дикої квітки}}: {region}.',
   'credits.tracks': 'Таблиця слідів, видання {edition, number}',
   'credits.tracksSummary':
     '{count, plural, one {Відбитки # виду} few {Відбитки # видів} many {Відбитки # видів} other {Відбитки # виду}}, кожен вимір узято з джерел нижче',

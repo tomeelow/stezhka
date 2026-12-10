@@ -41,6 +41,8 @@ export const SKETCHES = [
   'rodent',
   'broadleaf',
   'conifer',
+  'shrub',
+  'flower',
 ] as const;
 export type Sketch = (typeof SKETCHES)[number];
 
@@ -141,7 +143,7 @@ export const species = z
     /** The Latin name in kebab case, e.g. `parus-major`: the taxonId finds refer to */
     id: z.string().regex(/^[a-z]+(-[a-z]+)+$/),
     latin: text,
-    group: z.enum(['bird', 'mammal', 'tree']),
+    group: z.enum(['bird', 'mammal', 'tree', 'shrub', 'wildflower']),
     /** The senses that can find it */
     findBy: z.array(z.enum(['listen', 'snap', 'tracks'])).min(1),
     names: localised,
@@ -162,8 +164,8 @@ export const species = z
   .refine((s) => (s.group === 'tree') === (s.winter !== null), {
     error: 'Trees, and only trees, describe their bark and buds',
   })
-  .refine((s) => (s.group === 'tree') === (s.key !== null), {
-    error: 'Trees, and only trees, have a place in the plant key',
+  .refine((s) => (s.group === 'bird' || s.group === 'mammal') === (s.key === null), {
+    error: 'Plants, and only plants, have a place in the plant key',
   });
 export type Species = z.infer<typeof species>;
 

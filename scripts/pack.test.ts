@@ -34,9 +34,17 @@ describe('the committed species pack', () => {
     expect(PACK.region).toEqual({ name: REGION.name, points: REGION.points });
   });
 
-  it('has birds, mammals and trees, each findable by a sense', () => {
-    for (const group of ['bird', 'mammal', 'tree'] as const) {
+  it('has birds, mammals, trees, shrubs and wildflowers, each findable by a sense', () => {
+    for (const group of ['bird', 'mammal', 'tree', 'wildflower'] as const) {
       expect(PACK.species.filter((s) => s.group === group).length).toBeGreaterThan(20);
+    }
+    expect(PACK.species.filter((s) => s.group === 'shrub').length).toBeGreaterThan(10);
+  });
+
+  it('weighs every week alike for wildflowers, and says so', () => {
+    for (const s of PACK.species.filter((x) => x.group === 'wildflower')) {
+      expect(s.presenceSource).toBe('no-season');
+      expect(new Set(s.presence)).toEqual(new Set([1]));
     }
   });
 

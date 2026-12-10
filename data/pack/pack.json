@@ -1,5 +1,5 @@
 {
- "version": "fb36b49462ab",
+ "version": "fdfc6e6ac490",
  "region": {
   "name": {
    "en": "Warsaw and central Poland",
@@ -52,7 +52,14 @@
   },
   {
    "id": "perennial",
-   "title": "Trees stand all year",
+   "title": "Trees and shrubs stand all year",
+   "url": "https://github.com/tomeelow/stezhka",
+   "licence": "CC0-1.0",
+   "attribution": "Stezhka"
+  },
+  {
+   "id": "no-season",
+   "title": "No season known yet: every week weighed alike",
    "url": "https://github.com/tomeelow/stezhka",
    "licence": "CC0-1.0",
    "attribution": "Stezhka"
@@ -175,6 +182,16 @@
    "id": "conifer",
    "source": "stezhka-sketches",
    "sha256": "178db65c6ee9ff02d8c517617bac5031775bbbf238b5a803420300544de93135"
+  },
+  {
+   "id": "shrub",
+   "source": "stezhka-sketches",
+   "sha256": "48b4ef7861283ab7d5c67fd0f654b28bdf08b58e20f581a162414418b3401363"
+  },
+  {
+   "id": "flower",
+   "source": "stezhka-sketches",
+   "sha256": "787b9569d8944b18d7f1044e6e63a9b2d633f57923780fa7d3a72322dbe304b3"
   }
  ],
  "species": [
@@ -9488,6 +9505,3141 @@
     "flowerColour": [
      "red",
      "purple"
+    ]
+   }
+  },
+  {
+   "id": "calluna-vulgaris",
+   "latin": "Calluna vulgaris",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Heather",
+    "uk": "Верес звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q26615"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q26615"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "needle"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "pink",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "cornus-sanguinea",
+   "latin": "Cornus sanguinea",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Dogwood",
+    "uk": "Дерен-свидина"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q161416"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q161416"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "crataegus-monogyna",
+   "latin": "Crataegus monogyna",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Common Hawthorn",
+    "uk": "Глід одноматочковий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q161511"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q161511"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "farmland",
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub",
+     "tree"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "euonymus-europaeus",
+   "latin": "Euonymus europaeus",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "European Spindle Tree",
+    "uk": "Бруслина європейська"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q161379"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q161379"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "green"
+    ]
+   }
+  },
+  {
+   "id": "frangula-alnus",
+   "latin": "Frangula alnus",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Alder Buckthorn",
+    "uk": "Крушина ламка"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q146136"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q146136"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "green",
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "juniperus-communis",
+   "latin": "Juniperus communis",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Common Juniper",
+    "uk": "Ялівець звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q26325"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q26325"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "conifer",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "yes"
+    ],
+    "leaves": [
+     "whorled"
+    ],
+    "leafShape": [
+     "needle"
+    ]
+   }
+  },
+  {
+   "id": "ligustrum-vulgare",
+   "latin": "Ligustrum vulgare",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Wild Privet",
+    "uk": "Бирючина звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q1848856"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q1848856"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "park",
+    "town",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "prunus-spinosa",
+   "latin": "Prunus spinosa",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Blackthorn",
+    "uk": "Терен колючий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q129018"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q129018"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "farmland",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "rosa-canina",
+   "latin": "Rosa canina",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Dog Rose",
+    "uk": "Шипшина собача"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q146066"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q146066"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "farmland",
+    "forest",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "pink",
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "rubus-idaeus",
+   "latin": "Rubus idaeus",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Raspberry",
+    "uk": "Малина звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q12252383"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q12252383"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "alternate"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "sambucus-nigra",
+   "latin": "Sambucus nigra",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Elder",
+    "uk": "Бузина чорна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q22701"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q22701"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest",
+    "park",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub",
+     "tree"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "syringa-vulgaris",
+   "latin": "Syringa vulgaris",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Common Lilac",
+    "uk": "Бузок звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q6565319"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q6565319"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "town",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "purple",
+     "white",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "vaccinium-myrtillus",
+   "latin": "Vaccinium myrtillus",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Bilberry",
+    "uk": "Чорниця"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q5413585"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q5413585"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "flowerColour": [
+     "pink",
+     "green"
+    ]
+   }
+  },
+  {
+   "id": "viburnum-opulus",
+   "latin": "Viburnum opulus",
+   "group": "shrub",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Guelder Rose",
+    "uk": "Калина звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q156928"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q156928"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "perennial",
+   "habitats": [
+    "wetland",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "shrub",
+   "winter": null,
+   "key": {
+    "form": [
+     "shrub"
+    ],
+    "needles": [
+     "no"
+    ],
+    "buds": [
+     "opposite"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "achillea-millefolium",
+   "latin": "Achillea millefolium",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Yarrow",
+    "uk": "Деревій звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q25408"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q25408"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "farmland",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound",
+     "lobed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "five",
+     "many"
+    ],
+    "flowerColour": [
+     "white",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "alliaria-petiolata",
+   "latin": "Alliaria petiolata",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Garlic Mustard",
+    "uk": "Кінський часник черешковий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q160097"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q160097"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate",
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "anemone-nemorosa",
+   "latin": "Anemone nemorosa",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Wood Anemone",
+    "uk": "Анемона дібровна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q161056"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q161056"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "whorled"
+    ],
+    "leafShape": [
+     "compound",
+     "lobed"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "six",
+     "many"
+    ],
+    "flowerColour": [
+     "white",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "artemisia-vulgaris",
+   "latin": "Artemisia vulgaris",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Mugwort",
+    "uk": "Полин звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q26663"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q26663"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "town",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "flowerColour": [
+     "green",
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "bellis-perennis",
+   "latin": "Bellis perennis",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Daisy",
+    "uk": "Стокротки багаторічні"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q26158"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q26158"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "park",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "caltha-palustris",
+   "latin": "Caltha palustris",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Kingcup",
+    "uk": "Калюжниця болотна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q147192"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q147192"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette",
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five",
+     "six"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "campanula-rotundifolia",
+   "latin": "Campanula rotundifolia",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Harebell",
+    "uk": "Дзвоники круглолисті"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q27989"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q27989"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate",
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "blue",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "cardamine-pratensis",
+   "latin": "Cardamine pratensis",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Cuckoo Flower",
+    "uk": "Жеруха лучна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q27490"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q27490"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette",
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "pink",
+     "white",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "centaurea-cyanus",
+   "latin": "Centaurea cyanus",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Cornflower",
+    "uk": "Волошка синя"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q156921"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q156921"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple",
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "chelidonium-majus",
+   "latin": "Chelidonium majus",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Greater Celandine",
+    "uk": "Чистотіл великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q156807"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q156807"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "town",
+    "park",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound",
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "cichorium-intybus",
+   "latin": "Cichorium intybus",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Chicory",
+    "uk": "Петрові батоги звичайні"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q2544599"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q2544599"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "farmland",
+    "town",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate",
+     "rosette"
+    ],
+    "leafShape": [
+     "lobed",
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "convallaria-majalis",
+   "latin": "Convallaria majalis",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Lily-of-the-valley",
+    "uk": "Конвалія травнева"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q101711"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q101711"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "six"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "echium-vulgare",
+   "latin": "Echium vulgare",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Viper's Bugloss",
+    "uk": "Синяк звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157722"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157722"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "farmland",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate",
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "lipped",
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "blue",
+     "purple",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "ficaria-verna",
+   "latin": "Ficaria verna",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Lesser Celandine",
+    "uk": "Пшінка весняна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157557"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157557"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "park",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette",
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "galium-odoratum",
+   "latin": "Galium odoratum",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Sweet Woodruff",
+    "uk": "Маренка запашна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q161090"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q161090"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "whorled"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "geum-urbanum",
+   "latin": "Geum urbanum",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Wood Avens",
+    "uk": "Гравілат міський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157407"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157407"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "park",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate",
+     "rosette"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "glechoma-hederacea",
+   "latin": "Glechoma hederacea",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Ground-ivy",
+    "uk": "Розхідник звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q162544"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q162544"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "park",
+    "meadow",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "flowerColour": [
+     "blue",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "hepatica-nobilis",
+   "latin": "Hepatica nobilis",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Hepatica",
+    "uk": "Печіночниця звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q161050"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q161050"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "six",
+     "many"
+    ],
+    "flowerColour": [
+     "blue",
+     "purple",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "hypericum-perforatum",
+   "latin": "Hypericum perforatum",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Perforate St John's-wort",
+    "uk": "Звіробій звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q158289"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q158289"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "forest",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "impatiens-parviflora",
+   "latin": "Impatiens parviflora",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Small Balsam",
+    "uk": "Розрив-трава дрібноквіткова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q158063"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q158063"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "iris-pseudacorus",
+   "latin": "Iris pseudacorus",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Yellow Iris",
+    "uk": "Півники болотні"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q21173"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q21173"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette",
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "three"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "knautia-arvensis",
+   "latin": "Knautia arvensis",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Field Scabious",
+    "uk": "Свербіжниця польова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q27648"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q27648"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "lobed",
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "purple",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "lamium-album",
+   "latin": "Lamium album",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "White Deadnettle",
+    "uk": "Глуха кропива біла"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157626"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157626"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "park",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "lamium-purpureum",
+   "latin": "Lamium purpureum",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Purple Deadnettle",
+    "uk": "Глуха кропива пурпурова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157619"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157619"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "farmland",
+    "town",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "flowerColour": [
+     "pink",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "leucanthemum-vulgare",
+   "latin": "Leucanthemum vulgare",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Oxeye Daisy",
+    "uk": "Королиця звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q27164"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q27164"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate",
+     "rosette"
+    ],
+    "leafShape": [
+     "simple",
+     "lobed"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "lotus-corniculatus",
+   "latin": "Lotus corniculatus",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Common Bird's-foot-trefoil",
+    "uk": "Лядвенець рогатий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q29907"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q29907"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "lythrum-salicaria",
+   "latin": "Lythrum salicaria",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Purple Loosestrife",
+    "uk": "Плакун верболистий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157513"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157513"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite",
+     "whorled"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "six"
+    ],
+    "flowerColour": [
+     "pink",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "papaver-rhoeas",
+   "latin": "Papaver rhoeas",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Common Poppy",
+    "uk": "Мак дикий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q130201"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q130201"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "farmland",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "lobed",
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "four"
+    ],
+    "flowerColour": [
+     "red"
+    ]
+   }
+  },
+  {
+   "id": "plantago-lanceolata",
+   "latin": "Plantago lanceolata",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Ribwort Plantain",
+    "uk": "Подорожник ланцетолистий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157408"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157408"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "town",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "flowerColour": [
+     "green",
+     "white"
+    ]
+   }
+  },
+  {
+   "id": "plantago-major",
+   "latin": "Plantago major",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Greater Plantain",
+    "uk": "Подорожник великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157154"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157154"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "town",
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "flowerColour": [
+     "green"
+    ]
+   }
+  },
+  {
+   "id": "primula-veris",
+   "latin": "Primula veris",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Cowslip",
+    "uk": "Первоцвіт весняний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157552"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157552"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "ranunculus-acris",
+   "latin": "Ranunculus acris",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Meadow Buttercup",
+    "uk": "Жовтець їдкий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q157563"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q157563"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette",
+     "alternate"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "solidago-canadensis",
+   "latin": "Solidago canadensis",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Canada Goldenrod",
+    "uk": "Золотушник канадський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q254436"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q254436"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "town",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "tanacetum-vulgare",
+   "latin": "Tanacetum vulgare",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Tansy",
+    "uk": "Пижмо звичайне"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q27079"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q27079"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "town",
+    "farmland",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound",
+     "lobed"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "taraxacum-officinale",
+   "latin": "Taraxacum officinale",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Common Dandelion",
+    "uk": "Кульбаба лікарська"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q131219"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q131219"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "town",
+    "park",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "lobed",
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "yellow"
+    ]
+   }
+  },
+  {
+   "id": "trifolium-pratense",
+   "latin": "Trifolium pratense",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Red Clover",
+    "uk": "Конюшина лучна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q156635"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q156635"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "pink",
+     "purple"
+    ]
+   }
+  },
+  {
+   "id": "trifolium-repens",
+   "latin": "Trifolium repens",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "White Clover",
+    "uk": "Конюшина повзуча"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q148675"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q148675"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "park",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "head"
+    ],
+    "petals": [
+     "many"
+    ],
+    "flowerColour": [
+     "white",
+     "pink"
+    ]
+   }
+  },
+  {
+   "id": "urtica-dioica",
+   "latin": "Urtica dioica",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Stinging Nettle",
+    "uk": "Кропива дводомна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q155909"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q155909"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "forest",
+    "town",
+    "wetland",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "green"
+    ]
+   }
+  },
+  {
+   "id": "vicia-cracca",
+   "latin": "Vicia cracca",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Tufted Vetch",
+    "uk": "Горошок мишачий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q147159"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q147159"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "meadow",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "purple",
+     "blue"
+    ]
+   }
+  },
+  {
+   "id": "viola-odorata",
+   "latin": "Viola odorata",
+   "group": "wildflower",
+   "findBy": [
+    "snap"
+   ],
+   "names": {
+    "en": "Sweet Violet",
+    "uk": "Фіалка запашна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "wikidata",
+     "ref": "Q108684"
+    },
+    "uk": {
+     "source": "wikidata",
+     "ref": "Q108684"
+    }
+   },
+   "presence": [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
+   "presenceSource": "no-season",
+   "habitats": [
+    "park",
+    "forest",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "flower",
+   "winter": null,
+   "key": {
+    "form": [
+     "herb"
+    ],
+    "needles": [
+     "no"
+    ],
+    "leaves": [
+     "rosette"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "purple",
+     "white",
+     "blue"
     ]
    }
   }

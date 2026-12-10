@@ -320,7 +320,7 @@ export const en = {
     'Stezhka stands on other people’s work. Every name, map of the seasons and drawing it uses comes from here.',
   'credits.pack': 'Species pack {version}',
   'credits.packSummary':
-    '{birds, plural, one {# bird} other {# birds}}, {mammals, plural, one {# mammal} other {# mammals}} and {trees, plural, one {# tree} other {# trees}} of {region}.',
+    '{birds, plural, one {# bird} other {# birds}}, {mammals, plural, one {# mammal} other {# mammals}}, {trees, plural, one {# tree} other {# trees}}, {shrubs, plural, one {# shrub} other {# shrubs}} and {flowers, plural, one {# wildflower} other {# wildflowers}} of {region}.',
   'credits.tracks': 'The track table, edition {edition, number}',
   'credits.tracksSummary':
     '{count, plural, one {# species’ prints} other {# species’ prints}}, each measurement cited from the sources below',

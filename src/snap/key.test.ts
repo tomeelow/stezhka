@@ -132,24 +132,42 @@ describe('identifySnap', () => {
       'acer-negundo',
       'aesculus-hippocastanum',
       'fraxinus-excelsior',
+      // Elder grows as a small tree too
+      'sambucus-nigra',
     ]);
     expect(fitting({ form: 'tree', leafShape: 'lobed', leafEdge: 'toothed' })).toEqual([
       'acer-pseudoplatanus',
+      // Hawthorn grows as a small tree too
+      'crataegus-monogyna',
       'quercus-rubra',
     ]);
   });
 
-  test('flowers tell trees with the same leaves apart', () => {
+  test('flowers tell plants with the same leaves apart', () => {
     const leaves: Answers = { form: 'tree', leaves: 'opposite', leafShape: 'compound' };
     // Ash and box elder have no showy flowers to shape, so the shape alone says nothing
     // about them and the key stays unsure
     expect(run({ answers: { ...leaves, flowerShape: 'lipped' } }).identification.status).toBe(
       'unknown',
     );
-    // Their colour does
-    const { identification: result } = run({ answers: { ...leaves, flowerColour: 'white' } });
+    // White leaves the elder level with the horse chestnut; its round flowers don't
+    expect(run({ answers: { ...leaves, flowerColour: 'white' } }).identification.status).toBe(
+      'unknown',
+    );
+    const { identification: result } = run({
+      answers: { ...leaves, flowerColour: 'white', flowerShape: 'lipped' },
+    });
     if (result.status !== 'candidates') throw new Error('expected candidates');
     expect(result.candidates[0]?.taxonId).toBe('aesculus-hippocastanum');
+  });
+
+  test('the key reaches the wildflowers', () => {
+    const fitting = PLANTS.filter(
+      (s) =>
+        keyFit(s, { form: 'herb', leaves: 'whorled', flowerShape: 'regular', petals: 'four' }, SNAP)
+          .likelihood === 1,
+    ).map((s) => s.id);
+    expect(fitting).toEqual(['galium-odoratum']);
   });
 
   test('a soft-stemmed plant costs every tree the misread rate', () => {

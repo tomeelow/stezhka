@@ -21,6 +21,7 @@ import * as ort from 'onnxruntime-web';
 import { z } from 'zod';
 import { BIRDS, EXCLUDED_BIRDS } from '../data/pack-sources/birds.ts';
 import { MAMMALS } from '../data/pack-sources/mammals.ts';
+import { PLANTS } from '../data/pack-sources/plants.ts';
 import { SENSITIVE } from '../data/pack-sources/sensitive.ts';
 import { TREE_KEYS, TREES } from '../data/pack-sources/trees.ts';
 import {
@@ -74,7 +75,14 @@ const SOURCES = {
   },
   perennial: {
     id: 'perennial',
-    title: 'Trees stand all year',
+    title: 'Trees and shrubs stand all year',
+    url: 'https://github.com/tomeelow/stezhka',
+    licence: 'CC0-1.0',
+    attribution: 'Stezhka',
+  },
+  noSeason: {
+    id: 'no-season',
+    title: 'No season known yet: every week weighed alike',
     url: 'https://github.com/tomeelow/stezhka',
     licence: 'CC0-1.0',
     attribution: 'Stezhka',
@@ -260,6 +268,27 @@ for (const latin of Object.keys(TREE_KEYS)) {
   if (!(latin in TREES)) errors.push(`${latin}: in TREE_KEYS but not in TREES`);
 }
 
+for (const [latin, curation] of Object.entries(PLANTS)) {
+  const named = fromWikidata(latin, curation.names);
+  if (!named) continue;
+  if (latin in TREES) errors.push(`${latin}: in both trees.ts and plants.ts`);
+  const shrub = curation.group === 'shrub';
+  species.push({
+    id: taxonId(latin),
+    latin,
+    group: curation.group,
+    findBy: ['snap'],
+    ...named,
+    presence: new Array<number>(WEEKS).fill(1),
+    presenceSource: shrub ? SOURCES.perennial.id : SOURCES.noSeason.id,
+    habitats: curation.habitats,
+    sensitive: sensitive.has(latin),
+    sketch: curation.sketch,
+    winter: null,
+    key: curation.key,
+  });
+}
+
 for (const latin of sensitive) {
   if (!species.some((s) => s.latin === latin))
     errors.push(`${latin}: sensitive but not in the pack`);
@@ -272,7 +301,7 @@ for (const sketch of SKETCHES) {
 
 // --- Pack ----------------------------------------------------------------------------------
 
-const groupOrder = { bird: 0, mammal: 1, tree: 2 } as const;
+const groupOrder = { bird: 0, mammal: 1, tree: 2, shrub: 3, wildflower: 4 } as const;
 species.sort((a, b) => groupOrder[a.group] - groupOrder[b.group] || a.latin.localeCompare(b.latin));
 
 const content: Omit<Pack, 'version'> = {
@@ -306,7 +335,8 @@ const gaps = {
 };
 console.log(
   `Pack ${pack.version}: ${String(count('bird'))} birds, ${String(count('mammal'))} mammals, ` +
-    `${String(count('tree'))} trees; ${String(species.filter((s) => s.sensitive).length)} sensitive`,
+    `${String(count('tree'))} trees, ${String(count('shrub'))} shrubs, ${String(count('wildflower'))} wildflowers; ` +
+    `${String(species.filter((s) => s.sensitive).length)} sensitive`,
 );
 for (const [gap, n] of Object.entries(gaps)) console.log(`  ${gap}: ${String(n)}`);
 
