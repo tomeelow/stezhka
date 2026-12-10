@@ -17,6 +17,9 @@ function fromHash(): SpikeId {
   return id === 'birdnet' || id === 'storage' ? id : 'mic';
 }
 
+// Outside JSX: jsx-a11y can't resolve `import.meta` in a prop, and warns on every lint
+const APP_HREF = import.meta.env.BASE_URL;
+
 export function SpikesApp() {
   const [spike, setSpike] = useState<SpikeId>(fromHash);
   useEffect(() => {
@@ -34,7 +37,7 @@ export function SpikesApp() {
       <h1>Phase 0 spikes</h1>
       <p>
         Run each spike on a real phone, then paste the results into <code>docs/ADR.md</code>.{' '}
-        <a href={import.meta.env.BASE_URL}>Back to the app</a>
+        <a href={APP_HREF}>Back to the app</a>
       </p>
       <nav aria-label="Spikes">
         {IDS.map((id) => (
