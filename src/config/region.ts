@@ -21,3 +21,16 @@ export const WINTER_WEEKS = [45, 46, 47, 48, 1, 2, 3, 4, 5, 6, 7, 8] as const;
  * Snow Bunting) and leaves out vagrants.
  */
 export const WINTER_BIRD_THRESHOLD = 0.2;
+
+/** BirdNET weeks (1–48) of the spring season: March to May. */
+export const SPRING_WEEKS = [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20] as const;
+
+/**
+ * A migrant joins the pack when the geomodel's mean score over its best run of this many
+ * spring weeks reaches SPRING_BIRD_THRESHOLD. A mean over the whole spring, as in winter,
+ * would leave out birds that only arrive in May (Golden Oriole, Red-backed Shrike, Marsh
+ * Warbler); 0.3 over four weeks leaves out birds that only touch 0.2 in passing
+ * (Mediterranean Gull, Red-crested Pochard, Citrine Wagtail).
+ */
+export const SPRING_RUN_WEEKS = 4;
+export const SPRING_BIRD_THRESHOLD = 0.3;

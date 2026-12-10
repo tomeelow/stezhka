@@ -1,5 +1,5 @@
 {
- "version": "c266ecf909db",
+ "version": "dac1f53cc1e3",
  "region": {
   "name": {
    "en": "Warsaw and central Poland",
@@ -240,6 +240,166 @@
    ],
    "sensitive": false,
    "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "acrocephalus-arundinaceus",
+   "latin": "Acrocephalus arundinaceus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Great Reed Warbler",
+    "uk": "Очеретянка велика"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00050"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00050"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0.001,0.006,0.032,0.141,0.423,0.773,0.903,0.929,0.936,0.936,0.93,0.922,0.911,0.898,0.878,0.853,0.825,0.779,0.718,0.657,0.601,0.496,0.358,0.233,0.129,0.054,0.021,0.009,0.004,0.001,0.001,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "acrocephalus-palustris",
+   "latin": "Acrocephalus palustris",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Marsh Warbler",
+    "uk": "Очеретянка чагарникова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00070"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00070"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0,0,0.002,0.012,0.115,0.495,0.76,0.863,0.897,0.898,0.886,0.867,0.833,0.772,0.697,0.614,0.515,0.43,0.372,0.328,0.254,0.164,0.093,0.042,0.015,0.005,0.002,0.001,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "wetland",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "acrocephalus-schoenobaenus",
+   "latin": "Acrocephalus schoenobaenus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Sedge Warbler",
+    "uk": "Очеретянка лучна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00076"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00076"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0.001,0.006,0.046,0.211,0.497,0.731,0.86,0.902,0.906,0.896,0.887,0.878,0.87,0.861,0.849,0.832,0.813,0.797,0.778,0.759,0.742,0.735,0.707,0.648,0.564,0.447,0.287,0.144,0.063,0.023,0.007,0.002,0.001,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "acrocephalus-scirpaceus",
+   "latin": "Acrocephalus scirpaceus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Reed Warbler",
+    "uk": "Очеретянка ставкова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00077"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00077"
+    }
+   },
+   "presence": [0.003,0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.003,0.007,0.024,0.078,0.208,0.425,0.677,0.816,0.861,0.88,0.884,0.879,0.871,0.865,0.858,0.846,0.833,0.821,0.801,0.776,0.753,0.734,0.692,0.612,0.513,0.39,0.247,0.137,0.076,0.041,0.02,0.011,0.007,0.005,0.004,0.004,0.003,0.003,0.003],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "actitis-hypoleucos",
+   "latin": "Actitis hypoleucos",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Sandpiper",
+    "uk": "Набережник палеарктичний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00104"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00104"
+    }
+   },
+   "presence": [0.012,0.013,0.012,0.009,0.008,0.008,0.009,0.011,0.015,0.027,0.059,0.155,0.307,0.473,0.621,0.728,0.77,0.746,0.667,0.562,0.48,0.462,0.484,0.547,0.628,0.698,0.751,0.787,0.798,0.788,0.774,0.725,0.636,0.533,0.418,0.297,0.208,0.145,0.109,0.076,0.057,0.048,0.039,0.031,0.025,0.021,0.018,0.014],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
    "winter": null,
    "key": null
   },
@@ -598,6 +758,69 @@
    "key": null
   },
   {
+   "id": "anthus-trivialis",
+   "latin": "Anthus trivialis",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Tree Pipit",
+    "uk": "Щеврик лісовий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00625"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00625"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0.001,0.002,0.01,0.07,0.25,0.483,0.643,0.719,0.727,0.704,0.685,0.681,0.683,0.682,0.668,0.633,0.575,0.519,0.488,0.493,0.528,0.581,0.643,0.698,0.721,0.703,0.65,0.529,0.332,0.155,0.054,0.013,0.004,0.002,0.001,0.001,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "apus-apus",
+   "latin": "Apus apus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Swift",
+    "uk": "Серпокрилець чорний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00728"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN00728"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0.001,0.001,0.003,0.011,0.04,0.119,0.299,0.606,0.81,0.879,0.905,0.914,0.914,0.912,0.914,0.917,0.918,0.916,0.911,0.898,0.869,0.827,0.769,0.649,0.468,0.307,0.177,0.082,0.036,0.018,0.009,0.004,0.002,0.001,0.001,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "ardea-alba",
    "latin": "Ardea alba",
    "group": "bird",
@@ -855,6 +1078,37 @@
    "key": null
   },
   {
+   "id": "botaurus-stellaris",
+   "latin": "Botaurus stellaris",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Bittern",
+    "uk": "Бугай водяний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01199"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01199"
+    }
+   },
+   "presence": [0.145,0.141,0.153,0.167,0.18,0.216,0.283,0.396,0.495,0.605,0.705,0.755,0.782,0.799,0.814,0.822,0.818,0.797,0.762,0.74,0.711,0.67,0.615,0.535,0.43,0.343,0.285,0.244,0.22,0.204,0.195,0.177,0.162,0.156,0.158,0.171,0.186,0.202,0.216,0.227,0.227,0.221,0.203,0.187,0.177,0.168,0.158,0.145],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "branta-canadensis",
    "latin": "Branta canadensis",
    "group": "bird",
@@ -1015,6 +1269,102 @@
    "key": null
   },
   {
+   "id": "calidris-alpina",
+   "latin": "Calidris alpina",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Dunlin",
+    "uk": "Побережник чорногрудий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01407"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01407"
+    }
+   },
+   "presence": [0.133,0.143,0.136,0.118,0.13,0.149,0.19,0.257,0.313,0.359,0.384,0.379,0.345,0.34,0.365,0.413,0.476,0.49,0.456,0.342,0.229,0.185,0.182,0.219,0.309,0.426,0.534,0.634,0.697,0.738,0.779,0.816,0.833,0.835,0.836,0.837,0.838,0.829,0.824,0.794,0.735,0.663,0.563,0.436,0.327,0.247,0.189,0.15],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "calidris-pugnax",
+   "latin": "Calidris pugnax",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Ruff",
+    "uk": "Брижач"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01420"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01420"
+    }
+   },
+   "presence": [0.02,0.021,0.023,0.026,0.033,0.047,0.089,0.194,0.344,0.542,0.722,0.833,0.87,0.879,0.878,0.865,0.841,0.794,0.713,0.597,0.488,0.438,0.435,0.483,0.57,0.655,0.724,0.781,0.813,0.834,0.858,0.871,0.87,0.857,0.841,0.815,0.766,0.692,0.599,0.448,0.282,0.185,0.118,0.073,0.05,0.036,0.028,0.022],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "calidris-temminckii",
+   "latin": "Calidris temminckii",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Temminck's Stint",
+    "uk": "Побережник білохвостий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01426"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01426"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0.001,0.002,0.004,0.01,0.028,0.06,0.108,0.184,0.289,0.373,0.375,0.327,0.227,0.143,0.114,0.109,0.128,0.17,0.227,0.286,0.344,0.381,0.401,0.418,0.395,0.325,0.243,0.167,0.1,0.054,0.029,0.018,0.009,0.004,0.002,0.001,0.001,0.001,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "carduelis-carduelis",
    "latin": "Carduelis carduelis",
    "group": "bird",
@@ -1041,6 +1391,39 @@
     "park",
     "town",
     "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "carpodacus-erythrinus",
+   "latin": "Carpodacus erythrinus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Rosefinch",
+    "uk": "Чечевиця євразійська"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01634"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01634"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.002,0.004,0.007,0.011,0.021,0.05,0.148,0.351,0.542,0.688,0.756,0.758,0.731,0.691,0.625,0.517,0.405,0.315,0.235,0.181,0.153,0.139,0.117,0.092,0.071,0.053,0.037,0.024,0.016,0.011,0.006,0.003,0.002,0.002,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "meadow",
+    "park"
    ],
    "sensitive": false,
    "sketch": "songbird",
@@ -1107,6 +1490,134 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "charadrius-hiaticula",
+   "latin": "Charadrius hiaticula",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Ringed Plover",
+    "uk": "Пісочник великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01911"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01911"
+    }
+   },
+   "presence": [0.009,0.01,0.011,0.012,0.016,0.025,0.046,0.095,0.153,0.223,0.283,0.306,0.288,0.285,0.301,0.345,0.418,0.455,0.448,0.363,0.257,0.203,0.186,0.197,0.232,0.283,0.338,0.403,0.457,0.508,0.575,0.641,0.674,0.67,0.65,0.613,0.541,0.442,0.328,0.199,0.106,0.066,0.042,0.026,0.018,0.014,0.012,0.009],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "chlidonias-hybrida",
+   "latin": "Chlidonias hybrida",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Whiskered Tern",
+    "uk": "Крячок білощокий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01958"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01958"
+    }
+   },
+   "presence": [0.002,0.002,0.002,0.002,0.002,0.002,0.003,0.004,0.005,0.008,0.016,0.037,0.077,0.146,0.266,0.459,0.619,0.676,0.674,0.64,0.594,0.556,0.535,0.536,0.538,0.539,0.534,0.52,0.497,0.468,0.449,0.395,0.315,0.24,0.173,0.115,0.072,0.045,0.03,0.017,0.01,0.008,0.006,0.005,0.004,0.003,0.003,0.002],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "chlidonias-leucopterus",
+   "latin": "Chlidonias leucopterus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "White-winged Tern",
+    "uk": "Крячок білокрилий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01959"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01959"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.002,0.003,0.004,0.007,0.012,0.021,0.036,0.064,0.125,0.265,0.442,0.529,0.525,0.452,0.361,0.302,0.267,0.253,0.245,0.241,0.235,0.223,0.203,0.184,0.174,0.15,0.12,0.093,0.071,0.053,0.039,0.028,0.019,0.011,0.006,0.004,0.003,0.002,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "chlidonias-niger",
+   "latin": "Chlidonias niger",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black Tern",
+    "uk": "Крячок чорний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01960"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN01960"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0.001,0.004,0.016,0.062,0.182,0.401,0.679,0.818,0.842,0.837,0.808,0.774,0.754,0.739,0.725,0.707,0.691,0.679,0.663,0.638,0.604,0.579,0.516,0.399,0.263,0.138,0.053,0.018,0.006,0.003,0.001,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
    "winter": null,
    "key": null
   },
@@ -1209,6 +1720,38 @@
    "key": null
   },
   {
+   "id": "ciconia-nigra",
+   "latin": "Ciconia nigra",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black Stork",
+    "uk": "Лелека чорний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02121"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02121"
+    }
+   },
+   "presence": [0.02,0.02,0.021,0.023,0.026,0.032,0.041,0.055,0.071,0.103,0.167,0.269,0.368,0.434,0.469,0.5,0.534,0.55,0.552,0.56,0.563,0.562,0.565,0.572,0.588,0.604,0.621,0.643,0.656,0.66,0.657,0.625,0.552,0.462,0.362,0.251,0.154,0.093,0.061,0.041,0.031,0.028,0.026,0.024,0.023,0.024,0.024,0.021],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "cinclus-cinclus",
    "latin": "Cinclus cinclus",
    "group": "bird",
@@ -1236,6 +1779,38 @@
    ],
    "sensitive": true,
    "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "circus-aeruginosus",
+   "latin": "Circus aeruginosus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Western Marsh Harrier",
+    "uk": "Лунь очеретяний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02240"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02240"
+    }
+   },
+   "presence": [0.071,0.073,0.074,0.07,0.073,0.087,0.117,0.173,0.27,0.45,0.676,0.83,0.887,0.907,0.912,0.912,0.91,0.903,0.895,0.888,0.882,0.878,0.876,0.875,0.876,0.877,0.881,0.888,0.897,0.905,0.913,0.915,0.911,0.898,0.878,0.841,0.768,0.648,0.525,0.369,0.243,0.19,0.154,0.125,0.107,0.095,0.085,0.074],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "raptor",
    "winter": null,
    "key": null
   },
@@ -1268,6 +1843,71 @@
     "wetland"
    ],
    "sensitive": true,
+   "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "circus-pygargus",
+   "latin": "Circus pygargus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Montagu's Harrier",
+    "uk": "Лунь лучний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02252"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02252"
+    }
+   },
+   "presence": [0,0,0,0,0.001,0.001,0.001,0.001,0.001,0.003,0.007,0.026,0.086,0.203,0.37,0.538,0.622,0.623,0.586,0.539,0.511,0.507,0.512,0.537,0.572,0.601,0.624,0.639,0.64,0.641,0.642,0.618,0.551,0.432,0.275,0.121,0.042,0.015,0.006,0.002,0.001,0.001,0.001,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "clanga-pomarina",
+   "latin": "Clanga pomarina",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Lesser Spotted Eagle",
+    "uk": "Підорлик малий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02330"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02330"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.002,0.004,0.011,0.035,0.119,0.263,0.388,0.474,0.545,0.594,0.599,0.559,0.529,0.507,0.497,0.497,0.506,0.527,0.544,0.561,0.582,0.601,0.624,0.651,0.664,0.643,0.599,0.542,0.43,0.261,0.123,0.055,0.018,0.006,0.003,0.002,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "meadow",
+    "farmland"
+   ],
+   "sensitive": false,
    "sketch": "raptor",
    "winter": null,
    "key": null
@@ -1564,6 +2204,200 @@
    "key": null
   },
   {
+   "id": "coturnix-coturnix",
+   "latin": "Coturnix coturnix",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Quail",
+    "uk": "Перепілка звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02703"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02703"
+    }
+   },
+   "presence": [0.003,0.004,0.004,0.004,0.004,0.004,0.004,0.004,0.003,0.004,0.005,0.011,0.024,0.051,0.107,0.236,0.4,0.509,0.592,0.642,0.678,0.694,0.706,0.715,0.713,0.699,0.668,0.612,0.538,0.474,0.417,0.337,0.254,0.186,0.126,0.073,0.04,0.023,0.015,0.009,0.006,0.005,0.005,0.004,0.004,0.004,0.004,0.004],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "gamebird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "crex-crex",
+   "latin": "Crex crex",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Corn Crake",
+    "uk": "Деркач лучний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02755"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02755"
+    }
+   },
+   "presence": [0.001,0,0,0,0,0,0,0,0,0,0.001,0.001,0.004,0.013,0.051,0.22,0.513,0.669,0.73,0.741,0.721,0.693,0.669,0.647,0.606,0.542,0.456,0.32,0.196,0.125,0.087,0.056,0.038,0.029,0.023,0.018,0.013,0.01,0.007,0.004,0.002,0.002,0.001,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "cuculus-canorus",
+   "latin": "Cuculus canorus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Cuckoo",
+    "uk": "Зозуля звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02850"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02850"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0.001,0.001,0.002,0.005,0.019,0.081,0.247,0.513,0.752,0.89,0.935,0.945,0.948,0.946,0.937,0.925,0.905,0.867,0.797,0.701,0.605,0.506,0.428,0.386,0.365,0.335,0.296,0.24,0.174,0.101,0.045,0.02,0.008,0.003,0.001,0.001,0.001,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "meadow",
+    "wetland",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "curruca-communis",
+   "latin": "Curruca communis",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Whitethroat",
+    "uk": "Кропив'янка сіра"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02869"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02869"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0.001,0.002,0.015,0.071,0.247,0.547,0.807,0.898,0.917,0.92,0.918,0.911,0.903,0.892,0.872,0.838,0.794,0.752,0.708,0.668,0.643,0.63,0.593,0.518,0.402,0.258,0.121,0.044,0.015,0.005,0.001,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "curruca-curruca",
+   "latin": "Curruca curruca",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Lesser Whitethroat",
+    "uk": "Кропив'янка прудка"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02872"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02872"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0,0,0,0.001,0.001,0.001,0.004,0.019,0.105,0.344,0.613,0.786,0.874,0.898,0.891,0.87,0.844,0.817,0.795,0.771,0.739,0.689,0.642,0.612,0.593,0.589,0.597,0.613,0.615,0.592,0.536,0.446,0.316,0.186,0.098,0.046,0.018,0.007,0.004,0.003,0.002,0.002,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "park",
+    "town",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "curruca-nisoria",
+   "latin": "Curruca nisoria",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Barred Warbler",
+    "uk": "Кропив'янка рябогруда"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02884"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN02884"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0,0.001,0.005,0.021,0.132,0.416,0.62,0.699,0.685,0.614,0.537,0.469,0.405,0.341,0.289,0.247,0.2,0.162,0.143,0.136,0.124,0.103,0.076,0.049,0.028,0.016,0.01,0.006,0.003,0.002,0.001,0.001,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "cyanistes-caeruleus",
    "latin": "Cyanistes caeruleus",
    "group": "bird",
@@ -1690,6 +2524,37 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "delichon-urbicum",
+   "latin": "Delichon urbicum",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Western House Martin",
+    "uk": "Ластівка міська західна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03088"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03088"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.002,0.003,0.006,0.013,0.037,0.133,0.316,0.505,0.658,0.774,0.839,0.864,0.872,0.874,0.872,0.87,0.873,0.878,0.881,0.884,0.888,0.892,0.893,0.894,0.894,0.886,0.86,0.813,0.732,0.571,0.344,0.17,0.07,0.025,0.01,0.006,0.004,0.003,0.002,0.002,0.002,0.002],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
    "winter": null,
    "key": null
   },
@@ -1886,6 +2751,37 @@
    "key": null
   },
   {
+   "id": "emberiza-hortulana",
+   "latin": "Emberiza hortulana",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Ortolan Bunting",
+    "uk": "Вівсянка садова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03496"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03496"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.001,0.008,0.035,0.129,0.354,0.537,0.58,0.593,0.552,0.497,0.455,0.411,0.353,0.28,0.224,0.184,0.159,0.149,0.151,0.159,0.164,0.151,0.112,0.063,0.027,0.009,0.003,0.001,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "erithacus-rubecula",
    "latin": "Erithacus rubecula",
    "group": "bird",
@@ -1951,6 +2847,39 @@
    "key": null
   },
   {
+   "id": "falco-subbuteo",
+   "latin": "Falco subbuteo",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Hobby",
+    "uk": "Підсоколик великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03836"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03836"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.003,0.011,0.03,0.075,0.171,0.352,0.532,0.605,0.606,0.576,0.537,0.521,0.522,0.53,0.539,0.551,0.567,0.592,0.621,0.655,0.696,0.73,0.736,0.708,0.646,0.523,0.341,0.187,0.09,0.034,0.013,0.008,0.005,0.004,0.003,0.002,0.002,0.002],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "farmland",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "falco-tinnunculus",
    "latin": "Falco tinnunculus",
    "group": "bird",
@@ -1980,6 +2909,101 @@
    ],
    "sensitive": false,
    "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "ficedula-albicollis",
+   "latin": "Ficedula albicollis",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Collared Flycatcher",
+    "uk": "Мухоловка білошия"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03847"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03847"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.001,0.009,0.058,0.193,0.383,0.457,0.442,0.404,0.393,0.355,0.307,0.249,0.184,0.121,0.084,0.068,0.06,0.06,0.057,0.052,0.035,0.017,0.007,0.003,0.001,0,0,0,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "ficedula-hypoleuca",
+   "latin": "Ficedula hypoleuca",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "European Pied Flycatcher",
+    "uk": "Мухоловка строката"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03860"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03860"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0.001,0.009,0.066,0.263,0.537,0.725,0.776,0.748,0.682,0.611,0.543,0.504,0.455,0.391,0.313,0.256,0.237,0.252,0.297,0.35,0.411,0.446,0.419,0.334,0.214,0.094,0.031,0.01,0.003,0.001,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "ficedula-parva",
+   "latin": "Ficedula parva",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Red-breasted Flycatcher",
+    "uk": "Мухоловка мала"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03866"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN03866"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0.001,0.004,0.014,0.036,0.086,0.187,0.311,0.395,0.451,0.443,0.376,0.315,0.263,0.206,0.153,0.118,0.099,0.094,0.102,0.122,0.154,0.194,0.223,0.225,0.205,0.16,0.098,0.053,0.027,0.009,0.003,0.001,0.001,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
    "winter": null,
    "key": null
   },
@@ -2274,6 +3298,38 @@
    "key": null
   },
   {
+   "id": "haematopus-ostralegus",
+   "latin": "Haematopus ostralegus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Oystercatcher",
+    "uk": "Кулик-сорока євразійський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04423"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04423"
+    }
+   },
+   "presence": [0.007,0.008,0.009,0.009,0.012,0.017,0.03,0.07,0.135,0.228,0.322,0.371,0.364,0.339,0.32,0.296,0.29,0.286,0.295,0.29,0.287,0.28,0.269,0.255,0.233,0.211,0.186,0.155,0.123,0.099,0.087,0.074,0.064,0.055,0.051,0.052,0.055,0.056,0.052,0.043,0.033,0.026,0.02,0.015,0.011,0.01,0.008,0.007],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "haliaeetus-albicilla",
    "latin": "Haliaeetus albicilla",
    "group": "bird",
@@ -2303,6 +3359,166 @@
    ],
    "sensitive": true,
    "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "hippolais-icterina",
+   "latin": "Hippolais icterina",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Icterine Warbler",
+    "uk": "Берестянка звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04651"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04651"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0,0.001,0.008,0.048,0.269,0.629,0.801,0.859,0.872,0.851,0.823,0.79,0.743,0.668,0.585,0.508,0.422,0.345,0.285,0.239,0.167,0.097,0.05,0.021,0.006,0.002,0.001,0,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "park",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "hirundo-rustica",
+   "latin": "Hirundo rustica",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Barn Swallow",
+    "uk": "Ластівка сільська"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04673"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04673"
+    }
+   },
+   "presence": [0.004,0.003,0.003,0.003,0.004,0.005,0.008,0.014,0.029,0.072,0.205,0.513,0.75,0.853,0.899,0.924,0.936,0.938,0.935,0.931,0.926,0.923,0.923,0.926,0.928,0.931,0.935,0.941,0.945,0.948,0.952,0.954,0.952,0.944,0.929,0.892,0.795,0.608,0.334,0.117,0.037,0.019,0.011,0.007,0.006,0.005,0.005,0.004],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "hydrocoloeus-minutus",
+   "latin": "Hydrocoloeus minutus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Little Gull",
+    "uk": "Мартин малий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04715"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04715"
+    }
+   },
+   "presence": [0.05,0.05,0.051,0.047,0.043,0.041,0.044,0.052,0.066,0.094,0.143,0.236,0.337,0.427,0.509,0.573,0.609,0.582,0.506,0.42,0.341,0.294,0.277,0.286,0.308,0.336,0.356,0.364,0.357,0.353,0.374,0.394,0.395,0.383,0.367,0.351,0.34,0.33,0.32,0.288,0.25,0.221,0.19,0.155,0.123,0.099,0.079,0.059],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "jynx-torquilla",
+   "latin": "Jynx torquilla",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Wryneck",
+    "uk": "Крутиголовка звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04977"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN04977"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0.001,0.002,0.012,0.08,0.268,0.476,0.626,0.711,0.719,0.673,0.605,0.541,0.487,0.456,0.425,0.385,0.331,0.285,0.259,0.242,0.233,0.225,0.219,0.195,0.16,0.127,0.095,0.062,0.033,0.017,0.008,0.003,0.001,0.001,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "park",
+    "forest",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "woodpecker",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "lanius-collurio",
+   "latin": "Lanius collurio",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Red-backed Shrike",
+    "uk": "Сорокопуд терновий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05121"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05121"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.001,0.004,0.015,0.067,0.318,0.679,0.824,0.87,0.875,0.866,0.858,0.859,0.867,0.877,0.886,0.891,0.891,0.884,0.873,0.861,0.829,0.762,0.653,0.485,0.277,0.124,0.051,0.02,0.006,0.002,0.001,0.001,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
    "winter": null,
    "key": null
   },
@@ -2436,6 +3652,37 @@
    "key": null
   },
   {
+   "id": "larus-fuscus",
+   "latin": "Larus fuscus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Lesser Black-backed Gull",
+    "uk": "Мартин чорнокрилий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05159"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05159"
+    }
+   },
+   "presence": [0.106,0.111,0.103,0.087,0.083,0.085,0.098,0.13,0.174,0.233,0.305,0.347,0.325,0.271,0.208,0.142,0.103,0.09,0.088,0.089,0.088,0.088,0.091,0.099,0.105,0.111,0.117,0.125,0.134,0.138,0.145,0.147,0.142,0.137,0.141,0.163,0.204,0.241,0.268,0.275,0.266,0.251,0.231,0.199,0.172,0.149,0.129,0.115],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "larus-marinus",
    "latin": "Larus marinus",
    "group": "bird",
@@ -2463,6 +3710,38 @@
    ],
    "sensitive": false,
    "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "limosa-limosa",
+   "latin": "Limosa limosa",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black-tailed Godwit",
+    "uk": "Грицик великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05344"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05344"
+    }
+   },
+   "presence": [0.002,0.002,0.002,0.002,0.003,0.004,0.008,0.023,0.064,0.17,0.374,0.578,0.657,0.664,0.647,0.597,0.534,0.469,0.433,0.391,0.352,0.338,0.343,0.365,0.392,0.413,0.426,0.439,0.443,0.434,0.429,0.396,0.335,0.275,0.231,0.193,0.158,0.12,0.094,0.06,0.033,0.02,0.012,0.007,0.005,0.004,0.003,0.002],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
    "winter": null,
    "key": null
   },
@@ -2531,6 +3810,101 @@
    "key": null
   },
   {
+   "id": "locustella-fluviatilis",
+   "latin": "Locustella fluviatilis",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "River Warbler",
+    "uk": "Кобилочка річкова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05380"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05380"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0,0,0.002,0.011,0.083,0.33,0.543,0.651,0.669,0.62,0.557,0.493,0.42,0.33,0.248,0.182,0.121,0.078,0.055,0.042,0.029,0.018,0.011,0.006,0.003,0.002,0.001,0.001,0.001,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "locustella-luscinioides",
+   "latin": "Locustella luscinioides",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Savi's Warbler",
+    "uk": "Кобилочка солов'їна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05384"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05384"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0.001,0.003,0.017,0.108,0.386,0.648,0.788,0.853,0.861,0.833,0.796,0.775,0.766,0.757,0.741,0.722,0.69,0.65,0.607,0.543,0.471,0.401,0.337,0.241,0.152,0.097,0.06,0.033,0.017,0.009,0.004,0.002,0.001,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "locustella-naevia",
+   "latin": "Locustella naevia",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Grasshopper Warbler",
+    "uk": "Кобилочка-цвіркун"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05390"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05390"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.002,0.016,0.076,0.247,0.536,0.683,0.695,0.678,0.647,0.616,0.597,0.574,0.541,0.485,0.415,0.348,0.272,0.213,0.179,0.16,0.131,0.096,0.063,0.035,0.014,0.005,0.002,0.001,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "lophophanes-cristatus",
    "latin": "Lophophanes cristatus",
    "group": "bird",
@@ -2589,6 +3963,164 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "lullula-arborea",
+   "latin": "Lullula arborea",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Woodlark",
+    "uk": "Жайворонок лісовий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05518"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05518"
+    }
+   },
+   "presence": [0.08,0.076,0.085,0.109,0.153,0.226,0.355,0.538,0.647,0.721,0.768,0.762,0.72,0.683,0.666,0.664,0.685,0.704,0.711,0.711,0.697,0.665,0.62,0.559,0.482,0.409,0.352,0.307,0.278,0.275,0.301,0.36,0.437,0.512,0.594,0.672,0.69,0.652,0.552,0.405,0.267,0.189,0.134,0.101,0.088,0.084,0.083,0.079],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "luscinia-luscinia",
+   "latin": "Luscinia luscinia",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Thrush Nightingale",
+    "uk": "Соловейко східний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05521"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05521"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.002,0.013,0.071,0.284,0.666,0.847,0.883,0.879,0.852,0.796,0.741,0.675,0.584,0.471,0.374,0.312,0.261,0.23,0.21,0.191,0.144,0.093,0.053,0.025,0.009,0.004,0.002,0.001,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "park",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "luscinia-megarhynchos",
+   "latin": "Luscinia megarhynchos",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Nightingale",
+    "uk": "Соловейко західний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05522"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05522"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0.001,0.009,0.052,0.196,0.469,0.728,0.82,0.825,0.806,0.777,0.739,0.688,0.622,0.537,0.424,0.328,0.259,0.206,0.174,0.15,0.131,0.1,0.065,0.035,0.015,0.005,0.001,0,0,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "park",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "luscinia-svecica",
+   "latin": "Luscinia svecica",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Bluethroat",
+    "uk": "Синьошийка"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05524"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05524"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0.001,0.002,0.012,0.079,0.305,0.509,0.599,0.596,0.543,0.473,0.429,0.444,0.46,0.461,0.453,0.433,0.388,0.321,0.257,0.212,0.192,0.194,0.212,0.236,0.253,0.26,0.255,0.241,0.209,0.146,0.081,0.037,0.01,0.003,0.001,0.001,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "lymnocryptes-minimus",
+   "latin": "Lymnocryptes minimus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Jack Snipe",
+    "uk": "Баранець малий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05534"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05534"
+    }
+   },
+   "presence": [0.091,0.09,0.089,0.083,0.08,0.082,0.091,0.117,0.158,0.226,0.322,0.406,0.426,0.394,0.329,0.22,0.129,0.074,0.04,0.024,0.016,0.013,0.011,0.011,0.011,0.011,0.012,0.013,0.015,0.019,0.026,0.039,0.06,0.092,0.145,0.235,0.33,0.393,0.427,0.414,0.361,0.31,0.256,0.206,0.172,0.152,0.132,0.104],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
    "winter": null,
    "key": null
   },
@@ -2781,6 +4313,70 @@
    "key": null
   },
   {
+   "id": "merops-apiaster",
+   "latin": "Merops apiaster",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "European Bee-eater",
+    "uk": "Бджолоїдка звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05913"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN05913"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0,0.001,0.007,0.029,0.119,0.287,0.407,0.459,0.465,0.447,0.432,0.429,0.447,0.476,0.511,0.542,0.582,0.609,0.621,0.626,0.583,0.442,0.252,0.094,0.019,0.003,0.001,0,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "milvus-migrans",
+   "latin": "Milvus migrans",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black Kite",
+    "uk": "Шуліка чорний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06024"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06024"
+    }
+   },
+   "presence": [0.01,0.01,0.011,0.012,0.012,0.014,0.015,0.017,0.023,0.035,0.067,0.144,0.249,0.316,0.333,0.335,0.333,0.318,0.301,0.291,0.286,0.281,0.282,0.291,0.291,0.279,0.268,0.251,0.225,0.196,0.173,0.141,0.108,0.082,0.063,0.044,0.029,0.019,0.014,0.009,0.007,0.006,0.007,0.007,0.008,0.009,0.01,0.01],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "milvus-milvus",
    "latin": "Milvus milvus",
    "group": "bird",
@@ -2846,6 +4442,102 @@
    "key": null
   },
   {
+   "id": "motacilla-cinerea",
+   "latin": "Motacilla cinerea",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Grey Wagtail",
+    "uk": "Плиска гірська"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06135"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06135"
+    }
+   },
+   "presence": [0.091,0.089,0.08,0.067,0.064,0.068,0.076,0.095,0.128,0.185,0.269,0.343,0.362,0.354,0.344,0.33,0.327,0.329,0.316,0.308,0.295,0.283,0.275,0.269,0.261,0.254,0.254,0.26,0.27,0.286,0.309,0.338,0.362,0.381,0.406,0.435,0.444,0.421,0.371,0.297,0.231,0.192,0.16,0.135,0.12,0.11,0.104,0.098],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "motacilla-flava",
+   "latin": "Motacilla flava",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Western Yellow Wagtail",
+    "uk": "Плиска жовта"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06138"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06138"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0.001,0.001,0.002,0.008,0.038,0.187,0.479,0.697,0.805,0.859,0.873,0.86,0.845,0.823,0.801,0.791,0.784,0.778,0.771,0.765,0.764,0.774,0.79,0.809,0.83,0.838,0.821,0.775,0.69,0.525,0.3,0.132,0.047,0.013,0.004,0.002,0.001,0.001,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "muscicapa-striata",
+   "latin": "Muscicapa striata",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Spotted Flycatcher",
+    "uk": "Мухоловка сіра"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06164"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06164"
+    }
+   },
+   "presence": [0.001,0.001,0,0,0,0,0,0,0,0,0.001,0.002,0.007,0.025,0.088,0.297,0.603,0.761,0.806,0.811,0.791,0.774,0.765,0.762,0.758,0.76,0.768,0.782,0.794,0.803,0.81,0.798,0.753,0.674,0.546,0.364,0.195,0.094,0.039,0.013,0.005,0.003,0.002,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "park",
+    "forest",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "nannus-troglodytes",
    "latin": "Nannus troglodytes",
    "group": "bird",
@@ -2874,6 +4566,198 @@
    ],
    "sensitive": false,
    "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "numenius-arquata",
+   "latin": "Numenius arquata",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Curlew",
+    "uk": "Кульон великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06658"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06658"
+    }
+   },
+   "presence": [0.075,0.084,0.083,0.075,0.081,0.09,0.117,0.179,0.262,0.37,0.491,0.591,0.628,0.62,0.591,0.526,0.46,0.407,0.38,0.36,0.36,0.368,0.383,0.41,0.445,0.481,0.509,0.53,0.535,0.526,0.531,0.534,0.518,0.493,0.473,0.455,0.438,0.398,0.371,0.325,0.281,0.249,0.214,0.171,0.135,0.115,0.098,0.082],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "numenius-phaeopus",
+   "latin": "Numenius phaeopus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Whimbrel",
+    "uk": "Кульон середній"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06663"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06663"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0.001,0.003,0.014,0.054,0.135,0.25,0.344,0.35,0.272,0.184,0.11,0.076,0.071,0.076,0.093,0.121,0.159,0.199,0.236,0.249,0.236,0.221,0.184,0.134,0.091,0.059,0.033,0.019,0.01,0.006,0.003,0.001,0.001,0.001,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "nycticorax-nycticorax",
+   "latin": "Nycticorax nycticorax",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black-crowned Night Heron",
+    "uk": "Квак звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06674"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06674"
+    }
+   },
+   "presence": [0.017,0.015,0.014,0.013,0.011,0.01,0.009,0.01,0.012,0.017,0.028,0.052,0.085,0.12,0.161,0.224,0.294,0.335,0.345,0.361,0.367,0.358,0.35,0.343,0.329,0.317,0.301,0.28,0.259,0.236,0.215,0.175,0.128,0.094,0.069,0.049,0.037,0.031,0.029,0.026,0.024,0.023,0.021,0.02,0.019,0.018,0.017,0.017],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "oenanthe-oenanthe",
+   "latin": "Oenanthe oenanthe",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Northern Wheatear",
+    "uk": "Кам'янка звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06761"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06761"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.002,0.004,0.008,0.018,0.052,0.164,0.358,0.524,0.624,0.671,0.652,0.585,0.522,0.471,0.437,0.419,0.401,0.375,0.344,0.322,0.313,0.327,0.364,0.421,0.496,0.582,0.637,0.644,0.616,0.532,0.378,0.222,0.105,0.037,0.012,0.006,0.004,0.002,0.002,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "oriolus-oriolus",
+   "latin": "Oriolus oriolus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Golden Oriole",
+    "uk": "Вивільга звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06848"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN06848"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0,0.003,0.018,0.12,0.568,0.87,0.927,0.935,0.929,0.917,0.906,0.9,0.899,0.896,0.89,0.882,0.859,0.816,0.751,0.671,0.509,0.291,0.129,0.041,0.009,0.002,0,0,0,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "pandion-haliaetus",
+   "latin": "Pandion haliaetus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Osprey",
+    "uk": "Скопа західна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07085"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07085"
+    }
+   },
+   "presence": [0.011,0.012,0.011,0.01,0.01,0.011,0.013,0.017,0.027,0.048,0.097,0.205,0.327,0.405,0.426,0.4,0.346,0.289,0.247,0.225,0.221,0.228,0.24,0.256,0.269,0.284,0.311,0.36,0.413,0.455,0.498,0.534,0.538,0.512,0.465,0.382,0.273,0.175,0.105,0.058,0.037,0.03,0.026,0.021,0.018,0.016,0.015,0.012],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "raptor",
    "winter": null,
    "key": null
   },
@@ -3070,6 +4954,37 @@
    "key": null
   },
   {
+   "id": "pernis-apivorus",
+   "latin": "Pernis apivorus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "European Honey Buzzard",
+    "uk": "Осоїд євразійський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07305"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07305"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.001,0.002,0.008,0.027,0.101,0.257,0.38,0.427,0.41,0.368,0.35,0.35,0.365,0.391,0.424,0.459,0.499,0.529,0.553,0.575,0.579,0.535,0.443,0.312,0.163,0.066,0.026,0.01,0.003,0.001,0.001,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "raptor",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "phalacrocorax-carbo",
    "latin": "Phalacrocorax carbo",
    "group": "bird",
@@ -3135,6 +5050,166 @@
    "key": null
   },
   {
+   "id": "phoenicurus-ochruros",
+   "latin": "Phoenicurus ochruros",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black Redstart",
+    "uk": "Горихвістка чорна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07523"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07523"
+    }
+   },
+   "presence": [0.108,0.096,0.091,0.086,0.087,0.093,0.112,0.161,0.257,0.425,0.649,0.808,0.863,0.879,0.879,0.87,0.848,0.831,0.832,0.836,0.838,0.835,0.831,0.824,0.814,0.803,0.792,0.78,0.772,0.774,0.782,0.796,0.812,0.829,0.849,0.862,0.854,0.821,0.765,0.653,0.499,0.387,0.297,0.228,0.185,0.159,0.144,0.124],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "phoenicurus-phoenicurus",
+   "latin": "Phoenicurus phoenicurus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Redstart",
+    "uk": "Горихвістка звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07524"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07524"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0.001,0.001,0.003,0.016,0.095,0.339,0.608,0.763,0.831,0.847,0.842,0.832,0.817,0.801,0.787,0.767,0.734,0.685,0.635,0.599,0.579,0.575,0.584,0.604,0.62,0.621,0.6,0.552,0.452,0.303,0.167,0.073,0.023,0.007,0.003,0.002,0.001,0.001,0.001,0.001,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "park",
+    "forest",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "phylloscopus-collybita",
+   "latin": "Phylloscopus collybita",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Chiffchaff",
+    "uk": "Вівчарик-ковалик"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07599"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07599"
+    }
+   },
+   "presence": [0.051,0.044,0.04,0.035,0.036,0.043,0.062,0.111,0.225,0.457,0.751,0.903,0.94,0.95,0.95,0.946,0.94,0.933,0.927,0.926,0.927,0.926,0.923,0.917,0.906,0.89,0.875,0.863,0.855,0.858,0.87,0.888,0.906,0.919,0.929,0.935,0.93,0.906,0.849,0.706,0.472,0.307,0.197,0.13,0.098,0.08,0.07,0.06],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "phylloscopus-sibilatrix",
+   "latin": "Phylloscopus sibilatrix",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Wood Warbler",
+    "uk": "Вівчарик жовтобровий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07647"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07647"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0.001,0.012,0.082,0.299,0.59,0.783,0.845,0.848,0.826,0.802,0.77,0.742,0.703,0.648,0.573,0.505,0.466,0.44,0.426,0.412,0.4,0.35,0.268,0.185,0.109,0.049,0.019,0.008,0.003,0.001,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "phylloscopus-trochilus",
+   "latin": "Phylloscopus trochilus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Willow Warbler",
+    "uk": "Вівчарик весняний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07656"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07656"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0.001,0.001,0.004,0.014,0.074,0.362,0.71,0.856,0.908,0.926,0.927,0.919,0.901,0.884,0.863,0.846,0.827,0.801,0.765,0.726,0.704,0.703,0.718,0.74,0.771,0.791,0.786,0.758,0.707,0.606,0.441,0.261,0.113,0.034,0.01,0.004,0.002,0.001,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "pica-pica",
    "latin": "Pica pica",
    "group": "bird",
@@ -3165,6 +5240,38 @@
    ],
    "sensitive": false,
    "sketch": "corvid",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "picus-canus",
+   "latin": "Picus canus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Grey-headed Woodpecker",
+    "uk": "Жовна сива"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07715"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07715"
+    }
+   },
+   "presence": [0.195,0.185,0.184,0.184,0.189,0.204,0.219,0.235,0.26,0.305,0.365,0.411,0.429,0.418,0.396,0.357,0.307,0.256,0.204,0.169,0.145,0.131,0.12,0.111,0.107,0.105,0.106,0.104,0.1,0.099,0.102,0.109,0.118,0.132,0.154,0.185,0.205,0.209,0.215,0.218,0.212,0.208,0.201,0.197,0.193,0.19,0.193,0.195],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "woodpecker",
    "winter": null,
    "key": null
   },
@@ -3297,6 +5404,68 @@
    "key": null
   },
   {
+   "id": "podiceps-grisegena",
+   "latin": "Podiceps grisegena",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Red-necked Grebe",
+    "uk": "Пірникоза сірощока"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07945"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07945"
+    }
+   },
+   "presence": [0.108,0.105,0.103,0.093,0.081,0.073,0.077,0.098,0.129,0.174,0.246,0.322,0.37,0.4,0.425,0.429,0.395,0.334,0.29,0.249,0.216,0.2,0.194,0.19,0.186,0.186,0.184,0.175,0.161,0.147,0.143,0.139,0.136,0.131,0.122,0.12,0.132,0.15,0.179,0.21,0.235,0.25,0.245,0.225,0.198,0.166,0.137,0.119],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "waterfowl",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "podiceps-nigricollis",
+   "latin": "Podiceps nigricollis",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Black-necked Grebe",
+    "uk": "Пірникоза чорношия"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07947"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN07947"
+    }
+   },
+   "presence": [0.03,0.031,0.031,0.028,0.024,0.022,0.023,0.028,0.039,0.059,0.1,0.161,0.214,0.253,0.284,0.321,0.344,0.344,0.357,0.352,0.315,0.281,0.257,0.233,0.206,0.185,0.171,0.165,0.161,0.155,0.156,0.149,0.137,0.124,0.11,0.102,0.102,0.109,0.115,0.118,0.115,0.109,0.097,0.081,0.067,0.055,0.046,0.036],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "waterfowl",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "poecile-montanus",
    "latin": "Poecile montanus",
    "group": "bird",
@@ -3350,6 +5519,38 @@
     }
    },
    "presence": [0.776,0.761,0.751,0.741,0.729,0.732,0.729,0.717,0.712,0.712,0.716,0.704,0.681,0.65,0.616,0.57,0.534,0.515,0.472,0.452,0.434,0.422,0.413,0.409,0.418,0.445,0.485,0.534,0.574,0.598,0.615,0.632,0.638,0.648,0.666,0.684,0.696,0.713,0.725,0.753,0.772,0.774,0.773,0.772,0.77,0.77,0.779,0.781],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "prunella-modularis",
+   "latin": "Prunella modularis",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Dunnock",
+    "uk": "Тинівка лісова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08222"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08222"
+    }
+   },
+   "presence": [0.157,0.147,0.139,0.133,0.129,0.129,0.139,0.19,0.281,0.415,0.58,0.683,0.702,0.678,0.636,0.565,0.499,0.461,0.426,0.416,0.405,0.389,0.365,0.319,0.264,0.217,0.185,0.163,0.154,0.162,0.182,0.226,0.292,0.367,0.464,0.576,0.646,0.668,0.638,0.554,0.431,0.345,0.276,0.229,0.207,0.19,0.177,0.166],
    "presenceSource": "birdnet-geomodel",
    "habitats": [
     "forest",
@@ -3424,6 +5625,37 @@
    "key": null
   },
   {
+   "id": "regulus-ignicapilla",
+   "latin": "Regulus ignicapilla",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Firecrest",
+    "uk": "Золотомушка червоночуба"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08798"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08798"
+    }
+   },
+   "presence": [0.031,0.03,0.03,0.028,0.027,0.029,0.034,0.046,0.079,0.15,0.296,0.476,0.568,0.587,0.57,0.528,0.483,0.45,0.437,0.438,0.417,0.383,0.341,0.281,0.216,0.169,0.143,0.127,0.125,0.132,0.15,0.18,0.211,0.24,0.277,0.312,0.315,0.284,0.234,0.169,0.109,0.078,0.058,0.046,0.041,0.039,0.037,0.033],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "regulus-regulus",
    "latin": "Regulus regulus",
    "group": "bird",
@@ -3456,6 +5688,132 @@
    "key": null
   },
   {
+   "id": "remiz-pendulinus",
+   "latin": "Remiz pendulinus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Penduline Tit",
+    "uk": "Ремез звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08808"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08808"
+    }
+   },
+   "presence": [0.043,0.037,0.035,0.033,0.033,0.036,0.048,0.076,0.125,0.22,0.381,0.543,0.626,0.662,0.685,0.705,0.714,0.707,0.688,0.672,0.649,0.618,0.594,0.577,0.567,0.565,0.563,0.554,0.54,0.527,0.523,0.514,0.503,0.513,0.546,0.59,0.607,0.583,0.531,0.417,0.279,0.197,0.137,0.098,0.078,0.06,0.05,0.046],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "riparia-riparia",
+   "latin": "Riparia riparia",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Sand Martin",
+    "uk": "Ластівка берегова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08957"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN08957"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0.001,0.002,0.005,0.021,0.098,0.268,0.454,0.602,0.71,0.763,0.777,0.776,0.767,0.756,0.754,0.758,0.763,0.77,0.775,0.779,0.784,0.782,0.778,0.775,0.75,0.686,0.588,0.454,0.276,0.131,0.056,0.02,0.006,0.002,0.001,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "saxicola-rubetra",
+   "latin": "Saxicola rubetra",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Whinchat",
+    "uk": "Трав'янка лучна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09063"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09063"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0.001,0.003,0.018,0.09,0.268,0.531,0.744,0.824,0.828,0.803,0.767,0.731,0.709,0.686,0.658,0.618,0.583,0.568,0.58,0.612,0.649,0.693,0.718,0.702,0.64,0.528,0.344,0.159,0.06,0.02,0.005,0.001,0.001,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "saxicola-rubicola",
+   "latin": "Saxicola rubicola",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "European Stonechat",
+    "uk": "Трав'янка чорноголова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09064"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09064"
+    }
+   },
+   "presence": [0.05,0.047,0.046,0.048,0.056,0.072,0.105,0.179,0.275,0.402,0.55,0.65,0.69,0.7,0.701,0.698,0.697,0.698,0.684,0.678,0.676,0.667,0.654,0.634,0.608,0.583,0.565,0.552,0.54,0.531,0.534,0.534,0.529,0.527,0.53,0.53,0.504,0.451,0.369,0.265,0.175,0.128,0.096,0.075,0.063,0.057,0.055,0.052],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "meadow",
+    "farmland"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "schoeniclus-schoeniclus",
    "latin": "Schoeniclus schoeniclus",
    "group": "bird",
@@ -3481,6 +5839,69 @@
    "habitats": [
     "wetland",
     "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "scolopax-rusticola",
+   "latin": "Scolopax rusticola",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Woodcock",
+    "uk": "Слуква лісова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09140"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09140"
+    }
+   },
+   "presence": [0.097,0.098,0.099,0.098,0.111,0.133,0.16,0.215,0.279,0.36,0.447,0.476,0.451,0.411,0.387,0.368,0.371,0.373,0.36,0.359,0.352,0.334,0.312,0.275,0.225,0.176,0.138,0.1,0.075,0.062,0.056,0.054,0.059,0.072,0.096,0.141,0.194,0.234,0.26,0.258,0.231,0.202,0.171,0.149,0.135,0.13,0.123,0.106],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "serinus-serinus",
+   "latin": "Serinus serinus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "European Serin",
+    "uk": "Щедрик європейський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09239"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09239"
+    }
+   },
+   "presence": [0.025,0.023,0.024,0.025,0.025,0.028,0.036,0.051,0.083,0.162,0.333,0.574,0.717,0.769,0.787,0.798,0.802,0.797,0.799,0.801,0.801,0.795,0.787,0.775,0.747,0.712,0.673,0.608,0.535,0.476,0.44,0.407,0.386,0.387,0.409,0.43,0.412,0.352,0.267,0.165,0.092,0.063,0.046,0.037,0.034,0.031,0.029,0.027],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "town",
+    "park"
    ],
    "sensitive": false,
    "sketch": "songbird",
@@ -3552,6 +5973,38 @@
    "key": null
   },
   {
+   "id": "spatula-querquedula",
+   "latin": "Spatula querquedula",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Garganey",
+    "uk": "Чирянка велика"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09384"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09384"
+    }
+   },
+   "presence": [0.006,0.006,0.007,0.008,0.01,0.016,0.033,0.093,0.22,0.453,0.706,0.844,0.887,0.894,0.89,0.866,0.824,0.768,0.708,0.652,0.599,0.563,0.536,0.52,0.515,0.518,0.53,0.554,0.576,0.591,0.608,0.596,0.549,0.485,0.421,0.344,0.258,0.182,0.121,0.068,0.036,0.023,0.016,0.011,0.009,0.008,0.006,0.006],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "waterfowl",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "spinus-spinus",
    "latin": "Spinus spinus",
    "group": "bird",
@@ -3584,6 +6037,68 @@
    "key": null
   },
   {
+   "id": "sterna-hirundo",
+   "latin": "Sterna hirundo",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Tern",
+    "uk": "Крячок річковий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09566"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09566"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0.001,0.002,0.005,0.014,0.058,0.178,0.379,0.62,0.807,0.881,0.888,0.876,0.849,0.83,0.823,0.827,0.843,0.855,0.862,0.863,0.852,0.827,0.793,0.76,0.703,0.606,0.493,0.374,0.25,0.154,0.09,0.049,0.022,0.01,0.006,0.003,0.002,0.001,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "sternula-albifrons",
+   "latin": "Sternula albifrons",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Little Tern",
+    "uk": "Крячок малий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09575"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09575"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0.001,0.001,0.002,0.003,0.006,0.017,0.039,0.085,0.178,0.351,0.532,0.607,0.639,0.6,0.543,0.507,0.49,0.489,0.486,0.485,0.474,0.435,0.368,0.297,0.242,0.174,0.115,0.074,0.047,0.028,0.017,0.011,0.007,0.004,0.002,0.002,0.001,0.001,0.001,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "gull",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "streptopelia-decaocto",
    "latin": "Streptopelia decaocto",
    "group": "bird",
@@ -3609,6 +6124,38 @@
    "habitats": [
     "town",
     "park"
+   ],
+   "sensitive": false,
+   "sketch": "pigeon",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "streptopelia-turtur",
+   "latin": "Streptopelia turtur",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "European Turtle Dove",
+    "uk": "Горлиця звичайна"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09633"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09633"
+    }
+   },
+   "presence": [0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.002,0.005,0.01,0.025,0.068,0.195,0.386,0.505,0.539,0.524,0.494,0.468,0.451,0.444,0.435,0.426,0.413,0.385,0.351,0.32,0.294,0.248,0.187,0.131,0.081,0.043,0.023,0.013,0.009,0.005,0.003,0.003,0.002,0.002,0.002,0.002,0.002,0.002],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "forest"
    ],
    "sensitive": false,
    "sketch": "pigeon",
@@ -3681,6 +6228,71 @@
    "key": null
   },
   {
+   "id": "sylvia-atricapilla",
+   "latin": "Sylvia atricapilla",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Eurasian Blackcap",
+    "uk": "Кропив'янка чорноголова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09708"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09708"
+    }
+   },
+   "presence": [0.021,0.018,0.017,0.016,0.014,0.015,0.018,0.023,0.04,0.089,0.244,0.568,0.79,0.878,0.916,0.936,0.944,0.943,0.937,0.933,0.93,0.927,0.923,0.915,0.9,0.88,0.857,0.826,0.795,0.778,0.778,0.775,0.767,0.753,0.736,0.699,0.626,0.519,0.38,0.22,0.113,0.071,0.049,0.038,0.033,0.029,0.027,0.025],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park",
+    "town"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "sylvia-borin",
+   "latin": "Sylvia borin",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Garden Warbler",
+    "uk": "Кропив'янка садова"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09710"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09710"
+    }
+   },
+   "presence": [0,0,0,0,0,0,0,0,0,0,0,0.001,0.006,0.031,0.133,0.42,0.684,0.777,0.798,0.788,0.756,0.727,0.695,0.647,0.573,0.495,0.432,0.373,0.332,0.316,0.317,0.301,0.256,0.192,0.12,0.058,0.024,0.01,0.004,0.001,0,0,0,0,0,0,0,0],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "tachybaptus-ruficollis",
    "latin": "Tachybaptus ruficollis",
    "group": "bird",
@@ -3709,6 +6321,229 @@
    ],
    "sensitive": false,
    "sketch": "waterfowl",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "tadorna-tadorna",
+   "latin": "Tadorna tadorna",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Shelduck",
+    "uk": "Галагаз євразійський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09876"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN09876"
+    }
+   },
+   "presence": [0.115,0.135,0.148,0.157,0.182,0.219,0.298,0.418,0.493,0.551,0.58,0.559,0.508,0.47,0.454,0.436,0.435,0.422,0.402,0.361,0.309,0.272,0.249,0.236,0.227,0.225,0.222,0.216,0.203,0.192,0.192,0.191,0.187,0.181,0.179,0.185,0.198,0.212,0.229,0.235,0.229,0.218,0.197,0.173,0.153,0.136,0.118,0.108],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water",
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "waterfowl",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "thinornis-dubius",
+   "latin": "Thinornis dubius",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Little Ringed Plover",
+    "uk": "Пісочник малий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10093"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10093"
+    }
+   },
+   "presence": [0.002,0.003,0.003,0.003,0.003,0.005,0.008,0.017,0.037,0.093,0.235,0.489,0.681,0.766,0.809,0.826,0.823,0.797,0.769,0.737,0.716,0.711,0.716,0.736,0.755,0.765,0.765,0.746,0.709,0.661,0.615,0.528,0.416,0.317,0.236,0.162,0.107,0.07,0.045,0.025,0.014,0.01,0.007,0.005,0.004,0.004,0.003,0.003],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "tringa-erythropus",
+   "latin": "Tringa erythropus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Spotted Redshank",
+    "uk": "Коловодник чорний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10322"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10322"
+    }
+   },
+   "presence": [0.009,0.01,0.009,0.009,0.01,0.011,0.017,0.03,0.051,0.097,0.19,0.335,0.446,0.524,0.582,0.608,0.604,0.555,0.482,0.382,0.306,0.286,0.306,0.367,0.462,0.556,0.627,0.681,0.705,0.715,0.735,0.746,0.738,0.719,0.698,0.666,0.607,0.517,0.439,0.314,0.194,0.128,0.081,0.049,0.031,0.022,0.016,0.011],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "tringa-glareola",
+   "latin": "Tringa glareola",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Wood Sandpiper",
+    "uk": "Коловодник болотяний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10324"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10324"
+    }
+   },
+   "presence": [0.001,0.001,0.001,0.001,0.001,0.001,0.001,0.002,0.003,0.008,0.026,0.11,0.31,0.545,0.724,0.823,0.849,0.818,0.736,0.609,0.502,0.478,0.505,0.586,0.69,0.773,0.827,0.861,0.872,0.87,0.866,0.839,0.774,0.678,0.545,0.364,0.204,0.104,0.055,0.024,0.011,0.006,0.004,0.002,0.002,0.001,0.001,0.001],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "tringa-nebularia",
+   "latin": "Tringa nebularia",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Greenshank",
+    "uk": "Коловодник великий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10329"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10329"
+    }
+   },
+   "presence": [0.013,0.014,0.014,0.012,0.012,0.013,0.016,0.024,0.038,0.071,0.147,0.314,0.491,0.625,0.72,0.772,0.776,0.723,0.617,0.476,0.378,0.362,0.394,0.478,0.591,0.689,0.759,0.806,0.825,0.829,0.835,0.83,0.806,0.769,0.72,0.649,0.556,0.443,0.355,0.241,0.152,0.107,0.075,0.051,0.036,0.027,0.021,0.015],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "tringa-ochropus",
+   "latin": "Tringa ochropus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Green Sandpiper",
+    "uk": "Коловодник лісовий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10330"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10330"
+    }
+   },
+   "presence": [0.064,0.066,0.065,0.059,0.058,0.064,0.08,0.117,0.19,0.325,0.527,0.712,0.793,0.809,0.795,0.74,0.654,0.569,0.5,0.477,0.495,0.53,0.576,0.637,0.696,0.734,0.76,0.773,0.77,0.749,0.721,0.658,0.57,0.497,0.439,0.388,0.349,0.301,0.267,0.221,0.183,0.16,0.138,0.117,0.102,0.091,0.082,0.07],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "water",
+    "forest"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "tringa-totanus",
+   "latin": "Tringa totanus",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Redshank",
+    "uk": "Коловодник звичайний"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10334"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10334"
+    }
+   },
+   "presence": [0.02,0.023,0.023,0.022,0.024,0.029,0.043,0.084,0.161,0.303,0.505,0.681,0.76,0.786,0.788,0.772,0.748,0.709,0.679,0.635,0.595,0.577,0.568,0.566,0.566,0.569,0.568,0.565,0.561,0.55,0.548,0.518,0.462,0.393,0.33,0.277,0.239,0.204,0.181,0.145,0.111,0.089,0.068,0.05,0.038,0.03,0.025,0.021],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "wetland",
+    "meadow"
+   ],
+   "sensitive": false,
+   "sketch": "wader",
    "winter": null,
    "key": null
   },
@@ -3778,6 +6613,38 @@
    "key": null
   },
   {
+   "id": "turdus-philomelos",
+   "latin": "Turdus philomelos",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Song Thrush",
+    "uk": "Дрізд співочий"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10504"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10504"
+    }
+   },
+   "presence": [0.082,0.074,0.075,0.081,0.095,0.127,0.2,0.353,0.538,0.725,0.855,0.905,0.916,0.913,0.907,0.897,0.891,0.884,0.872,0.868,0.867,0.863,0.856,0.841,0.812,0.774,0.733,0.676,0.614,0.576,0.565,0.578,0.617,0.67,0.738,0.803,0.828,0.818,0.758,0.623,0.428,0.292,0.197,0.142,0.118,0.105,0.096,0.087],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "forest",
+    "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
    "id": "turdus-pilaris",
    "latin": "Turdus pilaris",
    "group": "bird",
@@ -3836,6 +6703,38 @@
    "habitats": [
     "forest",
     "park"
+   ],
+   "sensitive": false,
+   "sketch": "songbird",
+   "winter": null,
+   "key": null
+  },
+  {
+   "id": "upupa-epops",
+   "latin": "Upupa epops",
+   "group": "bird",
+   "findBy": [
+    "listen"
+   ],
+   "names": {
+    "en": "Common Hoopoe",
+    "uk": "Одуд євразійський"
+   },
+   "nameRefs": {
+    "en": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10603"
+    },
+    "uk": {
+     "source": "birdnet-taxonomy",
+     "ref": "BN10603"
+    }
+   },
+   "presence": [0.03,0.027,0.028,0.031,0.035,0.044,0.058,0.078,0.104,0.154,0.24,0.38,0.521,0.608,0.66,0.7,0.724,0.721,0.702,0.695,0.694,0.683,0.668,0.65,0.618,0.583,0.55,0.51,0.466,0.425,0.386,0.33,0.272,0.225,0.182,0.141,0.107,0.085,0.067,0.053,0.043,0.038,0.034,0.032,0.03,0.03,0.031,0.03],
+   "presenceSource": "birdnet-geomodel",
+   "habitats": [
+    "farmland",
+    "meadow"
    ],
    "sensitive": false,
    "sketch": "songbird",
