@@ -235,6 +235,9 @@ export const en = {
   'listen.nothingYet': 'Nothing yet. Point the phone towards the song and keep still.',
   'listen.notSure': 'Something sang; not sure what',
   'listen.at': 'at {time}',
+  'listen.songs': '{count, plural, one {# song} other {# songs}}',
+  'listen.summary':
+    '{species, plural, one {# species} other {# species}}, {songs, plural, one {# song} other {# songs}} in {duration}',
   'listen.ruledOut': 'Ruled out, not found around here: {names}',
   'listen.save': 'Save to the journal',
   'listen.keepWhole': 'Keep the whole recording ({minutes, number} min), not only this song',

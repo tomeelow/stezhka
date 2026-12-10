@@ -194,14 +194,16 @@ All numbers live in `src/config/identify.ts`. `scripts/eval` reports top-1, top-
 
 **Decision.**
 - **Windows** start every 1.5 s (`src/config/listen.ts`), so every moment is heard twice. One window is in flight at a time; a phone that falls behind skips the oldest waiting windows, never the newest. Stopping hears out the tail.
-- **Events:** consecutive windows where some bird reaches the detection score form one sound event, cut at 15 s. Each event is identified once, from the best score of each bird over its windows (`heardIn`), through `src/identify/`. The evaluation-set builder aggregates a recording the same way.
+- **Events:** consecutive windows where some bird reaches the detection score form one sound event, cut at 15 s.
+- **Singers** (added 2026-12-10, Phase 7): an event is split by when each bird sang (`singers` in `src/listen/events.ts`). Each bird that reaches the detection score is matched to its windows. Birds whose windows nest, or share at least half of them (Jaccard ≥ `sameSoundOverlap`, 0.5), are one sound: one bird, or one bird read two ways. The rest started or stopped apart, so they are separate singers, each with its own circle, span, measurement and identification. A singer's candidates leave out the birds heard as the other singers.
+- Each singer is identified once, from the best score of each bird over its windows (`heardIn`), through `src/identify/`. The evaluation-set builder aggregates a whole recording as one event, without splitting: its recordings are labelled with one species.
 - **Clues** are measured from the event's own audio in a worker: the band holding 90% of the energy above the clip's noise floor, the phrases (hysteresis on that energy) and a steady beat. Each candidate adds where it matched best and in how many windows. Every clue points at a span of the saved clip.
 - **Prior:** the pack's weekly presence, as for every sense. The geomodel is not downloaded for Listen (it saves 10 MB); the pack's presence already comes from it.
 - **Saving:** a find keeps its event's clip (1 s either side, 16-bit WAV at 32 kHz); the whole recording only when asked.
 
 **Alternatives.** One find per window (dozens of pages for one robin); one identification per species per session (loses when and where in the recording, and the clip); the geomodel at the phone's exact place (more precise, but a second prior beside the pack's, and coordinates in the loop).
 
-**Known limit.** Two birds singing at once share an event: both appear as candidates of one identification, and the quieter one never leads. Splitting events by species needs per-species onsets, which the 3 s windows can't give.
+**Known limit.** Two birds that start and stop together, within a window or two of each other, still share an event: both appear as candidates of one identification, and the quieter one never leads. So does a short call inside a longer song. Telling those apart needs onsets finer than the 1.5 s hop, or the sound's own spectrum. A bird misread in a run of windows that only partly overlaps the true singer's would show as a second singer; nesting and overlap keep the common case, a second reading inside one song, as one sound.
 
 **What would change our mind.** Field sessions where overlapping singers are the norm (a spring dawn chorus, Phase 9), or phones that can't keep up with a 1.5 s hop.
 

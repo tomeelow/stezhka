@@ -169,7 +169,7 @@ Write each one in `docs/ADR.md` as it is settled: the context, the decision, the
 | 006 | Tracks: a measurement-driven scoring key over a hand-built feature table, not an image classifier. There is no open dataset of central-European tracks, and the measurements double as the clues. Species with no cited row count towards "something else". | proposed, written 2026-12-10 |
 | 007 | Probabilities: prior × evidence, normalised with a "something else" share, calibrated on a held-out set, with thresholds for "I don't know" | accepted; thresholds provisional |
 | 008 | Heading font for Cyrillic: Literata for Ukrainian headings, beside Fraunces | accepted |
-| 009 | Listen: overlapping windows grouped into sound events, one identification per event, clues measured from the event's audio, the pack (not the geomodel) as the live prior | proposed |
+| 009 | Listen: overlapping windows grouped into sound events, each split into singers by when each bird sang, one identification per singer, clues measured from its audio, the pack (not the geomodel) as the live prior | proposed |
 
 ---
 
@@ -467,7 +467,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 ## Phase 7 — Spring pack; Listen becomes the main mode
 
 - [x] Pack v2: spring migrants with arrival weeks ("a bird that only arrives in May is unlikely in December"). 91 migrants join: a bird is in when the geomodel's mean over its best four spring weeks reaches 0.3 (`src/config/region.ts`), so May arrivals (Golden Oriole, Red-backed Shrike, Marsh Warbler) are in and birds that only touch 0.2 in passing are not. Presence stays weekly, so out of season a migrant falls to the season floor with "rarely here now" (tested on the Golden Oriole in December and May). 206 birds in all
-- [ ] Overlapping singers: several circles at once; a session summary
+- [x] Overlapping singers: several circles at once; a session summary. An event splits into singers by when each bird sang (ADR-009): birds whose windows nest or mostly coincide are one sound, the rest get their own circle, span, clues and identification, without the other singers among their candidates. When listening stops, the heard list opens with "5 species, 14 songs in 12:30", and each species counts its songs. Unit-tested; a real morning with several singers is still to come (see Done when)
 - [ ] A spring evaluation set; recalibrate; update the evaluation table
 
 **Done when:**
@@ -643,3 +643,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Phase 0 housekeeping: CI and the deploy with its update prompt ticked, both having run green on GitHub for every PR since #11 | `docs/tick-ci-and-deploy` |
 | 2026-12-10 | Tracks table, edition 4: trail width (straddle) as a typed measurement beside the stride, scored like the other sizes and offered in "what would help" through the whole-trail hint. Cited for red fox (5.7–16 cm), wolf (12.5–23 cm) and moose (23–26 cm) from NPS and Alberta Parks; a test checks a trail's width moves a 10 cm print between fox and wolf | `feat/tracks-straddle` |
 | 2026-12-10 | Pack v2: 91 spring migrants (206 birds), chosen by the geomodel's best four spring weeks. The winter evaluation on the bigger pack drops from 66% to 62% top-1 and 83% to 80% answered: the newcomers compete in December at the season floor, turning a Collared Dove and two Sparrowhawks into "I don't know" and a third Sparrowhawk into a Chiffchaff. Thresholds and the prior unchanged | `feat/spring-pack` |
+| 2026-12-10 | Overlapping singers: events split by when each bird sang (nesting or Jaccard ≥ 0.5 keeps one sound together), one circle and identification per singer, a second singer's name written under its circle; a session summary with species and song counts in both languages. Property-tested over random events; the e2e test checks the summary after the Great Tit fixture | `feat/listen-singers` |
