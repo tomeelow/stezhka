@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 7 (spring pack) has its pack, singers and spring evaluation, and waits on a morning field session with several singers. Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 28 of 37 species and a bird's-foot question, and waits on rows for 9 birds and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phases 7 and 8 are built and wait on the field: a morning with several singers, and about 20 plants in leaf or flower. Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 28 of 37 species and a bird's-foot question, and waits on rows for 9 birds and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -30,7 +30,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 | 6 | Tracks in the snow | Winter | in progress |
 | W | Winter release | Winter | in progress |
 | 7 | Spring pack; Listen becomes the main mode | Spring | in progress: waits on a field morning |
-| 8 | Snap: leaves and flowers | Spring | in progress |
+| 8 | Snap: leaves and flowers | Spring | in progress: waits on a field test |
 | 9 | Dawn chorus recorder | Spring | todo |
 | 10 | Collection with empty silhouettes | Spring | todo |
 | 11 | Insects, butterflies, frogs by sound | Summer–autumn | todo |
@@ -478,7 +478,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 ## Phase 8 — Snap: leaves and flowers
 
 - [x] Leaf, flower and fruit organs; framing guidance for each. Built with Phase 5's capture: each part has its own framing line and goes to Pl@ntNet as its organ (buds as `auto`). The key now opens the questions for the part being photographed
-- [ ] Pack: common shrubs and wildflowers of central Poland
+- [x] Pack: common shrubs and wildflowers of central Poland. 14 shrubs and 40 wildflowers (`data/pack-sources/plants.ts`), each with Wikidata names in both languages and a place in the plant key; four with a name in only one language wait (fly honeysuckle, snowberry, unspotted lungwort, scentless mayweed). Shrubs stand all year; wildflowers carry no season yet (every week weighed alike, source `no-season`) until a cited flowering calendar arrives. New sketches for shrubs and flowers
 - [x] The key grows leaf and flower questions. One plant key (ADR-004): what kind of plant, twig and bark, leaves (arrangement, shape, edge) and flowers (shape, petals, colour), in groups on the Snap page; all 26 trees answer the new questions, and the pack build requires every plant to say what kind it is and what its leaves are like. Tested: leaves narrow the trees in summer as buds do in winter, and the flower colour separates trees with the same leaves
 
 **Done when:** a field test of about 20 plants in leaf or flower is in the log.
@@ -650,3 +650,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Spring evaluation: 200 recordings of 40 spring birds; both sets rescored per singer; the Wren and Reed Bunting found under xeno-canto's genus; calibration refitted on both seasons (T=1.09 → 1.07, numbers unchanged). Spring 59% top-1, 79% answered, 74% right when answering; winter 62%, 82%, 76%. Dawn choruses are the main spring failure. xeno-canto's odd 502 is retried | `feat/listen-spring-eval` |
 | 2026-12-10 | Sensitive list: 14 spring breeders added (Black Stork, Lesser Spotted Eagle, Osprey, Black Kite, Honey Buzzard, Montagu's Harrier, Corncrake, Bittern, Night Heron, Black-tailed Godwit, Curlew, Little Tern, Bee-eater, Hoopoe), 31 in all; agreed with the user | `feat/sensitive-spring-breeders` |
 | 2026-12-10 | Plant key: the winter tree key becomes one key for every plant, with what kind of plant it is plus leaf and flower questions, grouped on the Snap page and opened by the part photographed. All 26 trees answer them; a plant that doesn't say what it is or what its leaves are like fails the build. Identifier version `plant-key-2` | `feat/plant-key` |
+| 2026-12-10 | Plant pack: 14 shrubs and 40 wildflowers of central Poland join (pack 258 → 312 species), named from Wikidata, each placed in the plant key; wildflowers weigh every week alike until a flowering calendar is cited. The key now finds Sweet Woodruff from whorled leaves and four petals, and leaves Elder level with the horse chestnut until the flower's shape is given | `feat/plant-pack` |

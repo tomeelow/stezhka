@@ -1,6 +1,6 @@
 /**
  * Collects the English and Ukrainian names Wikidata records for the pack's trees and
- * mammals (item labels and taxon common names, P1843), with each item's ID, into
+ * mammals, shrubs and wildflowers (item labels and taxon common names, P1843), with each item's ID, into
  * data/pack-sources/wikidata-names.json. The names in the curation files are picked by hand
  * from these, and the pack build checks each pick is among them. The build reads this
  * file, so it runs offline; rerun this only when the species lists change.
@@ -11,13 +11,14 @@ import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { z } from 'zod';
 import { MAMMALS } from '../data/pack-sources/mammals.ts';
+import { PLANTS } from '../data/pack-sources/plants.ts';
 import { TREES } from '../data/pack-sources/trees.ts';
 import { ROOT } from './lib/download.ts';
 
 const OUT = join(ROOT, 'data', 'pack-sources', 'wikidata-names.json');
 const ENDPOINT = 'https://query.wikidata.org/sparql';
 
-const latinNames = [...Object.keys(TREES), ...Object.keys(MAMMALS)].sort();
+const latinNames = [...Object.keys(TREES), ...Object.keys(MAMMALS), ...Object.keys(PLANTS)].sort();
 
 const query = `
 SELECT ?name ?item ?value WHERE {

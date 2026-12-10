@@ -45,6 +45,18 @@
       "Явір"
     ]
   },
+  "Achillea millefolium": {
+    "qid": "Q25408",
+    "en": [
+      "Achillea millefolium",
+      "Milfoil",
+      "Yarrow",
+      "common yarrow"
+    ],
+    "uk": [
+      "Деревій звичайний"
+    ]
+  },
   "Aesculus hippocastanum": {
     "qid": "Q26899",
     "en": [
@@ -67,6 +79,16 @@
       "лось звичайний"
     ]
   },
+  "Alliaria petiolata": {
+    "qid": "Q160097",
+    "en": [
+      "Alliaria petiolata",
+      "Garlic Mustard"
+    ],
+    "uk": [
+      "Кінський часник черешковий"
+    ]
+  },
   "Alnus glutinosa": {
     "qid": "Q156904",
     "en": [
@@ -79,6 +101,40 @@
     ],
     "uk": [
       "Вільха чорна"
+    ]
+  },
+  "Anemone nemorosa": {
+    "qid": "Q161056",
+    "en": [
+      "Anemone nemorosa",
+      "European thimbleweed",
+      "Wood Anemone",
+      "wood anemone"
+    ],
+    "uk": [
+      "Анемона дібровна"
+    ]
+  },
+  "Artemisia vulgaris": {
+    "qid": "Q26663",
+    "en": [
+      "Artemisia vulgaris",
+      "common wormwood",
+      "mugwort"
+    ],
+    "uk": [
+      "полин звичайний"
+    ]
+  },
+  "Bellis perennis": {
+    "qid": "Q26158",
+    "en": [
+      "Bellis perennis",
+      "Daisy",
+      "lawn-daisy"
+    ],
+    "uk": [
+      "Стокротки багаторічні"
     ]
   },
   "Betula pendula": {
@@ -105,6 +161,44 @@
     ],
     "uk": [
       "Береза пухнаста"
+    ]
+  },
+  "Calluna vulgaris": {
+    "qid": "Q26615",
+    "en": [
+      "Calluna vulgaris",
+      "Heather",
+      "Scotch Heather",
+      "Scottish Heather",
+      "heather",
+      "ling"
+    ],
+    "uk": [
+      "Верес звичайний"
+    ]
+  },
+  "Caltha palustris": {
+    "qid": "Q147192",
+    "en": [
+      "Caltha palustris",
+      "Marsh-marigold",
+      "cowflock",
+      "kingcup",
+      "yellow marsh marigold"
+    ],
+    "uk": [
+      "Калюжниця болотна",
+      "калюжниця болотяна"
+    ]
+  },
+  "Campanula rotundifolia": {
+    "qid": "Q27989",
+    "en": [
+      "Campanula rotundifolia",
+      "Harebell"
+    ],
+    "uk": [
+      "Дзвоники круглолисті"
     ]
   },
   "Canis familiaris": {
@@ -146,6 +240,16 @@
       "косуля"
     ]
   },
+  "Cardamine pratensis": {
+    "qid": "Q27490",
+    "en": [
+      "Cardamine pratensis",
+      "cuckoo flower"
+    ],
+    "uk": [
+      "Жеруха лучна"
+    ]
+  },
   "Carpinus betulus": {
     "qid": "Q158776",
     "en": [
@@ -172,6 +276,17 @@
       "Бобер європейський"
     ]
   },
+  "Centaurea cyanus": {
+    "qid": "Q156921",
+    "en": [
+      "Centaurea cyanus",
+      "Cornflower",
+      "cornflower"
+    ],
+    "uk": [
+      "Волошка синя"
+    ]
+  },
   "Cervus elaphus": {
     "qid": "Q79794",
     "en": [
@@ -181,6 +296,55 @@
     ],
     "uk": [
       "олень благородний"
+    ]
+  },
+  "Chelidonium majus": {
+    "qid": "Q156807",
+    "en": [
+      "Chelidonium majus",
+      "Greater Celandine",
+      "celandine",
+      "greater celandine"
+    ],
+    "uk": [
+      "Чистотіл",
+      "Чистотіл великий",
+      "Чистотіл звичайний",
+      "чистотіл звичайний"
+    ]
+  },
+  "Cichorium intybus": {
+    "qid": "Q2544599",
+    "en": [
+      "Chicory",
+      "Cichorium intybus",
+      "chicory"
+    ],
+    "uk": [
+      "Петрові батоги звичайні"
+    ]
+  },
+  "Convallaria majalis": {
+    "qid": "Q101711",
+    "en": [
+      "Convallaria majalis",
+      "Lily-of-the-valley",
+      "lily-of-the-valley"
+    ],
+    "uk": [
+      "Конвалія звичайна",
+      "Конвалія травнева"
+    ]
+  },
+  "Cornus sanguinea": {
+    "qid": "Q161416",
+    "en": [
+      "Cornus sanguinea",
+      "bloodtwig dogwood",
+      "dogwood"
+    ],
+    "uk": [
+      "дерен-свидина"
     ]
   },
   "Corylus avellana": {
@@ -195,6 +359,18 @@
     ],
     "uk": [
       "Ліщина звичайна"
+    ]
+  },
+  "Crataegus monogyna": {
+    "qid": "Q161511",
+    "en": [
+      "Common Hawthorn",
+      "Crataegus monogyna",
+      "Hawthorn",
+      "hawthorn"
+    ],
+    "uk": [
+      "Глід одноматочковий"
     ]
   },
   "Dama dama": {
@@ -213,6 +389,20 @@
       "Лань"
     ]
   },
+  "Echium vulgare": {
+    "qid": "Q157722",
+    "en": [
+      "Echium vulgare",
+      "blueweed",
+      "common viper's bugloss",
+      "viper's bugloss",
+      "vipers bugloss"
+    ],
+    "uk": [
+      "Синяк звичайний",
+      "синяк звичайний"
+    ]
+  },
   "Erinaceus roumanicus": {
     "qid": "Q903548",
     "en": [
@@ -223,6 +413,27 @@
     ],
     "uk": [
       "Їжак білочеревий"
+    ]
+  },
+  "Euonymus europaeus": {
+    "qid": "Q161379",
+    "en": [
+      "Common spindle tree",
+      "Euonymus europaeus",
+      "European Spindletree",
+      "European spindle tree",
+      "European spindle-tree",
+      "European spindletree",
+      "Skewer wood",
+      "Spindle",
+      "Spindle tree",
+      "Spindleberry",
+      "spindle",
+      "spindle tree",
+      "spindletree"
+    ],
+    "uk": [
+      "Бруслина європейська"
     ]
   },
   "Fagus sylvatica": {
@@ -247,6 +458,29 @@
       "Felis catus"
     ]
   },
+  "Ficaria verna": {
+    "qid": "Q157557",
+    "en": [
+      "Ficaria verna",
+      "Lesser Celandine"
+    ],
+    "uk": [
+      "Пшінка",
+      "Пшінка весняна",
+      "пшінка весняна"
+    ]
+  },
+  "Frangula alnus": {
+    "qid": "Q146136",
+    "en": [
+      "Alder Buckthorn",
+      "Frangula alnus"
+    ],
+    "uk": [
+      "Крушина ламка",
+      "крушина ламка"
+    ]
+  },
   "Fraxinus excelsior": {
     "qid": "Q156907",
     "en": [
@@ -257,6 +491,145 @@
     "uk": [
       "Ясен звичайний",
       "ясен звичайний"
+    ]
+  },
+  "Galium odoratum": {
+    "qid": "Q161090",
+    "en": [
+      "Woodruff",
+      "sweet woodruff",
+      "sweetscented bedstraw",
+      "woodruff"
+    ],
+    "uk": [
+      "Маренка запашна"
+    ]
+  },
+  "Geum urbanum": {
+    "qid": "Q157407",
+    "en": [
+      "Geum urbanum",
+      "Wood Avens",
+      "herb bennet",
+      "wood avens"
+    ],
+    "uk": [
+      "Гравілат міський",
+      "гравілат міський"
+    ]
+  },
+  "Glechoma hederacea": {
+    "qid": "Q162544",
+    "en": [
+      "Glechoma hederacea",
+      "Ground ivy",
+      "Ground-ivy"
+    ],
+    "uk": [
+      "розхідник звичайний"
+    ]
+  },
+  "Hepatica nobilis": {
+    "qid": "Q161050",
+    "en": [
+      "Hepatica",
+      "Hepatica nobilis",
+      "liverwort-leaf",
+      "round-lobe hepatica"
+    ],
+    "uk": [
+      "Печіночниця благородна",
+      "Печіночниця звичайна"
+    ]
+  },
+  "Hypericum perforatum": {
+    "qid": "Q158289",
+    "en": [
+      "Hypericum perforatum",
+      "St John's wort",
+      "common St. Johnswort",
+      "perforate St John's-wort"
+    ],
+    "uk": [
+      "Звіробій звичайний",
+      "Звіробій продірявлений"
+    ]
+  },
+  "Impatiens parviflora": {
+    "qid": "Q158063",
+    "en": [
+      "Impatiens parviflora",
+      "small balsam",
+      "small yellow balsam",
+      "small-flowered touch-me-not",
+      "smallflower touchmenot"
+    ],
+    "uk": [
+      "Розрив-трава дрібноквіткова"
+    ]
+  },
+  "Iris pseudacorus": {
+    "qid": "Q21173",
+    "en": [
+      "Iris pseudacorus",
+      "Yellow Iris",
+      "yellow flag",
+      "yellow iris"
+    ],
+    "uk": [
+      "півники болотні"
+    ]
+  },
+  "Juniperus communis": {
+    "qid": "Q26325",
+    "en": [
+      "Common Juniper",
+      "Common juniper",
+      "Ground Juniper",
+      "Juniper",
+      "Juniperus communis",
+      "common juniper",
+      "juniper",
+      "mountain juniper"
+    ],
+    "uk": [
+      "ялівець звичайний"
+    ]
+  },
+  "Knautia arvensis": {
+    "qid": "Q27648",
+    "en": [
+      "Bluebuttons",
+      "field scabiosa",
+      "field scabious"
+    ],
+    "uk": [
+      "Свербіжниця польова"
+    ]
+  },
+  "Lamium album": {
+    "qid": "Q157626",
+    "en": [
+      "Lamium album",
+      "White Dead-nettle",
+      "white deadnettle"
+    ],
+    "uk": [
+      "Lamium dumeticola",
+      "Глуха кропива біла",
+      "глуха кропива біла"
+    ]
+  },
+  "Lamium purpureum": {
+    "qid": "Q157619",
+    "en": [
+      "Lamium purpureum",
+      "Red Dead-nettle",
+      "purple deadnettle"
+    ],
+    "uk": [
+      "Глуха кропива пурпурова",
+      "глуха кропива пурпурова"
     ]
   },
   "Larix decidua": {
@@ -284,6 +657,40 @@
       "заєць сірий"
     ]
   },
+  "Leucanthemum vulgare": {
+    "qid": "Q27164",
+    "en": [
+      "Leucanthemum vulgare",
+      "Oxeye Daisy",
+      "ox-eye daisy",
+      "oxeye daisy"
+    ],
+    "uk": [
+      "Королиця звичайна"
+    ]
+  },
+  "Ligustrum vulgare": {
+    "qid": "Q1848856",
+    "en": [
+      "European privet",
+      "Ligustrum vulgare",
+      "Wild Privet",
+      "wild privet"
+    ],
+    "uk": [
+      "Бирючина звичайна"
+    ]
+  },
+  "Lotus corniculatus": {
+    "qid": "Q29907",
+    "en": [
+      "Common Bird's-foot-trefoil",
+      "Lotus corniculatus"
+    ],
+    "uk": [
+      "лядвенець рогатий"
+    ]
+  },
   "Lutra lutra": {
     "qid": "Q29995",
     "en": [
@@ -304,6 +711,19 @@
     ],
     "uk": [
       "Рись євразійська"
+    ]
+  },
+  "Lythrum salicaria": {
+    "qid": "Q157513",
+    "en": [
+      "Lythrum salicaria",
+      "Purple Loosestrife",
+      "Purple-loosestrife",
+      "purple loosestrife"
+    ],
+    "uk": [
+      "Плакун верболистий",
+      "плакун верболистий"
     ]
   },
   "Martes foina": {
@@ -418,6 +838,18 @@
       "Кріль європейський"
     ]
   },
+  "Papaver rhoeas": {
+    "qid": "Q130201",
+    "en": [
+      "Common Poppy",
+      "Papaver rhoeas",
+      "corn poppy"
+    ],
+    "uk": [
+      "Мак дикий",
+      "мак дикий"
+    ]
+  },
   "Picea abies": {
     "qid": "Q145992",
     "en": [
@@ -442,6 +874,35 @@
       "сосна звичайна"
     ]
   },
+  "Plantago lanceolata": {
+    "qid": "Q157408",
+    "en": [
+      "Plantago lanceolata",
+      "Ribwort Plantain",
+      "ribwort plantain"
+    ],
+    "uk": [
+      "подорожник ланцетолистий"
+    ]
+  },
+  "Plantago major": {
+    "qid": "Q157154",
+    "en": [
+      "Broadleaf Plantain",
+      "Common Plantain",
+      "Greater Plantain",
+      "Plantago major",
+      "broadleaf plantain",
+      "greater plantain",
+      "white man's foot"
+    ],
+    "uk": [
+      "Plantae major",
+      "Plantago borysthenica",
+      "Подорожник великий",
+      "подорожник великий"
+    ]
+  },
   "Populus nigra": {
     "qid": "Q147064",
     "en": [
@@ -464,6 +925,17 @@
     "uk": [
       "Осика",
       "Тополя тремтяча (осика)"
+    ]
+  },
+  "Primula veris": {
+    "qid": "Q157552",
+    "en": [
+      "Cowslip",
+      "Primula veris",
+      "cowslip"
+    ],
+    "uk": [
+      "Первоцвіт весняний"
     ]
   },
   "Procyon lotor": {
@@ -508,6 +980,18 @@
       "Черемха пізня"
     ]
   },
+  "Prunus spinosa": {
+    "qid": "Q129018",
+    "en": [
+      "Prunus spinosa",
+      "blackthorn",
+      "sloe, blackthorn"
+    ],
+    "uk": [
+      "Терен",
+      "Терен колючий"
+    ]
+  },
   "Quercus robur": {
     "qid": "Q165145",
     "en": [
@@ -534,6 +1018,20 @@
     ],
     "uk": [
       "Дуб червоний"
+    ]
+  },
+  "Ranunculus acris": {
+    "qid": "Q157563",
+    "en": [
+      "Ranunculus acris",
+      "common buttercup",
+      "giant buttercup",
+      "meadow buttercup",
+      "tall buttercup"
+    ],
+    "uk": [
+      "Жовтець їдкий",
+      "жовтець їдкий"
     ]
   },
   "Rattus norvegicus": {
@@ -564,6 +1062,30 @@
       "Робінія псевдоакація"
     ]
   },
+  "Rosa canina": {
+    "qid": "Q146066",
+    "en": [
+      "Rosa canina",
+      "dog rose",
+      "dog-rose"
+    ],
+    "uk": [
+      "Шипшина собача",
+      "шипшина собача"
+    ]
+  },
+  "Rubus idaeus": {
+    "qid": "Q12252383",
+    "en": [
+      "Raspberry",
+      "Rubus idaeus",
+      "raspberry"
+    ],
+    "uk": [
+      "Малина",
+      "малина звичайна"
+    ]
+  },
   "Salix alba": {
     "qid": "Q156918",
     "en": [
@@ -577,6 +1099,17 @@
       "верба біла"
     ]
   },
+  "Sambucus nigra": {
+    "qid": "Q22701",
+    "en": [
+      "Elder",
+      "Sambucus nigra",
+      "black elderberry"
+    ],
+    "uk": [
+      "бузина чорна"
+    ]
+  },
   "Sciurus vulgaris": {
     "qid": "Q4388",
     "en": [
@@ -586,6 +1119,17 @@
     ],
     "uk": [
       "Вивірка звичайна"
+    ]
+  },
+  "Solidago canadensis": {
+    "qid": "Q254436",
+    "en": [
+      "Canada goldenrod",
+      "Solidago canadensis",
+      "canadian goldenrod"
+    ],
+    "uk": [
+      "Золотушник канадський"
     ]
   },
   "Sorbus aucuparia": {
@@ -614,6 +1158,39 @@
       "свиня дика"
     ]
   },
+  "Syringa vulgaris": {
+    "qid": "Q6565319",
+    "en": [
+      "Common Lilac",
+      "Syringa vulgaris"
+    ],
+    "uk": [
+      "бузок звичайний"
+    ]
+  },
+  "Tanacetum vulgare": {
+    "qid": "Q27079",
+    "en": [
+      "Tanacetum vulgare",
+      "common tansy",
+      "tansy"
+    ],
+    "uk": [
+      "пижмо звичайне"
+    ]
+  },
+  "Taraxacum officinale": {
+    "qid": "Q131219",
+    "en": [
+      "Common dandelion",
+      "Taraxacum officinale",
+      "common dandelion"
+    ],
+    "uk": [
+      "Кульбаба лікарська",
+      "кульбаба лікарська"
+    ]
+  },
   "Tilia cordata": {
     "qid": "Q158746",
     "en": [
@@ -637,6 +1214,35 @@
       "Липа широколиста"
     ]
   },
+  "Trifolium pratense": {
+    "qid": "Q156635",
+    "en": [
+      "Red Clover",
+      "Trifolium pratense",
+      "red clover"
+    ],
+    "uk": [
+      "Конюшина лучна",
+      "конюшина лучна"
+    ]
+  },
+  "Trifolium repens": {
+    "qid": "Q148675",
+    "en": [
+      "Trifolium repens",
+      "White Clover",
+      "dutch clover",
+      "ladino",
+      "ladino clover",
+      "white Dutch clover",
+      "white clover"
+    ],
+    "uk": [
+      "Конюшина біла",
+      "Конюшина повзуча",
+      "конюшина повзуча"
+    ]
+  },
   "Ulmus laevis": {
     "qid": "Q147492",
     "en": [
@@ -648,6 +1254,76 @@
     "uk": [
       "В'яз гладенький",
       "в'яз гладенький"
+    ]
+  },
+  "Urtica dioica": {
+    "qid": "Q155909",
+    "en": [
+      "Common Nettle",
+      "Stinging Nettle",
+      "Stinging nettle",
+      "Urtica dioica"
+    ],
+    "uk": [
+      "Кропива дводомна",
+      "кропива дводомна"
+    ]
+  },
+  "Vaccinium myrtillus": {
+    "qid": "Q5413585",
+    "en": [
+      "Vaccinium myrtillus",
+      "bilberry",
+      "whortleberry"
+    ],
+    "uk": [
+      "чорниця"
+    ]
+  },
+  "Viburnum opulus": {
+    "qid": "Q156928",
+    "en": [
+      "Cranberry-tree",
+      "European cranberrybush",
+      "Guelder-rose",
+      "Viburnum opulus",
+      "guelder rose"
+    ],
+    "uk": [
+      "Калина звичайна",
+      "Калина червона",
+      "Червона калина",
+      "калина звичайна"
+    ]
+  },
+  "Vicia cracca": {
+    "qid": "Q147159",
+    "en": [
+      "Vicia cracca",
+      "bird vetch",
+      "blue vetch",
+      "boreal vetch",
+      "cow vetch",
+      "tufted vetch"
+    ],
+    "uk": [
+      "Горошок мишачий"
+    ]
+  },
+  "Viola odorata": {
+    "qid": "Q108684",
+    "en": [
+      "English violet",
+      "Sweet Violet",
+      "Viola odorata",
+      "common violet",
+      "florist's violet",
+      "garden violet",
+      "sweet violet",
+      "wood violet"
+    ],
+    "uk": [
+      "Фіалка запашна"
     ]
   },
   "Vulpes vulpes": {
