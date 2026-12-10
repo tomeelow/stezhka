@@ -125,6 +125,27 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 
 ---
 
+## ADR-006 — Tracks: a scoring key over a cited table of prints
+
+**Status:** proposed (2026-12-10); the table covers 18 of the 37 species Tracks may meet.
+
+**Context.** There is no open model or dataset of central-European prints, and a print's measurements are what a tracker reasons from anyway, so they can be the clues as well as the score.
+
+**Decision.**
+- **The table**, `data/tracks/tracks.json`, holds one row per species: spans in mm for length, width and stride, the toe marks counted (usual and occasional), whether claws show, the X-test, and the trail's gait and line. Every row quotes its sources word for word; a zod schema (`src/tracks/schema.ts`) refuses a row without a citation or citing an unlisted source, and the credits page lists the sources. Where sources differ, the span covers them all. A source's single figure ("around 5 cm") counts as about that much (±10%).
+- **Scale** comes only from something of known size: taps round a coin's edge (a least-squares ellipse; its major axis is the true diameter, and an outline rounder than 0.85 warns of tilt), a line across the user's palm (its width measured once and kept on the device), or the user's own ruler. Without one there is no size and no size clue.
+- **Scoring** (`src/tracks/score.ts`, pure and lint-guarded): each measured feature gives a soft likelihood against a species' row: 1 inside the span, falling to 0.3 within 15% past a bound, 0.02 beyond. Toes, claws, the X-test, gait and line give 1 when they fit and `misread` when they don't. A feature a row leaves out is an even chance (0.5) and gives no clue. Every species starts at the same raw score; the product of its likelihoods goes through `identify()` with the place-and-season prior, as Snap's key does (ADR-007).
+- **Species with no row** still count. Their prior weight, times 0.3, joins "something else", so a fox-sized print can't read as a confident fox while the dog, the commonest print in a park, has no cited row. The screen names them.
+- **What would help** picks the unmeasured feature that tells the leading candidates apart (two hooves or four marks for deer against boar), after asking for a scale, and the whole trail otherwise.
+
+**Consequences.** Until the missing rows land (domestic dog, raccoon dog, stone marten, polecat, beaver, moose, rat, raccoon and every bird), almost every print comes back "I don't know", with what fits so far listed beside it. That is the honest answer: the key can't rule those animals out. The 0.3 for species with no row is a guess no evaluation backs yet.
+
+**Alternatives.** An image classifier (no training data, and its reasons wouldn't be measurements); dropping species with no row (silently overconfident); a hard key that eliminates on one mismatch (a smudged toe would remove the right animal).
+
+**What would change our mind.** A field evaluation showing the soft likelihoods are too sharp or too flat; enough rows that the species with no row are rare enough to drop from "something else"; a licensed track dataset large enough to learn from.
+
+---
+
 ## ADR-007 — Probabilities: prior × calibrated evidence, with "something else" and "I don't know"
 
 **Status:** accepted (2026-12-09); thresholds provisional until the first real evaluation in Phase 4.

@@ -1,6 +1,14 @@
 import { z } from 'zod';
 import { en, type MessageKey } from '../i18n/messages/en';
-import { KEY_QUESTIONS, TREE_KEY, type KeyQuestion } from '../pack/schema';
+import {
+  ALL_KEYS,
+  KEY_QUESTIONS,
+  TRACK_QUESTIONS,
+  type KeyQuestion,
+  type TrackQuestion,
+} from '../pack/schema';
+
+type Question = KeyQuestion | TrackQuestion;
 
 /**
  * The canonical record of an identification, as the plan specifies it. Each type is a zod
@@ -33,15 +41,15 @@ export const evidence = z.discriminatedUnion('type', [
     /** A measurement the user checked (a toe count they confirmed), not only a model's */
     confirmedByUser: z.boolean(),
   }),
-  /** What the user saw and answered in a key ("buds in opposite pairs") */
+  /** What the user saw and answered in a key ("buds in opposite pairs", "claw marks") */
   z
     .object({
       id: z.string(),
       type: z.literal('observation'),
-      question: z.enum(KEY_QUESTIONS as [KeyQuestion, ...KeyQuestion[]]),
+      question: z.enum([...KEY_QUESTIONS, ...TRACK_QUESTIONS] as [Question, ...Question[]]),
       answer: z.string(),
     })
-    .refine((o) => (TREE_KEY[o.question] as readonly string[]).includes(o.answer), {
+    .refine((o) => ALL_KEYS[o.question].includes(o.answer), {
       error: 'Not an answer to that question',
     }),
 ]);

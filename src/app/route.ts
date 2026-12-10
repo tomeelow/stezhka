@@ -39,6 +39,11 @@ export function findHref(id: string): string {
   return `#/find/${encodeURIComponent(id)}`;
 }
 
+/** Turns to another page, as a link to it would */
+export function go(hash: string): void {
+  location.hash = hash;
+}
+
 /**
  * The current route. Moving between pages turns the page with a View Transition where the
  * browser has one; elsewhere the page fades in (app.css), and neither moves under reduced

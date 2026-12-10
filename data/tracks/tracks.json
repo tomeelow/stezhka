@@ -1,0 +1,326 @@
+{
+  "edition": 1,
+  "about": "Prints of central Poland, compiled by hand. Lengths and widths are in mm, as the sources give them; where sources differ, the range spans them all. A feature a row leaves out is one no source here states: it counts as an even chance for that species. Toes count every mark: for hooves, each half and each dewclaw.",
+  "sources": [
+    {
+      "id": "woodland-trust-2022",
+      "title": "Animal tracks in snow: how to identify prints",
+      "url": "https://www.woodlandtrust.org.uk/blog/2022/01/animal-tracks-snow-print-identification/",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Charlie Mellor, Woodland Trust, 17 January 2022"
+    },
+    {
+      "id": "kora-wolf",
+      "title": "Wolf: signs in the field",
+      "url": "https://www.kora.ch/en/species/wolf/signs-in-the-field",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "KORA, Carnivore Ecology and Wildlife Management, Switzerland"
+    },
+    {
+      "id": "kora-lynx",
+      "title": "Lynx: signs in the field",
+      "url": "https://www.kora.ch/en/species/lynx/signs-in-the-field",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "KORA, Carnivore Ecology and Wildlife Management, Switzerland"
+    },
+    {
+      "id": "wwf-pl-slady",
+      "title": "Ślady zwierząt",
+      "url": "https://www.wwf.pl/sites/default/files/inline-files/SLADY-zwierzat-0523-final.pdf",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Maja Głowacka, drawings by Joanna Gwarek, WWF Polska"
+    },
+    {
+      "id": "lp-lekcja-tropy",
+      "title": "Rozpoznawanie tropów, odchodów i żerowania przez zwierzęta łowne (lekcja 1)",
+      "url": "https://www.lasy.gov.pl/pl/informacje/aktualnosci/ruszaja-szkolenia-z-zakresu-szacowania-szkod-lowieckich/1-lekcja-nr-1-tropy-odr-2023.pdf",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Lasy Państwowe, training on assessing game damage, 2023"
+    },
+    {
+      "id": "lp-kartuzy-2016",
+      "title": "Na tropie leśnych zwierząt. Zobacz ich ślady",
+      "url": "https://www.gdansk.lasy.gov.pl/aktualnosci/-/asset_publisher/VIQ09APIiRSY/content/na-tropie-lesnych-zwierzat-zobacz-ich-slady",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Nadleśnictwo Kartuzy, RDLP w Gdańsku, 25 January 2016"
+    },
+    {
+      "id": "lp-miedzyrzec-2017",
+      "title": "Poradnik zimowego detektywa",
+      "url": "https://miedzyrzec.lublin.lasy.gov.pl/aktualnosci/-/asset_publisher/1M8a/content/poradnik-zimowego-detektywa",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Adrian Wasiluk, Nadleśnictwo Międzyrzec, 19 January 2017"
+    }
+  ],
+  "prints": [
+    {
+      "taxonId": "vulpes-vulpes",
+      "lengthMm": [50, 50],
+      "widthMm": [30, 40],
+      "toes": { "usual": [4], "sometimes": [] },
+      "claws": "show",
+      "line": ["straight"],
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "around 5cm long, 4cm wide; four toes; foxes tend to travel in straight lines"
+        },
+        {
+          "source": "lp-kartuzy-2016",
+          "says": "dłuższe (5 cm) i węższe (3 cm); odciska również w śniegu pazury"
+        },
+        { "source": "lp-miedzyrzec-2017", "says": "Na odcisku widać również pazury" }
+      ]
+    },
+    {
+      "taxonId": "canis-lupus",
+      "lengthMm": [80, 130],
+      "widthMm": [65, 110],
+      "strideMm": [1100, null],
+      "claws": "show",
+      "xTest": "fits",
+      "gait": ["trot"],
+      "line": ["straight"],
+      "cite": [
+        {
+          "source": "kora-wolf",
+          "says": "front paws up to 11 cm long and 8 cm wide; double pug marks of at least 8 cm; direct register trot; stride of at least 1.10 m"
+        },
+        {
+          "source": "lp-miedzyrzec-2017",
+          "says": "długość 8-13 cm, szerokość 6,5-11 cm; poduszki palcowe (litera X); przednie pazury wyraźniej odbite; ciąg tropów w jednej linii"
+        }
+      ]
+    },
+    {
+      "taxonId": "lynx-lynx",
+      "lengthMm": [70, 90],
+      "widthMm": [70, 90],
+      "claws": "rarely",
+      "line": ["straight"],
+      "cite": [
+        {
+          "source": "kora-lynx",
+          "says": "round with a diameter of 7-9 cm; claws are not visible in the track; tracks follow a straight line"
+        }
+      ]
+    },
+    {
+      "taxonId": "felis-catus",
+      "lengthMm": [35, 35],
+      "widthMm": [40, 40],
+      "toes": { "usual": [4], "sometimes": [] },
+      "claws": "rarely",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "around 3.5cm long and 4cm wide; only show four toes and no claw marks"
+        }
+      ]
+    },
+    {
+      "taxonId": "meles-meles",
+      "lengthMm": [50, 50],
+      "widthMm": [null, 65],
+      "toes": { "usual": [5], "sometimes": [] },
+      "claws": "may",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "5cm long, up to 6.5cm wide; five toes above a broad rear pad; claw marks may also be visible"
+        }
+      ]
+    },
+    {
+      "taxonId": "lutra-lutra",
+      "lengthMm": [60, 90],
+      "widthMm": [50, 70],
+      "toes": { "usual": [5], "sometimes": [4] },
+      "claws": "rarely",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "6-9cm long, 5-7cm wide; might show only four of their five toes; usually no claw marks"
+        }
+      ]
+    },
+    {
+      "taxonId": "martes-martes",
+      "lengthMm": [40, 40],
+      "widthMm": [35, 35],
+      "toes": { "usual": [4, 5], "sometimes": [] },
+      "claws": "may",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "4cm long, 3.5cm wide; five toes in a star shape, though often only four show; claw marks may be visible"
+        }
+      ]
+    },
+    {
+      "taxonId": "mustela-erminea",
+      "lengthMm": [22, 22],
+      "widthMm": [20, 20],
+      "toes": { "usual": [4, 5], "sometimes": [] },
+      "claws": "may",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "2.2cm long, 2cm wide; five toes in a star shape, though often only four show; claw marks may be visible"
+        }
+      ]
+    },
+    {
+      "taxonId": "mustela-nivalis",
+      "lengthMm": [13, 13],
+      "widthMm": [10, 10],
+      "toes": { "usual": [4, 5], "sometimes": [] },
+      "claws": "may",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "1.3cm long, 1cm wide; five toes in a star shape, though often only four show; claw marks may be visible"
+        }
+      ]
+    },
+    {
+      "taxonId": "neogale-vison",
+      "lengthMm": [25, 25],
+      "widthMm": [30, 30],
+      "toes": { "usual": [4, 5], "sometimes": [] },
+      "claws": "may",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "2.5cm long, 3cm wide; five toes in a star shape, though often only four show; claw marks may be visible"
+        }
+      ]
+    },
+    {
+      "taxonId": "erinaceus-roumanicus",
+      "lengthMm": [25, 25],
+      "widthMm": [30, 30],
+      "toes": { "usual": [4], "sometimes": [5] },
+      "claws": "rarely",
+      "note": "The source describes the West European hedgehog; Warsaw's is the Northern white-breasted, with feet of the same build.",
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "around 2.5cm long, 3cm wide; often show four toes although hedgehogs have five; claw marks don't usually appear"
+        }
+      ]
+    },
+    {
+      "taxonId": "sciurus-vulgaris",
+      "lengthMm": [35, 45],
+      "widthMm": [25, 35],
+      "toes": { "usual": [5], "sometimes": [] },
+      "claws": "show",
+      "gait": ["bounds"],
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "front feet 3.5cm long and 2.5cm wide, hind feet 4.5cm long and 3.5cm wide; all five toes; usually claw marks too"
+        },
+        {
+          "source": "wwf-pl-slady",
+          "says": "wszystkie cztery łapy odbite są blisko siebie; porusza się skokami"
+        }
+      ]
+    },
+    {
+      "taxonId": "oryctolagus-cuniculus",
+      "lengthMm": [35, null],
+      "gait": ["bounds"],
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "front feet around 3.5cm long, 2.5cm wide; hind feet more than twice as long; a pair of long prints and a pair of shorter prints"
+        }
+      ]
+    },
+    {
+      "taxonId": "lepus-europaeus",
+      "lengthMm": [50, 50],
+      "widthMm": [30, 30],
+      "strideMm": [null, 2000],
+      "toes": { "usual": [4], "sometimes": [] },
+      "gait": ["bounds"],
+      "cite": [
+        {
+          "source": "lp-kartuzy-2016",
+          "says": "ma 5 cm długości i 3 cm szerokości; odcisk czterech palców; układ tropów czwórkowy; nawet o 2 metry"
+        }
+      ]
+    },
+    {
+      "taxonId": "capreolus-capreolus",
+      "lengthMm": [40, 50],
+      "widthMm": [30, 40],
+      "strideMm": [600, 800],
+      "toes": { "usual": [2], "sometimes": [4] },
+      "gait": ["walk"],
+      "cite": [
+        {
+          "source": "wwf-pl-slady",
+          "says": "długości (bez raciczek) 4-5 cm, szerokość 3-4 cm; w miękkim podłożu często również raciczek"
+        },
+        {
+          "source": "lp-lekcja-tropy",
+          "says": "szerokości 3-4 cm i długości do 5 cm; porusza się najczęściej stępem, długość kroku od 60 do 80 cm"
+        },
+        {
+          "source": "lp-kartuzy-2016",
+          "says": "ok. 4,5 – 5 cm długości i 3-4 cm szerokości; długość kroku od 60 do 80 cm"
+        },
+        {
+          "source": "woodland-trust-2022",
+          "says": "Roe deer: 5cm long, 4cm wide; hooves leave two long imprints"
+        }
+      ]
+    },
+    {
+      "taxonId": "dama-dama",
+      "lengthMm": [70, 70],
+      "widthMm": [50, 50],
+      "toes": { "usual": [2], "sometimes": [] },
+      "cite": [
+        {
+          "source": "woodland-trust-2022",
+          "says": "Fallow deer: 7cm long, 5cm wide; hooves leave two long imprints"
+        }
+      ]
+    },
+    {
+      "taxonId": "cervus-elaphus",
+      "lengthMm": [60, 100],
+      "widthMm": [50, 80],
+      "toes": { "usual": [2], "sometimes": [4] },
+      "cite": [
+        {
+          "source": "wwf-pl-slady",
+          "says": "długość (bez raciczek) 6-10 cm, szerokość 5-8 cm; raciczki odbijają się jedynie w głębokim śniegu"
+        },
+        { "source": "lp-lekcja-tropy", "says": "długości ok. 8,5 cm i szerokości ok. 7 cm" },
+        { "source": "woodland-trust-2022", "says": "Red deer: 9cm long, 7cm wide" }
+      ]
+    },
+    {
+      "taxonId": "sus-scrofa",
+      "lengthMm": [40, 90],
+      "widthMm": [40, 90],
+      "strideMm": [null, 800],
+      "toes": { "usual": [4], "sometimes": [] },
+      "cite": [
+        {
+          "source": "wwf-pl-slady",
+          "says": "składa się zawsze z odcisku zarówno racic, jak i raciczek; długość (bez raciczek) 4-9 cm, szerokość 4-9 cm"
+        },
+        {
+          "source": "lp-kartuzy-2016",
+          "says": "5-8 cm długości i 4-6 cm szerokości; krótsze kroki niż jeleń (80 cm)"
+        }
+      ]
+    }
+  ]
+}
