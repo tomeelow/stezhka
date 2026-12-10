@@ -336,7 +336,7 @@ export function Tracks() {
           </span>
           <span className="small faded">{t('tracks.toesHint')}</span>
         </div>
-        {(['claws', 'xTest'] as const).map((question) => (
+        {(['birdFoot', 'claws', 'xTest'] as const).map((question) => (
           <AnswerRow key={question} question={question} answers={answers} onChange={setAnswers} />
         ))}
       </section>

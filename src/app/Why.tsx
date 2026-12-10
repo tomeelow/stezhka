@@ -4,7 +4,7 @@ import { wholePercents } from '../identify/decide';
 import type { Candidate, Clue } from '../identify/types';
 import type { Media, Observation } from '../notebook/observation';
 import { speciesById, speciesName } from '../pack/pack';
-import { EvidenceView, Recorded } from './EvidenceView';
+import { EvidenceView, Recorded, UnpointedPhotos } from './EvidenceView';
 
 /**
  * The identification as it was made: each candidate with its share and the clues behind
@@ -36,9 +36,15 @@ export function Why({ find, media }: { find: Observation; media: readonly Media[
 
   const percents = wholePercents(identification);
   const shared = sharedClues(identification.candidates);
+  const pointed = new Set(
+    identification.candidates.flatMap((c) =>
+      c.clues.flatMap((clue) => (clue.evidence.type === 'prior' ? [] : [clue.evidence.evidenceId])),
+    ),
+  );
   return (
     <section className="section" aria-labelledby="why">
       <h2 id="why">{t('find.why')}</h2>
+      <UnpointedPhotos find={find} media={media} pointed={pointed} />
       {shared.size === 0 ? null : (
         <>
           <h3>{t('find.measured')}</h3>

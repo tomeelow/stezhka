@@ -69,11 +69,11 @@ export const en = {
   'clue.trackToes':
     '{count, plural, one {# toe} other {# toes}}, {fit, select, usual {as its prints show} sometimes {as only some of its prints show} other {unlike its prints}}',
   'clue.trackFits':
-    'You saw {answer, select, clawsYes {claw marks} clawsNo {no claw marks} xTestYes {an X fit between the pads} xTestNo {an X cross a pad} gaitWalk {a walking trail} gaitTrot {a trotting trail} gaitBounds {groups of four} lineStraight {a straight trail} lineMeandering {a wandering trail} other {this}}, and it fits',
+    'You saw {answer, select, birdFootYes {a bird’s foot} birdFootNo {pads or hooves, not a bird’s foot} clawsYes {claw marks} clawsNo {no claw marks} xTestYes {an X fit between the pads} xTestNo {an X cross a pad} gaitWalk {a walking trail} gaitTrot {a trotting trail} gaitBounds {groups of four} lineStraight {a straight trail} lineMeandering {a wandering trail} other {this}}, and it fits',
   'clue.trackMisfits':
-    'You saw {answer, select, clawsYes {claw marks} clawsNo {no claw marks} xTestYes {an X fit between the pads} xTestNo {an X cross a pad} gaitWalk {a walking trail} gaitTrot {a trotting trail} gaitBounds {groups of four} lineStraight {a straight trail} lineMeandering {a wandering trail} other {this}}, which its tracks usually don’t show',
+    'You saw {answer, select, birdFootYes {a bird’s foot} birdFootNo {pads or hooves, not a bird’s foot} clawsYes {claw marks} clawsNo {no claw marks} xTestYes {an X fit between the pads} xTestNo {an X cross a pad} gaitWalk {a walking trail} gaitTrot {a trotting trail} gaitBounds {groups of four} lineStraight {a straight trail} lineMeandering {a wandering trail} other {this}}, which its tracks usually don’t show',
   'hint.track':
-    '{feature, select, scale {A coin or your hand beside the print, for its size} length {The print’s length} width {The print’s width} toes {The number of toes} claws {Whether claw marks show} xTest {Whether an X fits between the pads} other {A photo of the whole trail: its pattern and stride}}',
+    '{feature, select, scale {A coin or your hand beside the print, for its size} birdFoot {Whether it is a bird’s foot or a paw or hoof} length {The print’s length} width {The print’s width} toes {The number of toes} claws {Whether claw marks show} xTest {Whether an X fits between the pads} other {A photo of the whole trail: its pattern and stride}}',
   'tracks.print': 'The print',
   'tracks.guide':
     'Hold the phone straight above one clear print, with a coin or your hand beside it.',
@@ -117,10 +117,13 @@ export const en = {
   'tracks.toesHint': 'For hooves, count each half and each dewclaw.',
   'tracks.showX': 'Draw the X',
   'tracks.hideX': 'Hide the X',
+  'tracks.q.birdFoot': 'A bird’s foot: thin toe lines, no pads or hooves?',
   'tracks.q.claws': 'Claw marks in front of the toes?',
   'tracks.q.xTest': 'Does an X fit between the toe pads and the heel pad without crossing them?',
   'tracks.q.gait': 'How are the prints laid out?',
   'tracks.q.line': 'How does the trail run?',
+  'tracks.a.birdFootYes': 'A bird’s foot',
+  'tracks.a.birdFootNo': 'Pads or hooves',
   'tracks.a.clawsYes': 'Claw marks',
   'tracks.a.clawsNo': 'No claw marks',
   'tracks.a.xTestYes': 'The X fits',

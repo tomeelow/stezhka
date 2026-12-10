@@ -1,5 +1,5 @@
 {
-  "edition": 1,
+  "edition": 2,
   "about": "Prints of central Poland, compiled by hand. Lengths and widths are in mm, as the sources give them; where sources differ, the range spans them all. A feature a row leaves out is one no source here states: it counts as an even chance for that species. Toes count every mark: for hooves, each half and each dewclaw.",
   "sources": [
     {
@@ -50,6 +50,41 @@
       "url": "https://miedzyrzec.lublin.lasy.gov.pl/aktualnosci/-/asset_publisher/1M8a/content/poradnik-zimowego-detektywa",
       "licence": "Measurements cited as facts; no text or images reused",
       "attribution": "Adrian Wasiluk, Nadleśnictwo Międzyrzec, 19 January 2017"
+    },
+    {
+      "id": "lp-czyj-to-trop",
+      "title": "Czyj to trop? Klucz do rozpoznawania tropów zwierząt",
+      "url": "https://www.lasy.gov.pl/pl/informacje/publikacje/dla-dzieci-i-mlodziezy/czyj-to-trop/czyj-to-trop-klucz.pdf",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Adam Gełdon, reviewed by Paweł Nasiadka, Centrum Informacyjne Lasów Państwowych, 2019"
+    },
+    {
+      "id": "kampinos-loszak-2",
+      "title": "Tropy na śniegu (Łoszak nr 2)",
+      "url": "https://kampn.gov.pl/pliki-do-pobrania/otworz/a5839a5b-36e4-4131-a3f1-106a05ea6aa2.pdf",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "A. Lewandowska-Dębińska, Kampinoski Park Narodowy, 2010"
+    },
+    {
+      "id": "countryfile-2024",
+      "title": "How to identify animal tracks and footprints",
+      "url": "https://www.countryfile.com/wildlife/how-to-identify/winter-animal-tracks",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Dominic Couzens, Countryfile.com, 12 December 2024"
+    },
+    {
+      "id": "biokids-raccoon",
+      "title": "Tracks key: larger, 5 front and 5 back",
+      "url": "https://biokids.umich.edu/guides/tracks_and_sign/tracks_key/tracks_mammal/tracks_m_set5",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "BioKIDS, The Regents of the University of Michigan"
+    },
+    {
+      "id": "cornell-ipm-rodents",
+      "title": "Mouse and Rat Biology and Behavior",
+      "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Cornell Integrated Pest Management, Cornell CALS"
     }
   ],
   "prints": [
@@ -57,7 +92,10 @@
       "taxonId": "vulpes-vulpes",
       "lengthMm": [50, 50],
       "widthMm": [30, 40],
-      "toes": { "usual": [4], "sometimes": [] },
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
       "claws": "show",
       "line": ["straight"],
       "cite": [
@@ -69,8 +107,17 @@
           "source": "lp-kartuzy-2016",
           "says": "dłuższe (5 cm) i węższe (3 cm); odciska również w śniegu pazury"
         },
-        { "source": "lp-miedzyrzec-2017", "says": "Na odcisku widać również pazury" }
-      ]
+        {
+          "source": "lp-miedzyrzec-2017",
+          "says": "Na odcisku widać również pazury"
+        },
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "wyraźny X między opuszkami; odległość między tropami 30–40 cm"
+        }
+      ],
+      "strideMm": [300, 400],
+      "xTest": "fits"
     },
     {
       "taxonId": "canis-lupus",
@@ -109,7 +156,10 @@
       "taxonId": "felis-catus",
       "lengthMm": [35, 35],
       "widthMm": [40, 40],
-      "toes": { "usual": [4], "sometimes": [] },
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
       "claws": "rarely",
       "cite": [
         {
@@ -122,7 +172,10 @@
       "taxonId": "meles-meles",
       "lengthMm": [50, 50],
       "widthMm": [null, 65],
-      "toes": { "usual": [5], "sometimes": [] },
+      "toes": {
+        "usual": [5],
+        "sometimes": []
+      },
       "claws": "may",
       "cite": [
         {
@@ -135,7 +188,10 @@
       "taxonId": "lutra-lutra",
       "lengthMm": [60, 90],
       "widthMm": [50, 70],
-      "toes": { "usual": [5], "sometimes": [4] },
+      "toes": {
+        "usual": [5],
+        "sometimes": [4]
+      },
       "claws": "rarely",
       "cite": [
         {
@@ -146,22 +202,38 @@
     },
     {
       "taxonId": "martes-martes",
-      "lengthMm": [40, 40],
+      "lengthMm": [40, 45],
       "widthMm": [35, 35],
-      "toes": { "usual": [4, 5], "sometimes": [] },
+      "toes": {
+        "usual": [4, 5],
+        "sometimes": []
+      },
       "claws": "may",
       "cite": [
         {
           "source": "woodland-trust-2022",
           "says": "4cm long, 3.5cm wide; five toes in a star shape, though often only four show; claw marks may be visible"
+        },
+        {
+          "source": "kampinos-loszak-2",
+          "says": "Odciski kuny leśnej i domowej mają długość 4-4,5 cm (na śniegu są prawie dwa razy dłuższe)"
+        },
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "układ tropów najczęściej dwójkowy, długość skoków 60–100 cm"
         }
-      ]
+      ],
+      "strideMm": [600, 1000],
+      "gait": ["bounds"]
     },
     {
       "taxonId": "mustela-erminea",
       "lengthMm": [22, 22],
       "widthMm": [20, 20],
-      "toes": { "usual": [4, 5], "sometimes": [] },
+      "toes": {
+        "usual": [4, 5],
+        "sometimes": []
+      },
       "claws": "may",
       "cite": [
         {
@@ -174,7 +246,10 @@
       "taxonId": "mustela-nivalis",
       "lengthMm": [13, 13],
       "widthMm": [10, 10],
-      "toes": { "usual": [4, 5], "sometimes": [] },
+      "toes": {
+        "usual": [4, 5],
+        "sometimes": []
+      },
       "claws": "may",
       "cite": [
         {
@@ -187,7 +262,10 @@
       "taxonId": "neogale-vison",
       "lengthMm": [25, 25],
       "widthMm": [30, 30],
-      "toes": { "usual": [4, 5], "sometimes": [] },
+      "toes": {
+        "usual": [4, 5],
+        "sometimes": []
+      },
       "claws": "may",
       "cite": [
         {
@@ -200,7 +278,10 @@
       "taxonId": "erinaceus-roumanicus",
       "lengthMm": [25, 25],
       "widthMm": [30, 30],
-      "toes": { "usual": [4], "sometimes": [5] },
+      "toes": {
+        "usual": [4],
+        "sometimes": [5]
+      },
       "claws": "rarely",
       "note": "The source describes the West European hedgehog; Warsaw's is the Northern white-breasted, with feet of the same build.",
       "cite": [
@@ -214,7 +295,10 @@
       "taxonId": "sciurus-vulgaris",
       "lengthMm": [35, 45],
       "widthMm": [25, 35],
-      "toes": { "usual": [5], "sometimes": [] },
+      "toes": {
+        "usual": [5],
+        "sometimes": []
+      },
       "claws": "show",
       "gait": ["bounds"],
       "cite": [
@@ -244,7 +328,10 @@
       "lengthMm": [50, 50],
       "widthMm": [30, 30],
       "strideMm": [null, 2000],
-      "toes": { "usual": [4], "sometimes": [] },
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
       "gait": ["bounds"],
       "cite": [
         {
@@ -258,7 +345,10 @@
       "lengthMm": [40, 50],
       "widthMm": [30, 40],
       "strideMm": [600, 800],
-      "toes": { "usual": [2], "sometimes": [4] },
+      "toes": {
+        "usual": [2],
+        "sometimes": [4]
+      },
       "gait": ["walk"],
       "cite": [
         {
@@ -283,7 +373,10 @@
       "taxonId": "dama-dama",
       "lengthMm": [70, 70],
       "widthMm": [50, 50],
-      "toes": { "usual": [2], "sometimes": [] },
+      "toes": {
+        "usual": [2],
+        "sometimes": []
+      },
       "cite": [
         {
           "source": "woodland-trust-2022",
@@ -295,14 +388,23 @@
       "taxonId": "cervus-elaphus",
       "lengthMm": [60, 100],
       "widthMm": [50, 80],
-      "toes": { "usual": [2], "sometimes": [4] },
+      "toes": {
+        "usual": [2],
+        "sometimes": [4]
+      },
       "cite": [
         {
           "source": "wwf-pl-slady",
           "says": "długość (bez raciczek) 6-10 cm, szerokość 5-8 cm; raciczki odbijają się jedynie w głębokim śniegu"
         },
-        { "source": "lp-lekcja-tropy", "says": "długości ok. 8,5 cm i szerokości ok. 7 cm" },
-        { "source": "woodland-trust-2022", "says": "Red deer: 9cm long, 7cm wide" }
+        {
+          "source": "lp-lekcja-tropy",
+          "says": "długości ok. 8,5 cm i szerokości ok. 7 cm"
+        },
+        {
+          "source": "woodland-trust-2022",
+          "says": "Red deer: 9cm long, 7cm wide"
+        }
       ]
     },
     {
@@ -310,7 +412,10 @@
       "lengthMm": [40, 90],
       "widthMm": [40, 90],
       "strideMm": [null, 800],
-      "toes": { "usual": [4], "sometimes": [] },
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
       "cite": [
         {
           "source": "wwf-pl-slady",
@@ -319,6 +424,143 @@
         {
           "source": "lp-kartuzy-2016",
           "says": "5-8 cm długości i 4-6 cm szerokości; krótsze kroki niż jeleń (80 cm)"
+        }
+      ]
+    },
+    {
+      "taxonId": "canis-familiaris",
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
+      "claws": "show",
+      "xTest": "crosses",
+      "gait": ["trot"],
+      "line": ["meandering"],
+      "note": "Size and shape vary with the breed; a large dog's print can match a wolf's.",
+      "cite": [
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "trop bardziej okrągły niż wydłużony; poprowadzone linie mocno przecinają opuszki; duża zmienność wielkości i kształtu tropu w zależności od rasy; ciąg tropów psa często jest chaotyczny, nawracający; duże rasy psów mogą pozostawiać tropy takie same jak wilki"
+        }
+      ]
+    },
+    {
+      "taxonId": "nyctereutes-procyonoides",
+      "strideMm": [300, 300],
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
+      "claws": "show",
+      "note": "Toes spread like rays, so the print is wider than it is long.",
+      "cite": [
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "opuszki palcowe ułożone promieniście (trop szerszy niż dłuższy), trop tylnej łapy podobny do lisa; odległość między tropami około 30 cm"
+        }
+      ]
+    },
+    {
+      "taxonId": "alces-alces",
+      "lengthMm": [150, 150],
+      "widthMm": [null, 150],
+      "toes": {
+        "usual": [4],
+        "sometimes": []
+      },
+      "cite": [
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "Czy trop ma długość około 15 cm? – Łoś; raciczki odbijają się nawet na płytkim podłożu"
+        },
+        {
+          "source": "kampinos-loszak-2",
+          "says": "Trop dorosłego osobnika może mieć 20 cm długości (racice i raciczki) i 15 cm szerokości"
+        }
+      ]
+    },
+    {
+      "taxonId": "castor-fiber",
+      "lengthMm": [45, 150],
+      "toes": {
+        "usual": [5],
+        "sometimes": []
+      },
+      "note": "The hind foot is nearly three times the front; a broad tail may smear the prints.",
+      "cite": [
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "Czy trop ma odbite pięć palców; tylnej długość do 15 cm (u młodych osobników mniej), przedniej łapy około 5 cm; tropy tworzą linię łamaną, palce skierowane do wewnątrz"
+        }
+      ]
+    },
+    {
+      "taxonId": "martes-foina",
+      "lengthMm": [40, 45],
+      "strideMm": [600, 1000],
+      "gait": ["bounds"],
+      "note": "Toe pads show clearly; the pine marten's furred soles blur them.",
+      "cite": [
+        {
+          "source": "kampinos-loszak-2",
+          "says": "Odciski kuny leśnej i domowej mają długość 4-4,5 cm (na śniegu są prawie dwa razy dłuższe)"
+        },
+        {
+          "source": "lp-czyj-to-trop",
+          "says": "Czy trop ma odbite pięć palców przynajmniej na jednej parze kończyn? – Kuna; u kuny domowej są wyraźnie odbite opuszki palcowe; układ tropów najczęściej dwójkowy, długość skoków 60–100 cm"
+        }
+      ],
+      "toes": {
+        "usual": [5],
+        "sometimes": []
+      }
+    },
+    {
+      "taxonId": "mustela-putorius",
+      "lengthMm": [35, 40],
+      "cite": [
+        {
+          "source": "kampinos-loszak-2",
+          "says": "tchórza – 3,5-4 cm (na śniegu ok. 6 cm)"
+        }
+      ]
+    },
+    {
+      "taxonId": "phasianus-colchicus",
+      "lengthMm": [60, 80],
+      "cite": [
+        {
+          "source": "countryfile-2024",
+          "says": "The pheasant is large and heavy, so its print is clear and even. 6-8cm long."
+        }
+      ]
+    },
+    {
+      "taxonId": "procyon-lotor",
+      "lengthMm": [25, 102],
+      "widthMm": [25, 64],
+      "toes": {
+        "usual": [5],
+        "sometimes": []
+      },
+      "claws": "show",
+      "note": "The front print looks like a small hand; the hind print is much longer.",
+      "cite": [
+        {
+          "source": "biokids-raccoon",
+          "says": "5 front toes; 5 back toes; You can usually see the claws on raccoon tracks. Their front feet are between 1 and 2.5 inches in width and length, but their back feet are a bit longer (up to 4 inches long)."
+        }
+      ]
+    },
+    {
+      "taxonId": "rattus-norvegicus",
+      "lengthMm": [19, 32],
+      "note": "Adults may leave a wavy tail line between the prints.",
+      "cite": [
+        {
+          "source": "cornell-ipm-rodents",
+          "says": "measuring from 3/4 to 1 ¼ inches in length, depending on whether it's the front or back paw"
         }
       ]
     }

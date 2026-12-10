@@ -60,10 +60,12 @@ export type KeyAnswer<Q extends KeyQuestion = KeyQuestion> = (typeof TREE_KEY)[Q
 export const KEY_QUESTIONS = Object.keys(TREE_KEY) as KeyQuestion[];
 
 /**
- * What the user can see in a print or a trail, with fixed answers: claw marks, whether an
- * X fits between the pads, the trail's pattern and line. Counts and lengths are measured.
+ * What the user can see in a print or a trail, with fixed answers: a bird's foot, claw
+ * marks, whether an X fits between the pads, the trail's pattern and line. Counts and
+ * lengths are measured.
  */
 export const TRACK_KEY = {
+  birdFoot: ['yes', 'no'],
   claws: ['yes', 'no'],
   xTest: ['yes', 'no'],
   gait: ['walk', 'trot', 'bounds'],

@@ -38,7 +38,7 @@ test('a print measured beside a coin becomes a page with its clues beside the me
   await page.goto('/#/tracks');
   await expect(page.getByRole('heading', { level: 1, name: 'Tracks' })).toBeVisible();
   // The key says which animals it can't weigh yet, rather than leaving them out silently
-  await expect(page.getByText(/no cited measurements yet for/)).toContainText('Domestic Dog');
+  await expect(page.getByText(/no cited measurements yet for/)).toContainText('Mallard');
 
   await page.locator('input[type=file]').first().setInputFiles({
     name: 'IMG_0002.jpg',
@@ -74,6 +74,15 @@ test('a print measured beside a coin becomes a page with its clues beside the me
     .getByRole('group', { name: 'Claw marks in front of the toes?' })
     .getByRole('button', { name: 'Claw marks', exact: true })
     .click();
+  // Not a bird's foot: the birds the key has no row for stop holding the answer back
+  await page
+    .getByRole('group', { name: /A bird’s foot/ })
+    .getByRole('button', { name: 'Pads or hooves' })
+    .click();
+  await page
+    .getByRole('group', { name: /Does an X fit/ })
+    .getByRole('button', { name: 'The X fits' })
+    .click();
   await expect(
     page.getByRole('status').filter({ hasText: 'From your measurements alone' }),
   ).toContainText('Red Fox');
@@ -81,23 +90,12 @@ test('a print measured beside a coin becomes a page with its clues beside the me
 
   await page.getByRole('button', { name: 'Save to the journal' }).click();
   await expect(page).toHaveURL(/#\/find\//);
-  // Whatever the answer, it shows the measurement it came from
-  const length = page.getByText('50 mm, measured').first();
   const why = page.getByRole('region', { name: 'Why we think so' });
-  const unknown = page.getByRole('region', { name: 'I don’t know' });
-  await expect(why.or(unknown)).toBeVisible();
-  if (await why.isVisible()) {
-    await expect(why.getByText(/Length 5 cm, within its range/).first()).toBeVisible();
-    await expect(length).toBeVisible();
-    await expect(why.getByText('Something else')).toBeVisible();
-  } else {
-    await expect(unknown.getByRole('listitem').first()).toBeVisible();
-    // "I don't know" still keeps the evidence in view, to check again later
-    await expect(unknown.getByText('What you recorded')).toBeVisible();
-    await expect(length).toBeVisible();
-    await expect(unknown.getByText('Claw marks', { exact: true })).toBeVisible();
-    await expect(unknown.getByRole('img', { name: 'Your photo' })).toBeVisible();
-  }
+  await expect(why.getByText('Red Fox').first()).toBeVisible();
+  await expect(why.getByText(/Length 5 cm, within its range/).first()).toBeVisible();
+  await expect(page.getByText('50 mm, measured').first()).toBeVisible();
+  await expect(why.getByText('Something else')).toBeVisible();
+  await expect(page.getByRole('img', { name: 'Your photo' })).toBeVisible();
 });
 
 test('a tilted photo, where the coin is an oval, gets a warning', async ({ page }) => {
@@ -127,4 +125,8 @@ test('with no scale there are no sizes: toes and what you see still count', asyn
   await page.getByRole('button', { name: 'Save to the journal' }).click();
   await expect(page).toHaveURL(/#\/find\//);
   await expect(page.getByText(/Length .* cm/)).toHaveCount(0);
+  // Two marks alone can't be told from a bird's: "I don't know" keeps the evidence in view
+  const unknown = page.getByRole('region', { name: 'I don’t know' });
+  await expect(unknown.getByText('What you recorded')).toBeVisible();
+  await expect(unknown.getByText(/Whether it is a bird’s foot/)).toBeVisible();
 });
