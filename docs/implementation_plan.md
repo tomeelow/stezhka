@@ -448,8 +448,8 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 
 - [ ] Airplane-mode walkthrough of Listen, Tracks and the journal on both real phones
 - [ ] Accessibility:
-  - axe through Playwright: zero serious violations
-  - touch-target check: everything at least 44 px
+  - axe through Playwright: zero serious violations. Done in `e2e/a11y.spec.ts`: every page in English and Ukrainian, and a saved find's page, against WCAG 2.2 A/AA.
+  - touch-target check: everything at least 44 px. Done: every page, and the Listen, Snap, Tracks and journal flows, through `e2e/targets.ts`.
   - manual VoiceOver and TalkBack pass
 - [ ] Performance budget (numbers set in Phase 0):
   - first-load size
@@ -636,3 +636,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Tracks: print photo with scale from a coin (fitted ellipse, tilt warning), a palm or a ruler; pencil length and width lines in cm, toe taps, an X overlay; claws, X-test, gait, line and stride; a cited table of 18 species' prints; a soft-likelihood scorer through `identify()` that counts species without a row as "something else" (ADR-006); "what would help" picks the telling feature; "I don't know" pages now list the evidence recorded. Missing rows (dog first) and the field test pending | `feat/tracks` |
 | 2026-12-10 | Tracks table, edition 2: cited rows for domestic dog, raccoon dog, moose, beaver, stone marten, polecat and pheasant (State Forests' "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile); fox gains its X-test and stride. The fox/dog and marten split tests replace their `todo`s. Then raccoon and brown rat (BioKIDS, Cornell IPM), and a "bird's foot?" question that weighs every species by its pack group, so the 10 birds without rows stop holding mammal prints at "I don't know" (ADR-006). A find page now shows a photo no clue points at (a measured print's), in its true proportions | `feat/tracks-more-rows` |
 | 2026-12-10 | Tracks table, edition 3: the rock dove's length from BioKIDS' bird key ("a little over 2 inches"), the same species as America's pigeon. 9 birds still have no size from any source found; a test checks a 5 cm bird's print ranks the pigeon first | `feat/tracks-pigeon-row` |
+| 2026-12-10 | axe through Playwright (`@axe-core/playwright`, dev only): no serious or critical WCAG 2.2 A/AA violation on any page in either language, nor on a find page. A check with an unlabelled button and an image without alt confirmed it catches them. The manual VoiceOver and TalkBack pass remains | `feat/a11y-axe` |
