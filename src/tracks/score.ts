@@ -19,7 +19,7 @@ import type { Print, Span, TrackTable } from './schema';
  * cited print, through the shared scorer. Pure, so it is tested without a camera.
  */
 
-export const SIZES = ['length', 'width', 'stride'] as const;
+export const SIZES = ['length', 'width', 'stride', 'straddle'] as const;
 export type Size = (typeof SIZES)[number];
 
 export interface Measurements {
@@ -27,12 +27,14 @@ export interface Measurements {
   length: number | null;
   width: number | null;
   stride: number | null;
+  straddle: number | null;
   toes: number | null;
 }
 export const NOTHING_MEASURED: Measurements = {
   length: null,
   width: null,
   stride: null,
+  straddle: null,
   toes: null,
 };
 
@@ -316,7 +318,12 @@ function differ(a: Print, b: Print, feature: Exclude<Feature, 'scale' | 'birdFoo
     case 'xTest':
       return !!a.xTest && !!b.xTest && a.xTest !== b.xTest;
     case 'trail':
-      return disjoint(a.gait, b.gait) || disjoint(a.line, b.line) || apart(a.strideMm, b.strideMm);
+      return (
+        disjoint(a.gait, b.gait) ||
+        disjoint(a.line, b.line) ||
+        apart(a.strideMm, b.strideMm) ||
+        apart(a.straddleMm, b.straddleMm)
+      );
   }
 }
 

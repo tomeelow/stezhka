@@ -79,6 +79,7 @@ export function Tracks() {
   const [toes, setToes] = useState<number | null>(null);
   const [ruler, setRuler] = useState({ length: '', width: '' });
   const [stride, setStride] = useState('');
+  const [straddle, setStraddle] = useState('');
   const [answers, setAnswers] = useState<TrackAnswers>({});
   const [showX, setShowX] = useState(false);
   const [problem, setProblem] = useState<string | null>(null);
@@ -98,6 +99,7 @@ export function Tracks() {
     length: mode === 'ruler' ? typedMm(ruler.length) : lineMm(lengthLine),
     width: mode === 'ruler' ? typedMm(ruler.width) : lineMm(widthLine),
     stride: typedMm(stride),
+    straddle: typedMm(straddle),
     toes,
   };
 
@@ -361,6 +363,7 @@ export function Tracks() {
           <AnswerRow key={question} question={question} answers={answers} onChange={setAnswers} />
         ))}
         <CmField label={t('tracks.strideCm')} value={stride} onChange={setStride} />
+        <CmField label={t('tracks.straddleCm')} value={straddle} onChange={setStraddle} />
       </details>
 
       <FitsSoFar measured={measured} answers={answers} told={told} locale={locale} />

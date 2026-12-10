@@ -65,7 +65,7 @@ export const en = {
   'hint.closerPhoto': 'A sharper photo of one part, close up',
   'hint.otherPart': 'A photo of another part: the buds as well as the bark',
   'clue.trackSize':
-    '{measure, select, length {Length} width {Width} other {Stride}} {cm, number} cm, {fit, select, inside {within its range} edge {at the edge of its range} other {outside its range}}',
+    '{measure, select, length {Length} width {Width} straddle {Trail width} other {Stride}} {cm, number} cm, {fit, select, inside {within its range} edge {at the edge of its range} other {outside its range}}',
   'clue.trackToes':
     '{count, plural, one {# toe} other {# toes}}, {fit, select, usual {as its prints show} sometimes {as only some of its prints show} other {unlike its prints}}',
   'clue.trackFits':
@@ -73,7 +73,7 @@ export const en = {
   'clue.trackMisfits':
     'You saw {answer, select, birdFootYes {a bird’s foot} birdFootNo {pads or hooves, not a bird’s foot} clawsYes {claw marks} clawsNo {no claw marks} xTestYes {an X fit between the pads} xTestNo {an X cross a pad} gaitWalk {a walking trail} gaitTrot {a trotting trail} gaitBounds {groups of four} lineStraight {a straight trail} lineMeandering {a wandering trail} other {this}}, which its tracks usually don’t show',
   'hint.track':
-    '{feature, select, scale {A coin or your hand beside the print, for its size} birdFoot {Whether it is a bird’s foot or a paw or hoof} length {The print’s length} width {The print’s width} toes {The number of toes} claws {Whether claw marks show} xTest {Whether an X fits between the pads} other {A photo of the whole trail: its pattern and stride}}',
+    '{feature, select, scale {A coin or your hand beside the print, for its size} birdFoot {Whether it is a bird’s foot or a paw or hoof} length {The print’s length} width {The print’s width} toes {The number of toes} claws {Whether claw marks show} xTest {Whether an X fits between the pads} other {A photo of the whole trail: its pattern, stride and width}}',
   'tracks.print': 'The print',
   'tracks.guide':
     'Hold the phone straight above one clear print, with a coin or your hand beside it.',
@@ -139,6 +139,8 @@ export const en = {
   'tracks.trailTake': 'Photograph the trail',
   'tracks.trailAlt': 'Your photo of the trail',
   'tracks.strideCm': 'Stride in cm, from one print to the next of the same foot',
+  'tracks.straddleCm':
+    'Trail width in cm, from the outer edge of the left prints to the outer edge of the right',
   'tracks.fits': 'From your measurements alone',
   'tracks.fitsNone': 'Nothing in the key fits all of that.',
   'tracks.uncovered':
@@ -147,7 +149,7 @@ export const en = {
   'tracks.saveFailed': 'The find couldn’t be saved: {reason}',
   'find.recorded': 'What you recorded',
   'evidence.named':
-    '{name, select, length {Length} width {Width} stride {Stride} toes {Toes} other {Measured}}',
+    '{name, select, length {Length} width {Width} stride {Stride} straddle {Trail width} toes {Toes} other {Measured}}',
   'evidence.observation': 'What you saw',
   'key.title': 'What can you see?',
   'key.intro':

@@ -127,7 +127,7 @@ Both run in one Web Worker (`src/listen/birdnet.worker.ts`) on the WebAssembly b
 
 ## ADR-006 — Tracks: a scoring key over a cited table of prints
 
-**Status:** proposed (2026-12-10); the table covers 28 of the 37 species Tracks may meet (edition 3).
+**Status:** proposed (2026-12-10); the table covers 28 of the 37 species Tracks may meet (edition 4, which adds trail widths).
 
 **Context.** There is no open model or dataset of central-European prints, and a print's measurements are what a tracker reasons from anyway, so they can be the clues as well as the score.
 

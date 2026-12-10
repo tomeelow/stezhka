@@ -22,6 +22,8 @@ export const print = z.object({
   widthMm: span.optional(),
   /** From one print to the next of the same foot */
   strideMm: span.optional(),
+  /** Across the trail, from the outer edge of the left prints to the outer edge of the right */
+  straddleMm: span.optional(),
   /** Marks counted in one print: hooves count each half and each dewclaw */
   toes: z.object({ usual: z.array(toeCount).min(1), sometimes: z.array(toeCount) }).optional(),
   claws: z.enum(['show', 'may', 'rarely']).optional(),

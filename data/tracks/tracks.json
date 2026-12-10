@@ -1,5 +1,5 @@
 {
-  "edition": 3,
+  "edition": 4,
   "about": "Prints of central Poland, compiled by hand. Lengths and widths are in mm, as the sources give them; where sources differ, the range spans them all. A feature a row leaves out is one no source here states: it counts as an even chance for that species. Toes count every mark: for hooves, each half and each dewclaw.",
   "sources": [
     {
@@ -92,6 +92,20 @@
       "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior",
       "licence": "Measurements cited as facts; no text or images reused",
       "attribution": "Cornell Integrated Pest Management, Cornell CALS"
+    },
+    {
+      "id": "nps-carnivore-tracking",
+      "title": "Carnivore Tracking in Washington’s National Parks",
+      "url": "https://home.nps.gov/mora/planyourvisit/upload/Carnivore-Tracks-12-20-21_508.pdf",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Mount Rainier National Park, National Park Service, 2021"
+    },
+    {
+      "id": "alberta-kananaskis-2020",
+      "title": "Winter Ecology Tracking Booklet: most common found tracks in Kananaskis Country",
+      "url": "https://albertaparks.ca/media/6496571/2020-animal-tracks-booklet.pdf",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Alberta Parks, 2020"
     }
   ],
   "prints": [
@@ -121,9 +135,14 @@
         {
           "source": "lp-czyj-to-trop",
           "says": "wyraźny X między opuszkami; odległość między tropami 30–40 cm"
+        },
+        {
+          "source": "nps-carnivore-tracking",
+          "says": "Cascade Red Fox (Vulpes vulpes cascadensis) … Direct Register Walk … Trail width: 2⅞–6 inches (6⅕–15⅕ cm) … Direct Register and Side Trot … Trail width: 2¼–6⅜ inches (5⁷⁄₁₀–16 cm)"
         }
       ],
       "strideMm": [300, 400],
+      "straddleMm": [57, 160],
       "xTest": "fits"
     },
     {
@@ -131,6 +150,7 @@
       "lengthMm": [80, 130],
       "widthMm": [65, 110],
       "strideMm": [1100, null],
+      "straddleMm": [125, 230],
       "claws": "show",
       "xTest": "fits",
       "gait": ["trot"],
@@ -143,6 +163,14 @@
         {
           "source": "lp-miedzyrzec-2017",
           "says": "długość 8-13 cm, szerokość 6,5-11 cm; poduszki palcowe (litera X); przednie pazury wyraźniej odbite; ciąg tropów w jednej linii"
+        },
+        {
+          "source": "nps-carnivore-tracking",
+          "says": "Gray Wolf (Canis lupus) … Direct Register and Overstep Walk … Trail width: 4⅞–9⅛ inches (12½–23 cm) … Side Trot … Trail width: 4⅞–9⅛ inches (12½–23 cm)"
+        },
+        {
+          "source": "alberta-kananaskis-2020",
+          "says": "WOLF … Straddle: 16-18 cm"
         }
       ]
     },
@@ -472,6 +500,7 @@
       "taxonId": "alces-alces",
       "lengthMm": [150, 150],
       "widthMm": [null, 150],
+      "straddleMm": [230, 260],
       "toes": {
         "usual": [4],
         "sometimes": []
@@ -484,6 +513,10 @@
         {
           "source": "kampinos-loszak-2",
           "says": "Trop dorosłego osobnika może mieć 20 cm długości (racice i raciczki) i 15 cm szerokości"
+        },
+        {
+          "source": "alberta-kananaskis-2020",
+          "says": "MOOSE … Straddle: 23-26 cm"
         }
       ]
     },
