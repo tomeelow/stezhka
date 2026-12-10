@@ -68,7 +68,8 @@ describe('the committed species pack', () => {
 });
 
 describe('the sensitive list', () => {
-  // Agreed 2026-12-09. Removing a species from it is a safety decision, not a refactor.
+  // Agreed 2026-12-09, spring breeders 2026-12-10.
+  // Removing a species from it is a safety decision, not a refactor.
   it('keeps every agreed species', () => {
     expect(SENSITIVE).toEqual(
       expect.arrayContaining([
@@ -84,6 +85,22 @@ describe('the sensitive list', () => {
         'Alcedo atthis',
         'Cinclus cinclus',
         'Gavia arctica',
+        // Spring breeders, agreed 2026-12-10: rare or persecuted nesters, ground nesters lost
+        // to mowing or trampling, and colonies that photographers crowd
+        'Ciconia nigra',
+        'Clanga pomarina',
+        'Pandion haliaetus',
+        'Milvus migrans',
+        'Pernis apivorus',
+        'Circus pygargus',
+        'Crex crex',
+        'Botaurus stellaris',
+        'Nycticorax nycticorax',
+        'Limosa limosa',
+        'Numenius arquata',
+        'Sternula albifrons',
+        'Merops apiaster',
+        'Upupa epops',
         'Canis lupus',
         'Lynx lynx',
         'Lutra lutra',
