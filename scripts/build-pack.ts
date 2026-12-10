@@ -1,8 +1,10 @@
 /**
- * Builds the winter species pack for Warsaw and central Poland into data/pack/pack.json.
+ * Builds the species pack for Warsaw and central Poland into data/pack/pack.json.
  *
- * - Birds: every bird the BirdNET+ geomodel scores at or above the winter threshold at one
- *   of the region's points; names from BirdNET's taxonomy.
+ * - Birds: every bird the BirdNET+ geomodel scores at or above the winter threshold, or over
+ *   a run of spring weeks at or above the spring threshold, at the best of the region's
+ *   points; names from BirdNET's taxonomy. Presence is kept for all 48 weeks, so a migrant
+ *   in the pack is still down-weighted out of season.
  * - Mammals (for Tracks): the hand list in data/pack-sources/mammals.ts; presence from
  *   the geomodel; names from the taxonomy or, where it has none, picked from Wikidata.
  * - Trees: the hand list in data/pack-sources/trees.ts, present all year; names picked
@@ -21,7 +23,14 @@ import { BIRDS, EXCLUDED_BIRDS } from '../data/pack-sources/birds.ts';
 import { MAMMALS } from '../data/pack-sources/mammals.ts';
 import { SENSITIVE } from '../data/pack-sources/sensitive.ts';
 import { TREE_KEYS, TREES } from '../data/pack-sources/trees.ts';
-import { REGION, WINTER_BIRD_THRESHOLD, WINTER_WEEKS } from '../src/config/region.ts';
+import {
+  REGION,
+  SPRING_BIRD_THRESHOLD,
+  SPRING_RUN_WEEKS,
+  SPRING_WEEKS,
+  WINTER_BIRD_THRESHOLD,
+  WINTER_WEEKS,
+} from '../src/config/region.ts';
 import {
   pack as packSchema,
   SKETCHES,
@@ -129,6 +138,17 @@ async function regionalPresence(): Promise<Map<string, number[]>> {
 const round3 = (value: number) => Math.round(value * 1000) / 1000;
 const winterMean = (presence: number[]) =>
   WINTER_WEEKS.reduce((sum, week) => sum + (presence[week - 1] ?? 0), 0) / WINTER_WEEKS.length;
+/** The best mean over SPRING_RUN_WEEKS consecutive spring weeks */
+const springRun = (presence: number[]) =>
+  Math.max(
+    ...SPRING_WEEKS.slice(0, SPRING_WEEKS.length - SPRING_RUN_WEEKS + 1).map(
+      (_, start) =>
+        SPRING_WEEKS.slice(start, start + SPRING_RUN_WEEKS).reduce(
+          (sum, week) => sum + (presence[week - 1] ?? 0),
+          0,
+        ) / SPRING_RUN_WEEKS,
+    ),
+  );
 
 // --- Names ---------------------------------------------------------------------------------
 
@@ -174,7 +194,7 @@ const birds = [...presence]
     return (
       row?.taxon_group === 'Aves' &&
       !EXCLUDED_BIRDS.includes(latin) &&
-      winterMean(weeks) >= WINTER_BIRD_THRESHOLD
+      (winterMean(weeks) >= WINTER_BIRD_THRESHOLD || springRun(weeks) >= SPRING_BIRD_THRESHOLD)
     );
   })
   .map(([latin]) => latin);
@@ -201,7 +221,8 @@ for (const latin of birds) {
   });
 }
 for (const latin of Object.keys(BIRDS)) {
-  if (!birds.includes(latin)) errors.push(`${latin}: in birds.ts but below the winter threshold`);
+  if (!birds.includes(latin))
+    errors.push(`${latin}: in birds.ts but below the winter and spring thresholds`);
 }
 
 for (const [latin, curation] of Object.entries(MAMMALS)) {

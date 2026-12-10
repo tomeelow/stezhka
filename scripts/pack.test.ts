@@ -2,7 +2,9 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { SENSITIVE } from '../data/pack-sources/sensitive.ts';
+import { PRIOR } from '../src/config/identify.ts';
 import { REGION } from '../src/config/region.ts';
+import { placeAndSeason } from '../src/identify/prior.ts';
 import { pack as packSchema, type Pack } from '../src/pack/schema.ts';
 import { packProblems } from '../src/pack/validate.ts';
 import { ROOT, sha256 } from './lib/download.ts';
@@ -36,6 +38,27 @@ describe('the committed species pack', () => {
     for (const group of ['bird', 'mammal', 'tree'] as const) {
       expect(PACK.species.filter((s) => s.group === group).length).toBeGreaterThan(20);
     }
+  });
+
+  it('holds the spring migrants, each weighed by the week it is heard', () => {
+    const oriole = PACK.species.find((s) => s.latin === 'Oriolus oriolus') ?? null;
+    expect(oriole).not.toBeNull();
+    const at = (week: number) => placeAndSeason(oriole, week, PRIOR);
+    // BirdNET week 47 is early December, week 20 late May
+    const december = at(47);
+    const may = at(20);
+    if (december.status !== 'weighted' || may.status !== 'weighted') throw new Error('ruled out');
+    expect(december.clue.message).toBe('clue.seasonRare');
+    expect(december.weight).toBe(PRIOR.minSeasonWeight);
+    expect(may.clue.message).toBe('clue.seasonUsual');
+    expect(may.weight).toBeGreaterThan(20 * december.weight);
+    // A winter resident keeps its place in December
+    const tit = placeAndSeason(
+      PACK.species.find((s) => s.latin === 'Parus major') ?? null,
+      47,
+      PRIOR,
+    );
+    expect(tit.status === 'weighted' && tit.clue.message).toBe('clue.seasonUsual');
   });
 
   it('flags exactly the agreed sensitive species', () => {
