@@ -452,9 +452,9 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
   - touch-target check: everything at least 44 px. Done: every page, and the Listen, Snap, Tracks and journal flows, through `e2e/targets.ts`.
   - manual VoiceOver and TalkBack pass
 - [ ] Performance budget (numbers set in Phase 0):
-  - first-load size
+  - first-load size: the home page shows within 500 KiB gzipped, checked in `e2e/budget.spec.ts`. Measured 425 KiB at the winter release, about half JS and half fonts. Phase 0 never set a number, so this one was set here.
   - time to interactive on a mid-range phone
-  - the model loads only when Listen is first opened
+  - the model loads only when Listen is first opened. Checked in `e2e/budget.spec.ts`: no other page requests anything under `models/`, and opening Listen fetches only the manifest until the user starts it.
 - [ ] Credits page complete; licences audited
 - [x] Notebook export and import tested across a schema migration: a notebook saved under version 1, upgraded, exports and imports whole, and a backup written before place names existed still imports (`src/notebook/backup.test.ts`)
 
@@ -638,3 +638,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Tracks table, edition 3: the rock dove's length from BioKIDS' bird key ("a little over 2 inches"), the same species as America's pigeon. 9 birds still have no size from any source found; a test checks a 5 cm bird's print ranks the pigeon first | `feat/tracks-pigeon-row` |
 | 2026-12-10 | axe through Playwright (`@axe-core/playwright`, dev only): no serious or critical WCAG 2.2 A/AA violation on any page in either language, nor on a find page. A check with an unlabelled button and an image without alt confirmed it catches them. The manual VoiceOver and TalkBack pass remains | `feat/a11y-axe` |
 | 2026-12-10 | Backup across a schema migration: a version-1 notebook, upgraded, exports and imports whole, and a pre-place-name backup file imports with no place name. Every field added since the first backup format is optional or defaulted, so old files stay readable; removing `placeName`'s default fails the test | `test/backup-across-migration` |
+| 2026-12-10 | Performance budget, the parts a desktop can check: the home page shows within 500 KiB gzipped (425 measured), and the bird model is never requested outside Listen, where only its manifest loads until asked. The 95 KiB `spectrogram-*.js` chunk preloaded on home is React DOM, zod and the mic setup shared with the spikes page; only its name is misleading. Time to interactive waits on a phone | `test/performance-budget` |
