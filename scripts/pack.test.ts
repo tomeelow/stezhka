@@ -143,4 +143,15 @@ describe('packProblems', () => {
       `${tree.id} (${tree.latin}): Ukrainian name has no source`,
     ]);
   });
+
+  it('refuses a plant whose key is silent on what it is or on its leaves', () => {
+    const key = { ...tree.key };
+    delete key.form;
+    delete key.leafShape;
+    const silent: Pack = { ...PACK, species: [{ ...tree, key }] };
+    expect(packProblems(silent)).toEqual([
+      `${tree.id} (${tree.latin}): the plant key doesn't say what kind of plant`,
+      `${tree.id} (${tree.latin}): the plant key doesn't say what its leaves are like`,
+    ]);
+  });
 });

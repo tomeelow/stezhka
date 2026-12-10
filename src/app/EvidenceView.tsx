@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useT } from '../i18n/useT';
 import type { Evidence, EvidenceRef } from '../identify/types';
-import { TRACK_KEY, TREE_KEY, type KeyQuestion, type TrackQuestion } from '../pack/schema';
+import { TRACK_KEY, PLANT_KEY, type KeyQuestion, type TrackQuestion } from '../pack/schema';
 import { answerId } from '../snap/key';
 import { trackAnswerId } from '../tracks/score';
 import type { Media, Observation } from '../notebook/observation';
@@ -174,12 +174,12 @@ function RecordedLabel({ evidence }: { evidence: Evidence }) {
     return <span>{t('evidence.named', { name: evidence.name })}</span>;
   if (evidence.type !== 'observation') return null;
   const { question, answer } = evidence;
-  if (isTreeQuestion(question)) {
-    const fits = TREE_KEY[question].find((a) => a === answer);
+  if (isPlantQuestion(question)) {
+    const fits = PLANT_KEY[question].find((a) => a === answer);
     return fits ? <span>{t(`key.a.${answerId(question, fits)}`)}</span> : null;
   }
   const fits = TRACK_KEY[question].find((a) => a === answer);
   return fits ? <span>{t(`tracks.a.${trackAnswerId(question, fits)}`)}</span> : null;
 }
 
-const isTreeQuestion = (q: KeyQuestion | TrackQuestion): q is KeyQuestion => q in TREE_KEY;
+const isPlantQuestion = (q: KeyQuestion | TrackQuestion): q is KeyQuestion => q in PLANT_KEY;

@@ -28,6 +28,12 @@ export function packProblems(pack: Pack): string[] {
     if (!sourceIds.has(s.presenceSource)) problems.push(`${where}: presence has no source`);
     if (!sketchIds.has(s.sketch)) problems.push(`${where}: sketch has no licence`);
     if (s.presence.every((p) => p === 0)) problems.push(`${where}: never present`);
+    // Unanswered questions say nothing, so a plant silent on these would tie with every
+    // plant that fits them: each says what it is and what its leaves are like
+    if (s.key && !s.key.form)
+      problems.push(`${where}: the plant key doesn't say what kind of plant`);
+    if (s.key && !s.key.leafShape)
+      problems.push(`${where}: the plant key doesn't say what its leaves are like`);
     for (const text of textsOf(s)) {
       if (EDIBILITY.test(text)) problems.push(`${where}: mentions edibility: "${text}"`);
     }

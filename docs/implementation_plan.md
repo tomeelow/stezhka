@@ -30,7 +30,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 | 6 | Tracks in the snow | Winter | in progress |
 | W | Winter release | Winter | in progress |
 | 7 | Spring pack; Listen becomes the main mode | Spring | in progress: waits on a field morning |
-| 8 | Snap: leaves and flowers | Spring | todo |
+| 8 | Snap: leaves and flowers | Spring | in progress |
 | 9 | Dawn chorus recorder | Spring | todo |
 | 10 | Collection with empty silhouettes | Spring | todo |
 | 11 | Insects, butterflies, frogs by sound | Summer–autumn | todo |
@@ -477,9 +477,9 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 
 ## Phase 8 — Snap: leaves and flowers
 
-- [ ] Leaf, flower and fruit organs; framing guidance for each
+- [x] Leaf, flower and fruit organs; framing guidance for each. Built with Phase 5's capture: each part has its own framing line and goes to Pl@ntNet as its organ (buds as `auto`). The key now opens the questions for the part being photographed
 - [ ] Pack: common shrubs and wildflowers of central Poland
-- [ ] The key grows leaf and flower questions
+- [x] The key grows leaf and flower questions. One plant key (ADR-004): what kind of plant, twig and bark, leaves (arrangement, shape, edge) and flowers (shape, petals, colour), in groups on the Snap page; all 26 trees answer the new questions, and the pack build requires every plant to say what kind it is and what its leaves are like. Tested: leaves narrow the trees in summer as buds do in winter, and the flower colour separates trees with the same leaves
 
 **Done when:** a field test of about 20 plants in leaf or flower is in the log.
 
@@ -649,3 +649,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Overlapping singers: events split by when each bird sang (nesting or Jaccard ≥ 0.5 keeps one sound together), one circle and identification per singer, a second singer's name written under its circle; a session summary with species and song counts in both languages. Property-tested over random events; the e2e test checks the summary after the Great Tit fixture | `feat/listen-singers` |
 | 2026-12-10 | Spring evaluation: 200 recordings of 40 spring birds; both sets rescored per singer; the Wren and Reed Bunting found under xeno-canto's genus; calibration refitted on both seasons (T=1.09 → 1.07, numbers unchanged). Spring 59% top-1, 79% answered, 74% right when answering; winter 62%, 82%, 76%. Dawn choruses are the main spring failure. xeno-canto's odd 502 is retried | `feat/listen-spring-eval` |
 | 2026-12-10 | Sensitive list: 14 spring breeders added (Black Stork, Lesser Spotted Eagle, Osprey, Black Kite, Honey Buzzard, Montagu's Harrier, Corncrake, Bittern, Night Heron, Black-tailed Godwit, Curlew, Little Tern, Bee-eater, Hoopoe), 31 in all; agreed with the user | `feat/sensitive-spring-breeders` |
+| 2026-12-10 | Plant key: the winter tree key becomes one key for every plant, with what kind of plant it is plus leaf and flower questions, grouped on the Snap page and opened by the part photographed. All 26 trees answer them; a plant that doesn't say what it is or what its leaves are like fails the build. Identifier version `plant-key-2` | `feat/plant-key` |

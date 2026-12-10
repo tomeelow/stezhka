@@ -805,6 +805,20 @@ button {
   flex-direction: column;
   gap: var(--space-xs);
 }
+/* details won't lay out as flex everywhere, so the rows space themselves */
+.key-group .key-row + .key-row {
+  margin-top: var(--space-m);
+}
+/* A closed group must still read as something to open */
+.key-group summary::after {
+  content: '+';
+  margin-inline-start: var(--space-s);
+  font-weight: 400;
+}
+.key-group[open] summary::after {
+  content: '−';
+}
+.key-group summary,
 .key-settings summary {
   min-height: var(--touch-target);
   display: flex;

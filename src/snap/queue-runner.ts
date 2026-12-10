@@ -12,7 +12,8 @@ import { identifySnap, type Answers } from './key';
 
 const QUOTA_WAIT_MS = 60 * 60 * 1000;
 const SERVER_WAIT_MS = 5 * 60 * 1000;
-export const TREES = PACK.species.filter((s) => s.group === 'tree');
+/** Every plant the key can rank: the species with a place in it */
+export const PLANTS = PACK.species.filter((s) => s.key !== null);
 
 /** Bud photos go as `auto`: Pl@ntNet has no organ for buds. */
 export function organOf(part: Extract<Evidence, { type: 'photo' }>['part']): Organ {
@@ -31,8 +32,8 @@ export function identifierVersion(plantnetVersion: string | null): string {
   const snap: Calibration = CALIBRATION.snap;
   const calibration = snap.evalSet?.sha256.slice(0, 8) ?? 'uncalibrated';
   return plantnetVersion === null
-    ? 'tree-key-1'
-    : `plantnet-${plantnetVersion}+tree-key-1+cal-${calibration}`;
+    ? 'plant-key-2'
+    : `plantnet-${plantnetVersion}+plant-key-2+cal-${calibration}`;
 }
 
 let running: Promise<void> | null = null;
@@ -75,7 +76,7 @@ async function drain(db: NotebookDb): Promise<void> {
             observedAt: find.observedAt,
             timeZone: find.timeZone,
           },
-          TREES,
+          PLANTS,
           speciesById,
           SNAP,
         );

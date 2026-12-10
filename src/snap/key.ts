@@ -5,7 +5,7 @@ import { identify, type EvidenceScore, type IdentifyResult } from '../identify/i
 import type { Clue, Evidence, HelpHint } from '../identify/types';
 import {
   KEY_QUESTIONS,
-  TREE_KEY,
+  PLANT_KEY,
   taxonIdOf,
   type KeyAnswer,
   type KeyQuestion,
@@ -22,13 +22,13 @@ export type Answers = { [Q in KeyQuestion]?: KeyAnswer<Q> };
 /** One select option per answer in the messages: `budsOpposite`, `barkPeeling` */
 export type AnswerId = { [Q in KeyQuestion]: `${Q}${Capitalize<KeyAnswer<Q>>}` }[KeyQuestion];
 export function answerId(question: KeyQuestion, answer: KeyAnswer): AnswerId {
-  // A question and one of its answers always spell an AnswerId (tested over TREE_KEY)
+  // A question and one of its answers always spell an AnswerId (tested over PLANT_KEY)
   return `${question}${answer.charAt(0).toUpperCase()}${answer.slice(1)}` as AnswerId;
 }
 
-/** The answers of one question, typed (TREE_KEY's tuples differ per question) */
+/** The answers of one question, typed (PLANT_KEY's tuples differ per question) */
 export function answersTo(question: KeyQuestion): readonly KeyAnswer[] {
-  return TREE_KEY[question];
+  return PLANT_KEY[question];
 }
 
 const observationId = (question: KeyQuestion) => `key-${question}`;

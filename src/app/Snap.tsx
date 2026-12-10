@@ -7,19 +7,19 @@ import { log } from '../log';
 import { notebook } from '../notebook/db';
 import { saveFind } from '../notebook/finds';
 import { enqueue } from '../notebook/queue';
-import { KEY_QUESTIONS, type KeyAnswer, type KeyQuestion } from '../pack/schema';
+import { KEY_GROUPS, type KeyAnswer, type KeyGroup, type KeyQuestion } from '../pack/schema';
 import { speciesName } from '../pack/pack';
 import { snapFind, type PhotoPart } from '../snap/find';
 import { answerId, answersTo, keyEvidence, keyFit, type Answers } from '../snap/key';
 import { preparePhoto } from '../snap/photo';
-import { runQueue, TREES } from '../snap/queue-runner';
+import { runQueue, PLANTS } from '../snap/queue-runner';
 import { DrawnButton, InkLine, Wash } from '../ui/draw/Drawn';
 import { Icon } from '../ui/icons';
 import { findHref, href } from './route';
 
 const PARTS: readonly PhotoPart[] = ['bark', 'bud', 'leaf', 'flower', 'fruit'];
 
-/** Snap: photograph a tree's bark or buds, answer what you can see, and save the page. */
+/** Snap: photograph one part of a plant, answer what you can see, and save the page. */
 export function Snap() {
   const t = useT();
   const [key, setKey] = useState(plantnetKey);
@@ -118,7 +118,7 @@ export function Snap() {
         {photo ? <img className="evidence-photo" src={photo.url} alt={t('snap.photoAlt')} /> : null}
       </section>
 
-      <TreeKey answers={answers} onChange={setAnswers} />
+      <PlantKey answers={answers} part={part} onChange={setAnswers} />
 
       <section className="section" aria-label={t('snap.save')}>
         {photo && key ? <p className="small">{t('snap.sendNote')}</p> : null}
@@ -140,28 +140,55 @@ export function Snap() {
   );
 }
 
-function TreeKey({ answers, onChange }: { answers: Answers; onChange: (a: Answers) => void }) {
+/** The key's group to open first for the part being photographed */
+const GROUP_OF: Record<PhotoPart, KeyGroup> = {
+  bark: 'winter',
+  bud: 'winter',
+  leaf: 'leaves',
+  flower: 'flowers',
+  fruit: 'leaves',
+};
+
+function PlantKey({
+  answers,
+  part,
+  onChange,
+}: {
+  answers: Answers;
+  part: PhotoPart;
+  onChange: (a: Answers) => void;
+}) {
   const t = useT();
   const { locale } = useLocale();
-  // Trees every answer fits: what the key alone says, before any photo is read
+  // Plants every answer fits: what the key alone says, before any photo is read
   const fitting = useMemo(
-    () => TREES.filter((s) => keyFit(s, answers, SNAP).likelihood === 1),
+    () => PLANTS.filter((s) => keyFit(s, answers, SNAP).likelihood === 1),
     [answers],
   );
   const answered = keyEvidence(answers).length > 0;
   return (
-    <section className="section tree-key" aria-labelledby="key-title">
+    <section className="section plant-key" aria-labelledby="key-title">
       <h2 id="key-title">{t('key.title')}</h2>
       <p className="small faded">{t('key.intro')}</p>
-      {KEY_QUESTIONS.map((question) => (
-        <KeyRow
-          key={question}
-          question={question}
-          chosen={answers[question]}
-          onChoose={(answer) => {
-            onChange({ ...answers, [question]: answer });
-          }}
-        />
+      {(Object.keys(KEY_GROUPS) as KeyGroup[]).map((group) => (
+        <details
+          // Keyed by part too, so choosing another part opens its group afresh
+          key={`${group}-${part}`}
+          className="key-group"
+          open={group === 'plant' || group === GROUP_OF[part]}
+        >
+          <summary>{t(`key.group.${group}`)}</summary>
+          {KEY_GROUPS[group].map((question) => (
+            <KeyRow
+              key={question}
+              question={question}
+              chosen={answers[question]}
+              onChoose={(answer) => {
+                onChange({ ...answers, [question]: answer });
+              }}
+            />
+          ))}
+        </details>
       ))}
       {answered ? (
         <div role="status">
