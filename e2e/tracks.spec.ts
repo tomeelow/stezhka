@@ -130,3 +130,16 @@ test('with no scale there are no sizes: toes and what you see still count', asyn
   await expect(unknown.getByText('What you recorded')).toBeVisible();
   await expect(unknown.getByText(/Whether it is a bird’s foot/)).toBeVisible();
 });
+
+test('a typed trail width is kept with the find, beside the stride', async ({ page }) => {
+  await page.goto('/#/tracks');
+  await page.getByText('The whole trail').click();
+  await page.getByLabel(/^Stride in cm/).fill('35');
+  await page.getByLabel(/^Trail width in cm/).fill('10');
+  expect(await smallTargets(page)).toEqual([]);
+  await page.getByRole('button', { name: 'Save to the journal' }).click();
+  await expect(page).toHaveURL(/#\/find\//);
+  const recorded = page.getByRole('region', { name: 'I don’t know' });
+  await expect(recorded.getByText(/Trail width/)).toBeVisible();
+  await expect(recorded.getByText(/100 mm/)).toBeVisible();
+});

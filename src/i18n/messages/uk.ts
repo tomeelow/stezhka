@@ -68,7 +68,7 @@ export const uk: Catalogue = {
   'hint.closerPhoto': 'Чіткіше фото однієї частини, зблизька',
   'hint.otherPart': 'Фото іншої частини: бруньки, а не лише кору',
   'clue.trackSize':
-    '{measure, select, length {Довжина} width {Ширина} other {Крок}} {cm, number} см, {fit, select, inside {у межах його розмірів} edge {на межі його розмірів} other {поза його розмірами}}',
+    '{measure, select, length {Довжина} width {Ширина} straddle {Ширина доріжки} other {Крок}} {cm, number} см, {fit, select, inside {у межах його розмірів} edge {на межі його розмірів} other {поза його розмірами}}',
   'clue.trackToes':
     '{count, plural, one {# палець} few {# пальці} many {# пальців} other {# пальця}}, {fit, select, usual {як у його слідах} sometimes {як лише в деяких його слідах} other {не як у його слідах}}',
   'clue.trackFits':
@@ -76,7 +76,7 @@ export const uk: Catalogue = {
   'clue.trackMisfits':
     'Ви бачили {answer, select, birdFootYes {пташину лапу} birdFootNo {подушечки чи ратиці, не пташину лапу} clawsYes {сліди кігтів} clawsNo {що слідів кігтів немає} xTestYes {що X вміщується між подушечками} xTestNo {що X перетинає подушечку} gaitWalk {слід кроком} gaitTrot {слід риссю} gaitBounds {групи по чотири} lineStraight {прямий слід} lineMeandering {звивистий слід} other {це}}, а його сліди зазвичай такого не мають',
   'hint.track':
-    '{feature, select, scale {Монета чи ваша долоня біля відбитка, щоб знати розмір} birdFoot {Чи це пташина лапа, чи лапа звіра або ратиця} length {Довжина відбитка} width {Ширина відбитка} toes {Кількість пальців} claws {Чи видно сліди кігтів} xTest {Чи вміщується X між подушечками} other {Фото всього сліду: його візерунок і крок}}',
+    '{feature, select, scale {Монета чи ваша долоня біля відбитка, щоб знати розмір} birdFoot {Чи це пташина лапа, чи лапа звіра або ратиця} length {Довжина відбитка} width {Ширина відбитка} toes {Кількість пальців} claws {Чи видно сліди кігтів} xTest {Чи вміщується X між подушечками} other {Фото всього сліду: його візерунок, крок і ширина}}',
   'tracks.print': 'Відбиток',
   'tracks.guide':
     'Тримайте телефон рівно над одним чітким відбитком, а поруч покладіть монету чи долоню.',
@@ -142,6 +142,8 @@ export const uk: Catalogue = {
   'tracks.trailTake': 'Сфотографувати слід',
   'tracks.trailAlt': 'Ваше фото сліду',
   'tracks.strideCm': 'Крок у см, від одного відбитка до наступного тієї самої лапи',
+  'tracks.straddleCm':
+    'Ширина доріжки в см, від зовнішнього краю лівих відбитків до зовнішнього краю правих',
   'tracks.fits': 'Лише за вашими вимірами',
   'tracks.fitsNone': 'Усьому цьому ніхто в ключі не відповідає.',
   'tracks.uncovered':
@@ -150,7 +152,7 @@ export const uk: Catalogue = {
   'tracks.saveFailed': 'Знахідку не вдалося зберегти: {reason}',
   'find.recorded': 'Що ви записали',
   'evidence.named':
-    '{name, select, length {Довжина} width {Ширина} stride {Крок} toes {Пальці} other {Виміряно}}',
+    '{name, select, length {Довжина} width {Ширина} stride {Крок} straddle {Ширина доріжки} toes {Пальці} other {Виміряно}}',
   'evidence.observation': 'Що ви бачили',
   'key.title': 'Що ви бачите?',
   'key.intro':

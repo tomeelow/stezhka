@@ -31,7 +31,11 @@ export function tracksFind(
     {
       measured,
       answers,
-      trail: photos.trail !== null || answers.gait !== undefined || measured.stride !== null,
+      trail:
+        photos.trail !== null ||
+        answers.gait !== undefined ||
+        measured.stride !== null ||
+        measured.straddle !== null,
       observedAt,
       timeZone,
     },

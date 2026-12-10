@@ -46,6 +46,7 @@ function reference(print: Print): TracksInput {
       length: print.lengthMm ? middle(print.lengthMm) : null,
       width: print.widthMm ? middle(print.widthMm) : null,
       stride: print.strideMm ? middle(print.strideMm) : null,
+      straddle: print.straddleMm ? middle(print.straddleMm) : null,
       toes: print.toes?.usual[0] ?? null,
     },
     {
@@ -182,6 +183,17 @@ describe('identifying a print', () => {
     if (result.status === 'candidates') expect(result.candidates[0]?.probability).toBeLessThan(0.8);
   });
 
+  test("a trail's width moves a fox-or-wolf print towards the one whose trail it fits", () => {
+    // 10 cm long: past the fox's range and inside the wolf's, so the trail has work to do
+    const foxOverWolf = (straddle: number | null) => {
+      const ranked = rankPrints(input({ length: 100, straddle }), TRACK_TABLE, speciesById, TRACKS);
+      const of = (id: string) => ranked.find((r) => r.taxonId === id)?.likelihood ?? 0;
+      return of('vulpes-vulpes') / of('canis-lupus');
+    };
+    expect(foxOverWolf(80)).toBeGreaterThan(foxOverWolf(null));
+    expect(foxOverWolf(200)).toBeLessThan(foxOverWolf(null));
+  });
+
   test("a bird's foot decides whose share the species without a row keep", () => {
     // Only birds lack rows now, so saying it is no bird's foot shrinks "something else"
     const fox = { length: 50, width: 38, toes: 4 };
@@ -254,7 +266,7 @@ describe('identifying a print', () => {
 describe('evidence', () => {
   test('measurements and answers become evidence the notebook accepts', () => {
     const evidence = trackEvidence(
-      { length: 52.4, width: 38, stride: null, toes: 4 },
+      { length: 52.4, width: 38, stride: null, straddle: null, toes: 4 },
       { claws: 'yes', gait: 'trot' },
     );
     expect(evidence.map((e) => e.id)).toEqual(['length', 'width', 'toes', 'key-claws', 'key-gait']);
