@@ -3,10 +3,19 @@ import { SNAP } from '../config/snap';
 import { evidence as evidenceSchema, identification } from '../identify/types';
 import { PACK, speciesById } from '../pack/pack';
 import { en } from '../i18n/messages/en';
+import { uk } from '../i18n/messages/uk';
 import { KEY_QUESTIONS } from '../pack/schema';
-import { answerId, answersTo, identifySnap, keyEvidence, keyFit, type SnapInput } from './key';
+import {
+  answerId,
+  answersTo,
+  identifySnap,
+  keyEvidence,
+  keyFit,
+  type Answers,
+  type SnapInput,
+} from './key';
 
-const TREES = PACK.species.filter((s) => s.group === 'tree');
+const PLANTS = PACK.species.filter((s) => s.key !== null);
 const tree = (id: string) => {
   const species = speciesById(id);
   if (!species) throw new Error(`${id} is not in the pack`);
@@ -20,16 +29,17 @@ const base: SnapInput = {
   timeZone: 'Europe/Warsaw',
 };
 const run = (input: Partial<SnapInput>) =>
-  identifySnap({ ...base, ...input }, TREES, speciesById, SNAP);
+  identifySnap({ ...base, ...input }, PLANTS, speciesById, SNAP);
 const leading = (input: Partial<SnapInput>) => {
   const { identification: result } = run(input);
   return result.status === 'candidates' ? result.candidates[0]?.taxonId : null;
 };
 
-describe('the winter tree key', () => {
+describe('the plant key', () => {
   test('every tree in the pack has a place in it', () => {
-    expect(TREES.length).toBeGreaterThan(20);
-    for (const species of TREES) expect(species.key).not.toBeNull();
+    expect(PACK.species.filter((s) => s.group === 'tree').every((s) => s.key)).toBe(true);
+    expect(PLANTS.length).toBeGreaterThan(20);
+    for (const species of PLANTS) expect(species.key).not.toBeNull();
   });
 
   test('answers become observation evidence the notebook accepts', () => {
@@ -78,7 +88,10 @@ describe('the winter tree key', () => {
       for (const answer of answersTo(question)) {
         const id = answerId(question, answer);
         expect(en).toHaveProperty(`key.a.${id}`);
-        expect(en['clue.keyFits']).toContain(`${id} {`);
+        for (const messages of [en, uk]) {
+          expect(messages['clue.keyFits']).toContain(`${id} {`);
+          expect(messages['clue.keyMisfits']).toContain(`${id} {`);
+        }
       }
   });
 });
@@ -99,7 +112,7 @@ describe('identifySnap', () => {
       answers: { needles: 'no', buds: 'opposite', bark: 'peeling' },
     });
     expect(identification.safeParse(result).success).toBe(true);
-    const fitting = TREES.filter(
+    const fitting = PLANTS.filter(
       (s) =>
         s.key?.buds?.includes('opposite') &&
         s.key.bark?.includes('peeling') &&
@@ -108,6 +121,42 @@ describe('identifySnap', () => {
     expect(fitting.toSorted()).toEqual(['acer-pseudoplatanus', 'aesculus-hippocastanum']);
     // Two trees fit equally, so honesty says "not sure" rather than picking one
     expect(result.status).toBe('unknown');
+  });
+
+  test('leaves narrow the trees in summer as buds do in winter', () => {
+    const fitting = (answers: Answers) =>
+      PLANTS.filter((s) => keyFit(s, answers, SNAP).likelihood === 1)
+        .map((s) => s.id)
+        .toSorted();
+    expect(fitting({ form: 'tree', leaves: 'opposite', leafShape: 'compound' })).toEqual([
+      'acer-negundo',
+      'aesculus-hippocastanum',
+      'fraxinus-excelsior',
+    ]);
+    expect(fitting({ form: 'tree', leafShape: 'lobed', leafEdge: 'toothed' })).toEqual([
+      'acer-pseudoplatanus',
+      'quercus-rubra',
+    ]);
+  });
+
+  test('flowers tell trees with the same leaves apart', () => {
+    const leaves: Answers = { form: 'tree', leaves: 'opposite', leafShape: 'compound' };
+    // Ash and box elder have no showy flowers to shape, so the shape alone says nothing
+    // about them and the key stays unsure
+    expect(run({ answers: { ...leaves, flowerShape: 'lipped' } }).identification.status).toBe(
+      'unknown',
+    );
+    // Their colour does
+    const { identification: result } = run({ answers: { ...leaves, flowerColour: 'white' } });
+    if (result.status !== 'candidates') throw new Error('expected candidates');
+    expect(result.candidates[0]?.taxonId).toBe('aesculus-hippocastanum');
+  });
+
+  test('a soft-stemmed plant costs every tree the misread rate', () => {
+    expect(keyFit(tree('quercus-robur'), { form: 'herb' }, SNAP).likelihood).toBeCloseTo(
+      SNAP.misread,
+    );
+    expect(keyFit(tree('corylus-avellana'), { form: 'shrub' }, SNAP).likelihood).toBe(1);
   });
 
   test("the key's answers measurably change Pl@ntNet's ranking", () => {

@@ -1,5 +1,5 @@
 {
- "version": "d8a0fedcccdf",
+ "version": "fb36b49462ab",
  "region": {
   "name": {
    "en": "Warsaw and central Poland",
@@ -7654,6 +7654,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7666,6 +7669,18 @@
     "bark": [
      "smooth",
      "furrowed"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerColour": [
+     "green"
     ]
    }
   },
@@ -7710,6 +7725,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7721,6 +7739,25 @@
     ],
     "bark": [
      "furrowed"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow",
+     "green"
     ]
    }
   },
@@ -7765,6 +7802,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7777,6 +7817,25 @@
     "bark": [
      "smooth",
      "peeling"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow",
+     "green"
     ]
    }
   },
@@ -7820,6 +7879,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7832,6 +7894,25 @@
     "bark": [
      "smooth",
      "peeling"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "petals": [
+     "four",
+     "five"
+    ],
+    "flowerColour": [
+     "white"
     ]
    }
   },
@@ -7876,6 +7957,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7887,6 +7971,22 @@
     ],
     "bark": [
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "yellow",
+     "purple"
     ]
    }
   },
@@ -7931,6 +8031,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7943,6 +8046,22 @@
     "bark": [
      "peeling",
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "yellow",
+     "green"
     ]
    }
   },
@@ -7986,6 +8105,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -7998,6 +8120,22 @@
     "bark": [
      "peeling",
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "yellow",
+     "green"
     ]
    }
   },
@@ -8041,6 +8179,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8052,6 +8193,22 @@
     ],
     "bark": [
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "yellow",
+     "green"
     ]
    }
   },
@@ -8095,6 +8252,10 @@
     }
    },
    "key": {
+    "form": [
+     "tree",
+     "shrub"
+    ],
     "needles": [
      "no"
     ],
@@ -8106,6 +8267,22 @@
     ],
     "bark": [
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "yellow",
+     "red"
     ]
    }
   },
@@ -8149,6 +8326,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8160,6 +8340,22 @@
     ],
     "bark": [
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "green",
+     "yellow"
     ]
    }
   },
@@ -8204,6 +8400,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8216,6 +8415,18 @@
     "bark": [
      "smooth",
      "furrowed"
+    ],
+    "leaves": [
+     "opposite"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerColour": [
+     "purple"
     ]
    }
   },
@@ -8259,12 +8470,18 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
     "bark": [
      "peeling",
      "furrowed"
+    ],
+    "leafShape": [
+     "needle"
     ]
    }
   },
@@ -8308,11 +8525,17 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "yes"
     ],
     "bark": [
      "peeling"
+    ],
+    "leafShape": [
+     "needle"
     ]
    }
   },
@@ -8356,12 +8579,18 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "yes"
     ],
     "bark": [
      "peeling",
      "furrowed"
+    ],
+    "leafShape": [
+     "needle"
     ]
    }
   },
@@ -8406,6 +8635,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8417,6 +8649,21 @@
     ],
     "bark": [
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "red"
     ]
    }
   },
@@ -8460,6 +8707,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8471,6 +8721,22 @@
     ],
     "bark": [
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "purple",
+     "red"
     ]
    }
   },
@@ -8515,6 +8781,10 @@
     }
    },
    "key": {
+    "form": [
+     "tree",
+     "shrub"
+    ],
     "needles": [
      "no"
     ],
@@ -8526,6 +8796,24 @@
     ],
     "bark": [
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
     ]
    }
   },
@@ -8568,6 +8856,10 @@
     }
    },
    "key": {
+    "form": [
+     "tree",
+     "shrub"
+    ],
     "needles": [
      "no"
     ],
@@ -8580,6 +8872,24 @@
     "bark": [
      "smooth",
      "peeling"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
     ]
    }
   },
@@ -8623,6 +8933,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8634,6 +8947,22 @@
     ],
     "bark": [
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "green",
+     "yellow"
     ]
    }
   },
@@ -8677,6 +9006,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8689,6 +9021,23 @@
     "bark": [
      "smooth",
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "lobed"
+    ],
+    "leafEdge": [
+     "smooth",
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "green",
+     "yellow"
     ]
    }
   },
@@ -8733,6 +9082,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8741,6 +9093,24 @@
     ],
     "bark": [
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "smooth"
+    ],
+    "flowerShape": [
+     "lipped"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
     ]
    }
   },
@@ -8785,6 +9155,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8796,6 +9169,22 @@
     ],
     "bark": [
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "catkin"
+    ],
+    "flowerColour": [
+     "yellow",
+     "green"
     ]
    }
   },
@@ -8840,6 +9229,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8851,6 +9243,24 @@
     ],
     "bark": [
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "compound"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "white"
     ]
    }
   },
@@ -8895,6 +9305,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8907,6 +9320,25 @@
     "bark": [
      "furrowed",
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow",
+     "white"
     ]
    }
   },
@@ -8950,6 +9382,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -8962,6 +9397,25 @@
     "bark": [
      "furrowed",
      "smooth"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerShape": [
+     "regular"
+    ],
+    "petals": [
+     "five"
+    ],
+    "flowerColour": [
+     "yellow",
+     "white"
     ]
    }
   },
@@ -9006,6 +9460,9 @@
     }
    },
    "key": {
+    "form": [
+     "tree"
+    ],
     "needles": [
      "no"
     ],
@@ -9018,6 +9475,19 @@
     "bark": [
      "peeling",
      "furrowed"
+    ],
+    "leaves": [
+     "alternate"
+    ],
+    "leafShape": [
+     "simple"
+    ],
+    "leafEdge": [
+     "toothed"
+    ],
+    "flowerColour": [
+     "red",
+     "purple"
     ]
    }
   }

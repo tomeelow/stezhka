@@ -3,13 +3,13 @@ import type { Evidence } from '../identify/types';
 import type { Media, Observation } from '../notebook/observation';
 import { PACK, speciesById } from '../pack/pack';
 import { identifySnap, keyEvidence, type Answers } from './key';
-import { identifierVersion, TREES } from './queue-runner';
+import { identifierVersion, PLANTS } from './queue-runner';
 
 export type PhotoPart = 'bark' | 'bud' | 'leaf' | 'flower' | 'fruit';
 const PHOTO_ID = 'photo';
 
 /**
- * A new tree find: the photo (if any) and the key's answers as evidence, ranked by the
+ * A new plant find: the photo (if any) and the key's answers as evidence, ranked by the
  * answers alone until Pl@ntNet has looked at the photo.
  */
 export function snapFind(
@@ -27,7 +27,7 @@ export function snapFind(
   ];
   const { identification } = identifySnap(
     { answers, photoEvidenceId: PHOTO_ID, plantnet: null, observedAt, timeZone },
-    TREES,
+    PLANTS,
     speciesById,
     SNAP,
   );
