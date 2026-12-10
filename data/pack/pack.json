@@ -1,5 +1,5 @@
 {
- "version": "dac1f53cc1e3",
+ "version": "d8a0fedcccdf",
  "region": {
   "name": {
    "en": "Warsaw and central Poland",
@@ -1103,7 +1103,7 @@
    "habitats": [
     "wetland"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "wader",
    "winter": null,
    "key": null
@@ -1746,7 +1746,7 @@
     "forest",
     "wetland"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "wader",
    "winter": null,
    "key": null
@@ -1874,7 +1874,7 @@
     "farmland",
     "meadow"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "raptor",
    "winter": null,
    "key": null
@@ -1907,7 +1907,7 @@
     "meadow",
     "farmland"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "raptor",
    "winter": null,
    "key": null
@@ -2261,7 +2261,7 @@
    "habitats": [
     "meadow"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "wader",
    "winter": null,
    "key": null
@@ -3740,7 +3740,7 @@
     "meadow",
     "wetland"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "wader",
    "winter": null,
    "key": null
@@ -4339,7 +4339,7 @@
     "farmland",
     "meadow"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "songbird",
    "winter": null,
    "key": null
@@ -4371,7 +4371,7 @@
     "water",
     "forest"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "raptor",
    "winter": null,
    "key": null
@@ -4596,7 +4596,7 @@
     "meadow",
     "wetland"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "wader",
    "winter": null,
    "key": null
@@ -4660,7 +4660,7 @@
     "water",
     "wetland"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "wader",
    "winter": null,
    "key": null
@@ -4756,7 +4756,7 @@
     "water",
     "forest"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "raptor",
    "winter": null,
    "key": null
@@ -4979,7 +4979,7 @@
    "habitats": [
     "forest"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "raptor",
    "winter": null,
    "key": null
@@ -6093,7 +6093,7 @@
    "habitats": [
     "water"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "gull",
    "winter": null,
    "key": null
@@ -6736,7 +6736,7 @@
     "farmland",
     "meadow"
    ],
-   "sensitive": false,
+   "sensitive": true,
    "sketch": "songbird",
    "winter": null,
    "key": null
