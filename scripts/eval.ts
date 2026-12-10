@@ -7,7 +7,10 @@
  * With --write, the fitted temperature goes into src/config/calibration.ts with the set's
  * hash; synthetic sets are refused.
  *
- * Usage: pnpm eval data/eval/<set>.json [--write]
+ * Several sets are pooled into one (an item in two sets counts once), as when one
+ * calibration is fitted over winter and spring together.
+ *
+ * Usage: pnpm eval data/eval/<set>.json [<set>.json …] [--write]
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -22,14 +25,35 @@ import { pack as packSchema } from '../src/pack/schema.ts';
 import { ROOT, sha256 } from './lib/download.ts';
 import { evalSet, type EvalSet } from './lib/eval-set.ts';
 
-const [file, ...flags] = process.argv.slice(2);
-if (!file) {
-  console.error('Usage: pnpm eval data/eval/<set>.json [--write]');
+const args = process.argv.slice(2);
+const files = args.filter((arg) => !arg.startsWith('--'));
+const flags = args.filter((arg) => arg.startsWith('--'));
+if (files.length === 0) {
+  console.error('Usage: pnpm eval data/eval/<set>.json [<set>.json …] [--write]');
   process.exit(2);
 }
-const bytes = readFileSync(resolve(file));
-const set = evalSet.parse(JSON.parse(bytes.toString('utf8')));
-const setHash = sha256(bytes);
+const read = files.map((file) => readFileSync(resolve(file)));
+const sets = read.map((bytes) => evalSet.parse(JSON.parse(bytes.toString('utf8'))));
+const set = pooled(sets);
+const setHash = sha256(Buffer.concat(read));
+
+function pooled([first, ...rest]: EvalSet[]): EvalSet {
+  if (!first) throw new Error('No set');
+  for (const other of rest) {
+    if (other.identifier !== first.identifier || other.synthetic !== first.synthetic)
+      throw new Error(`${other.name} can't be pooled with ${first.name}`);
+  }
+  const once = <T extends { id: string }>(list: T[]) => [
+    ...new Map(list.map((x) => [x.id, x])).values(),
+  ];
+  return {
+    ...first,
+    name: [first, ...rest].map((s) => s.name).join('+'),
+    about: [first, ...rest].map((s) => s.about).join('; and '),
+    sources: once([first, ...rest].flatMap((s) => s.sources)),
+    items: once([first, ...rest].flatMap((s) => s.items)),
+  };
+}
 const pack = packSchema.parse(
   JSON.parse(readFileSync(join(ROOT, 'data', 'pack', 'pack.json'), 'utf8')),
 );

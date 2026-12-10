@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 28 of 37 species and a bird's-foot question, and waits on rows for 9 birds and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 7 (spring pack) has its pack, singers and spring evaluation, and waits on a morning field session with several singers. Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 28 of 37 species and a bird's-foot question, and waits on rows for 9 birds and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -29,7 +29,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 | 5 | Snap: trees from bark and buds | Winter | in progress |
 | 6 | Tracks in the snow | Winter | in progress |
 | W | Winter release | Winter | in progress |
-| 7 | Spring pack; Listen becomes the main mode | Spring | in progress |
+| 7 | Spring pack; Listen becomes the main mode | Spring | in progress: waits on a field morning |
 | 8 | Snap: leaves and flowers | Spring | todo |
 | 9 | Dawn chorus recorder | Spring | todo |
 | 10 | Collection with empty silhouettes | Spring | todo |
@@ -468,7 +468,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
 
 - [x] Pack v2: spring migrants with arrival weeks ("a bird that only arrives in May is unlikely in December"). 91 migrants join: a bird is in when the geomodel's mean over its best four spring weeks reaches 0.3 (`src/config/region.ts`), so May arrivals (Golden Oriole, Red-backed Shrike, Marsh Warbler) are in and birds that only touch 0.2 in passing are not. Presence stays weekly, so out of season a migrant falls to the season floor with "rarely here now" (tested on the Golden Oriole in December and May). 206 birds in all
 - [x] Overlapping singers: several circles at once; a session summary. An event splits into singers by when each bird sang (ADR-009): birds whose windows nest or mostly coincide are one sound, the rest get their own circle, span, clues and identification, without the other singers among their candidates. When listening stops, the heard list opens with "5 species, 14 songs in 12:30", and each species counts its songs. Unit-tested; a real morning with several singers is still to come (see Done when)
-- [ ] A spring evaluation set; recalibrate; update the evaluation table
+- [x] A spring evaluation set; recalibrate; update the evaluation table. `pnpm eval-set:listen spring` builds 200 xeno-canto recordings of the 40 birds most present at their spring peak (migrants included: Golden Oriole, Cuckoo, Blackcap, Great Reed Warbler). Both sets now score each recording as the app scores a singer: split, and the singer heard longest kept. Calibration refitted on winter and spring pooled (`pnpm eval <set> <set> --write`): T=1.07, same method, 182 held-out recordings. Spring: 59% top-1, answers 79% of the time, right 74% of those
 
 **Done when:**
 
@@ -553,9 +553,12 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 
 | Identifier | Evaluation set | Top-1 | Top-3 | Calibration error | Answers given | Accuracy when answering | Where it fails |
 |---|---|---|---|---|---|---|---|
-| BirdNET raw (winter birds) | listen-winter, held-out half (95) | 67% | 81% | 16% | 100% | 67% | Its scores read as percentages are overconfident and it always answers |
-| **Stezhka Listen (winter birds)** | listen-winter, held-out half (95), T=1.09, spring pack (206 birds) | 62% | 71% | 14% | 80% | 78% | With the winter pack (115 birds) it was 66%, 74%, 16%, 83%, 80%: migrants held at the season floor still compete in December. A Collared Dove's coo gives "I don't know" beside the Turtle Dove, and a Sparrowhawk call goes to the Chiffchaff, which the geomodel keeps at about 0.1 in winter. Look-alike calls: Tree → House Sparrow, Common → Black-headed Gull, Rook → Jackdaw, Taiga → Greater White-fronted Goose. Great Grey Shrike read as Raven (3 of 5). Quiet or distant birds (Blue Tit, Blackbird, Siskin) get "I don't know". The Wren is missing: xeno-canto files it as *Troglodytes troglodytes*, the pack as *Nannus troglodytes* |
-| Stezhka Listen, without the prior | same | 48% | 51% | 20% | 61% | 79% | The place-and-season prior adds 18 points of top-1 |
+| BirdNET raw (winter birds) | listen-winter, held-out half (98) | 66% | 79% | 17% | 100% | 66% | Its scores read as percentages are overconfident and it always answers |
+| **Stezhka Listen (winter birds)** | listen-winter, held-out half (98), T=1.07, spring pack (206 birds) | 62% | 67% | 9% | 82% | 76% | Top-1 counts "I don't know" as a miss, so it sits below raw; what honesty buys is calibration (17% → 9%) and accuracy when it answers. Look-alike calls: Tree → House Sparrow (2 of 4), Common → Black-headed Gull, Caspian Gull → Greylag Goose or Mallard, Taiga → Greater White-fronted Goose, Grey Heron → Bittern. Migrants held at the season floor still compete in December: a Collared Dove goes to the Barn Swallow and a Sparrowhawk to the Chiffchaff, which the geomodel keeps at about 0.1 in winter. Quiet or distant birds (Blue Tit, Blackbird, Sparrowhawk, the Wren) get "I don't know" |
+| Stezhka Listen, without the prior (winter) | same | 58% | 61% | 19% | 74% | 78% | The place-and-season prior adds 4 points of top-1 and halves the calibration error |
+| BirdNET raw (spring birds) | listen-spring, held-out half (104) | 64% | 76% | 21% | 100% | 64% | Overconfident: a May chorus gives several birds above 0.9 in the same recording |
+| **Stezhka Listen (spring birds)** | listen-spring, held-out half (104), T=1.07 | 59% | 63% | 11% | 79% | 74% | Dawn choruses: a recording made for one bird is often longest about another (Woodpigeon → Chaffinch twice, Nuthatch and Starling → Chaffinch, Skylark → Willow Warbler, Hooded Crow → Skylark). Song look-alikes: Blackcap → Blackbird, White → Yellow Wagtail, Song Thrush → Coal Tit. Common Buzzard and Marsh Harrier calls are mostly missed. A clear Blackcap, Great Reed Warbler, Golden Oriole or Pheasant can still get "I don't know" when another singer at 0.9 shares the recording |
+| Stezhka Listen, without the prior (spring) | same | 52% | 55% | 14% | 69% | 75% | The prior adds 7 points of top-1 |
 | Pl@ntNet raw (bark and buds) | — | — | — | — | — | — | — |
 | **Stezhka Snap (bark and buds)** | — | — | — | — | — | — | — |
 | **Stezhka Tracks** | — (no field set yet) | — | — | — | — | — | 9 birds still lack a cited row. With "not a bird's foot" answered, a fox, roe or boar print gets an answer (≈50%, 54%, 42%); dog, hare, moose and badger prints stay "I don't know"; unanswered, every print does |
@@ -644,3 +647,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Tracks table, edition 4: trail width (straddle) as a typed measurement beside the stride, scored like the other sizes and offered in "what would help" through the whole-trail hint. Cited for red fox (5.7–16 cm), wolf (12.5–23 cm) and moose (23–26 cm) from NPS and Alberta Parks; a test checks a trail's width moves a 10 cm print between fox and wolf | `feat/tracks-straddle` |
 | 2026-12-10 | Pack v2: 91 spring migrants (206 birds), chosen by the geomodel's best four spring weeks. The winter evaluation on the bigger pack drops from 66% to 62% top-1 and 83% to 80% answered: the newcomers compete in December at the season floor, turning a Collared Dove and two Sparrowhawks into "I don't know" and a third Sparrowhawk into a Chiffchaff. Thresholds and the prior unchanged | `feat/spring-pack` |
 | 2026-12-10 | Overlapping singers: events split by when each bird sang (nesting or Jaccard ≥ 0.5 keeps one sound together), one circle and identification per singer, a second singer's name written under its circle; a session summary with species and song counts in both languages. Property-tested over random events; the e2e test checks the summary after the Great Tit fixture | `feat/listen-singers` |
+| 2026-12-10 | Spring evaluation: 200 recordings of 40 spring birds; both sets rescored per singer; the Wren and Reed Bunting found under xeno-canto's genus; calibration refitted on both seasons (T=1.09 → 1.07, numbers unchanged). Spring 59% top-1, 79% answered, 74% right when answering; winter 62%, 82%, 76%. Dawn choruses are the main spring failure. xeno-canto's odd 502 is retried | `feat/listen-spring-eval` |

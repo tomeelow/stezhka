@@ -8,10 +8,10 @@ import type { Calibration } from '../identify/calibrate';
 export const CALIBRATION = {
   listen: {
     method: 'temperature',
-    temperature: 1.0943,
+    temperature: 1.0727,
     evalSet: {
-      name: 'listen-winter',
-      sha256: '6a546127ad1627b3cfa6d131ab0792aafca47cd4fdae97443489790b1b3d649c',
+      name: 'listen-winter+listen-spring',
+      sha256: '6e905d1ef087ba69c0219cf19fe232ec26a163cc406c21097774f6c7bd877f6f',
     },
   },
   snap: { method: 'temperature', temperature: 1, evalSet: null },
