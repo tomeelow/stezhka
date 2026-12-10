@@ -281,6 +281,7 @@ export const en = {
     '{count, plural, one {# species’ prints} other {# species’ prints}}, each measurement cited from the sources below',
   'credits.app': 'In the app',
   'credits.licence': 'Licence: {licence}',
+  'credits.code': 'The open-source code it’s built on, with each licence',
   'specimen.sketches': 'Sketches',
 
   'home.journal': 'Open the journal',
