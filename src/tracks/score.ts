@@ -116,11 +116,15 @@ export function spanFit(
 /** How the user's answer to one question fits a print, as a likelihood; null if the print doesn't say */
 function answerFit(
   print: Print,
+  bird: boolean,
   question: TrackQuestion,
   answer: TrackAnswer,
   cfg: TracksConfig,
 ): number | null {
   switch (question) {
+    // Whose foot it is comes from the pack's group, so every species states it
+    case 'birdFoot':
+      return (answer === 'yes') === bird ? 1 : cfg.misread;
     case 'claws': {
       if (!print.claws) return null;
       const seen = cfg.clawsSeen[print.claws];
@@ -144,6 +148,7 @@ function answerFit(
  */
 export function printFit(
   print: Print,
+  bird: boolean,
   measured: Measurements,
   answers: TrackAnswers,
   cfg: TracksConfig,
@@ -183,7 +188,7 @@ export function printFit(
   for (const question of TRACK_QUESTIONS) {
     const answer: TrackAnswer | undefined = answers[question];
     if (answer === undefined) continue;
-    const fit = answerFit(print, question, answer, cfg);
+    const fit = answerFit(print, bird, question, answer, cfg);
     if (fit === null) {
       likelihood *= cfg.unstated;
       continue;
@@ -226,9 +231,11 @@ export function rankPrints(
   const week = packWeek(input.observedAt, input.timeZone);
   return table.prints
     .flatMap((print) => {
-      const prior = placeAndSeason(speciesById(print.taxonId), week, PRIOR);
+      const species = speciesById(print.taxonId);
+      const prior = placeAndSeason(species, week, PRIOR);
       if (prior.status === 'ruledOut') return [];
-      const { likelihood } = printFit(print, input.measured, input.answers, cfg);
+      const bird = species?.group === 'bird';
+      const { likelihood } = printFit(print, bird, input.measured, input.answers, cfg);
       return [{ taxonId: print.taxonId, likelihood, weight: likelihood * prior.weight }];
     })
     .sort((a, b) => b.weight - a.weight);
@@ -246,16 +253,27 @@ export function identifyTracks(
     ? table.prints.map((print) => ({
         taxonId: print.taxonId,
         score: cfg.baseScore,
-        ...printFit(print, input.measured, input.answers, cfg),
+        ...printFit(
+          print,
+          speciesById(print.taxonId)?.group === 'bird',
+          input.measured,
+          input.answers,
+          cfg,
+        ),
       }))
     : [];
 
-  // A species the table can't weigh could still have made this print: its share is "something else"
+  // A species the table can't weigh could still have made this print: its share is "something
+  // else". The one thing known about it without a row is whether it is a bird.
   const week = packWeek(input.observedAt, input.timeZone);
+  const said = input.answers.birdFoot;
   const unweighed = uncovered(table, species).reduce((total, s) => {
     const prior = placeAndSeason(s, week, PRIOR);
     const weight = prior.status === 'weighted' ? prior.weight : 0;
-    return total + calibrate(cfg.baseScore, CALIBRATION.tracks) * weight * cfg.uncoveredLikelihood;
+    const foot = said === undefined || (said === 'yes') === (s.group === 'bird') ? 1 : cfg.misread;
+    return (
+      total + calibrate(cfg.baseScore, CALIBRATION.tracks) * weight * cfg.uncoveredLikelihood * foot
+    );
   }, 0);
 
   return identify(
@@ -274,10 +292,11 @@ export function identifyTracks(
   );
 }
 
-export type Feature = 'scale' | 'length' | 'width' | 'toes' | 'claws' | 'xTest' | 'trail';
+export type Feature =
+  'scale' | 'birdFoot' | 'length' | 'width' | 'toes' | 'claws' | 'xTest' | 'trail';
 
 /** Whether two prints say different things about a feature, so measuring it would tell them apart */
-function differ(a: Print, b: Print, feature: Exclude<Feature, 'scale'>): boolean {
+function differ(a: Print, b: Print, feature: Exclude<Feature, 'scale' | 'birdFoot'>): boolean {
   const apart = (x: Span | undefined, y: Span | undefined) =>
     !!x &&
     !!y &&
@@ -313,11 +332,13 @@ export function whatWouldHelp(
   const hint = (feature: Feature): HelpHint => ({ message: 'hint.track', values: { feature } });
   const hints: HelpHint[] = [];
   if (input.measured.length === null && input.measured.width === null) hints.push(hint('scale'));
+  // Most birds have no row, so only this answer can move their share of "something else"
+  if (input.answers.birdFoot === undefined) hints.push(hint('birdFoot'));
 
   const leading = ranked
     .slice(0, DECISION.maxCandidates)
     .flatMap((r) => table.prints.filter((p) => p.taxonId === r.taxonId));
-  const open: Exclude<Feature, 'scale'>[] = [
+  const open: Exclude<Feature, 'scale' | 'birdFoot'>[] = [
     ...(input.measured.length === null ? (['length'] as const) : []),
     ...(input.measured.width === null ? (['width'] as const) : []),
     ...(input.measured.toes === null ? (['toes'] as const) : []),

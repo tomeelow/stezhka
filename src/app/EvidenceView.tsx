@@ -130,6 +130,26 @@ export function Recorded({ find, media }: { find: Observation; media: readonly M
   );
 }
 
+/**
+ * The photos no clue points at: a print measured on a photo has clues that point at the
+ * measurements, so the photo itself would otherwise drop out of view.
+ */
+export function UnpointedPhotos({
+  find,
+  media,
+  pointed,
+}: {
+  find: Observation;
+  media: readonly Media[];
+  pointed: ReadonlySet<string>;
+}) {
+  return find.evidence
+    .filter((e) => e.type === 'photo' && !pointed.has(e.id))
+    .map((evidence) => (
+      <EvidenceView key={evidence.id} reference={referenceTo(evidence)} find={find} media={media} />
+    ));
+}
+
 function referenceTo(evidence: Evidence): EvidenceRef {
   switch (evidence.type) {
     case 'clip':

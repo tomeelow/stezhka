@@ -71,6 +71,20 @@
       "url": "https://www.countryfile.com/wildlife/how-to-identify/winter-animal-tracks",
       "licence": "Measurements cited as facts; no text or images reused",
       "attribution": "Dominic Couzens, Countryfile.com, 12 December 2024"
+    },
+    {
+      "id": "biokids-raccoon",
+      "title": "Tracks key: larger, 5 front and 5 back",
+      "url": "https://biokids.umich.edu/guides/tracks_and_sign/tracks_key/tracks_mammal/tracks_m_set5",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "BioKIDS, The Regents of the University of Michigan"
+    },
+    {
+      "id": "cornell-ipm-rodents",
+      "title": "Mouse and Rat Biology and Behavior",
+      "url": "https://cals.cornell.edu/integrated-pest-management/outreach-education/whats-bugging-you/rodents/mouse-and-rat-biology-and-behavior",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "Cornell Integrated Pest Management, Cornell CALS"
     }
   ],
   "prints": [
@@ -519,6 +533,34 @@
         {
           "source": "countryfile-2024",
           "says": "The pheasant is large and heavy, so its print is clear and even. 6-8cm long."
+        }
+      ]
+    },
+    {
+      "taxonId": "procyon-lotor",
+      "lengthMm": [25, 102],
+      "widthMm": [25, 64],
+      "toes": {
+        "usual": [5],
+        "sometimes": []
+      },
+      "claws": "show",
+      "note": "The front print looks like a small hand; the hind print is much longer.",
+      "cite": [
+        {
+          "source": "biokids-raccoon",
+          "says": "5 front toes; 5 back toes; You can usually see the claws on raccoon tracks. Their front feet are between 1 and 2.5 inches in width and length, but their back feet are a bit longer (up to 4 inches long)."
+        }
+      ]
+    },
+    {
+      "taxonId": "rattus-norvegicus",
+      "lengthMm": [19, 32],
+      "note": "Adults may leave a wavy tail line between the prints.",
+      "cite": [
+        {
+          "source": "cornell-ipm-rodents",
+          "says": "measuring from 3/4 to 1 ¼ inches in length, depending on whether it's the front or back paw"
         }
       ]
     }

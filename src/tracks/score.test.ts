@@ -75,7 +75,7 @@ describe('the cited table', () => {
 
   test('the species it has no row for are known, not forgotten', () => {
     const missing = uncovered(TRACK_TABLE, PACK.species).map((s) => s.id);
-    expect(missing).toContain('procyon-lotor');
+    expect(missing).toContain('anas-platyrhynchos');
     expect(missing).not.toContain('canis-familiaris');
     expect(missing.length + TRACK_TABLE.prints.length).toBe(
       PACK.species.filter((s) => s.findBy.includes('tracks')).length,
@@ -103,7 +103,7 @@ describe('soft likelihood per feature', () => {
   test('a feature a row leaves out is an even chance, with no clue', () => {
     const wolf = TRACK_TABLE.prints.find((p) => p.taxonId === 'canis-lupus');
     expect(wolf?.toes).toBeUndefined();
-    expect(wolf && printFit(wolf, { ...NOTHING_MEASURED, toes: 3 }, {}, TRACKS)).toEqual({
+    expect(wolf && printFit(wolf, false, { ...NOTHING_MEASURED, toes: 3 }, {}, TRACKS)).toEqual({
       likelihood: TRACKS.unstated,
       clues: [],
     });
@@ -112,7 +112,8 @@ describe('soft likelihood per feature', () => {
   test('every clue points at the measurement or answer it came from', () => {
     const fox = TRACK_TABLE.prints.find((p) => p.taxonId === 'vulpes-vulpes');
     const fit =
-      fox && printFit(fox, { ...NOTHING_MEASURED, length: 52, toes: 4 }, { claws: 'yes' }, TRACKS);
+      fox &&
+      printFit(fox, false, { ...NOTHING_MEASURED, length: 52, toes: 4 }, { claws: 'yes' }, TRACKS);
     expect(fit?.clues.map((c) => c.evidence)).toEqual([
       { type: 'measurement', evidenceId: 'length' },
       { type: 'measurement', evidenceId: 'toes' },
@@ -181,6 +182,31 @@ describe('identifying a print', () => {
     if (result.status === 'candidates') expect(result.candidates[0]?.probability).toBeLessThan(0.8);
   });
 
+  test("a bird's foot decides whose share the species without a row keep", () => {
+    // Only birds lack rows now, so saying it is no bird's foot shrinks "something else"
+    const fox = { length: 50, width: 38, toes: 4 };
+    const answers = { claws: 'yes', xTest: 'yes' } as const;
+    const share = (r: ReturnType<typeof run>) => (r.status === 'candidates' ? r.somethingElse : 1);
+    const paw = run(input(fox, { ...answers, birdFoot: 'no' }));
+    expect(paw.status).toBe('candidates');
+    expect(share(paw)).toBeLessThan(share(run(input(fox, answers))));
+    // A 7 cm print with a bird's foot: the pheasant, the one bird with a row, leads
+    const bird = input({ length: 70 }, { birdFoot: 'yes' });
+    expect(rankPrints(bird, TRACK_TABLE, speciesById, TRACKS)[0]?.taxonId).toBe(
+      'phasianus-colchicus',
+    );
+  });
+
+  test('"what would help" asks whether it is a bird\'s foot until that is answered', () => {
+    const hoof = input({ length: 75, width: 60 });
+    const hints = whatWouldHelp(
+      hoof,
+      TRACK_TABLE,
+      rankPrints(hoof, TRACK_TABLE, speciesById, TRACKS),
+    );
+    expect(hints[0]?.values.feature).toBe('birdFoot');
+  });
+
   test('species the table cannot weigh keep the answer modest', () => {
     const fox = input({ length: 50, width: 38, toes: 4 }, { claws: 'yes', xTest: 'yes' });
     const share = (r: ReturnType<typeof run>) =>
@@ -213,7 +239,7 @@ describe('identifying a print', () => {
 
   test('"what would help" asks for what tells the leading species apart', () => {
     // Boar and red deer lead on size alone; the count of marks tells them apart
-    const hoof = input({ length: 75, width: 60 });
+    const hoof = input({ length: 75, width: 60 }, { birdFoot: 'no' });
     const hints = whatWouldHelp(
       hoof,
       TRACK_TABLE,

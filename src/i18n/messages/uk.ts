@@ -72,11 +72,11 @@ export const uk: Catalogue = {
   'clue.trackToes':
     '{count, plural, one {# палець} few {# пальці} many {# пальців} other {# пальця}}, {fit, select, usual {як у його слідах} sometimes {як лише в деяких його слідах} other {не як у його слідах}}',
   'clue.trackFits':
-    'Ви бачили {answer, select, clawsYes {сліди кігтів} clawsNo {що слідів кігтів немає} xTestYes {що X вміщується між подушечками} xTestNo {що X перетинає подушечку} gaitWalk {слід кроком} gaitTrot {слід риссю} gaitBounds {групи по чотири} lineStraight {прямий слід} lineMeandering {звивистий слід} other {це}}, і це пасує',
+    'Ви бачили {answer, select, birdFootYes {пташину лапу} birdFootNo {подушечки чи ратиці, не пташину лапу} clawsYes {сліди кігтів} clawsNo {що слідів кігтів немає} xTestYes {що X вміщується між подушечками} xTestNo {що X перетинає подушечку} gaitWalk {слід кроком} gaitTrot {слід риссю} gaitBounds {групи по чотири} lineStraight {прямий слід} lineMeandering {звивистий слід} other {це}}, і це пасує',
   'clue.trackMisfits':
-    'Ви бачили {answer, select, clawsYes {сліди кігтів} clawsNo {що слідів кігтів немає} xTestYes {що X вміщується між подушечками} xTestNo {що X перетинає подушечку} gaitWalk {слід кроком} gaitTrot {слід риссю} gaitBounds {групи по чотири} lineStraight {прямий слід} lineMeandering {звивистий слід} other {це}}, а його сліди зазвичай такого не мають',
+    'Ви бачили {answer, select, birdFootYes {пташину лапу} birdFootNo {подушечки чи ратиці, не пташину лапу} clawsYes {сліди кігтів} clawsNo {що слідів кігтів немає} xTestYes {що X вміщується між подушечками} xTestNo {що X перетинає подушечку} gaitWalk {слід кроком} gaitTrot {слід риссю} gaitBounds {групи по чотири} lineStraight {прямий слід} lineMeandering {звивистий слід} other {це}}, а його сліди зазвичай такого не мають',
   'hint.track':
-    '{feature, select, scale {Монета чи ваша долоня біля відбитка, щоб знати розмір} length {Довжина відбитка} width {Ширина відбитка} toes {Кількість пальців} claws {Чи видно сліди кігтів} xTest {Чи вміщується X між подушечками} other {Фото всього сліду: його візерунок і крок}}',
+    '{feature, select, scale {Монета чи ваша долоня біля відбитка, щоб знати розмір} birdFoot {Чи це пташина лапа, чи лапа звіра або ратиця} length {Довжина відбитка} width {Ширина відбитка} toes {Кількість пальців} claws {Чи видно сліди кігтів} xTest {Чи вміщується X між подушечками} other {Фото всього сліду: його візерунок і крок}}',
   'tracks.print': 'Відбиток',
   'tracks.guide':
     'Тримайте телефон рівно над одним чітким відбитком, а поруч покладіть монету чи долоню.',
@@ -120,10 +120,13 @@ export const uk: Catalogue = {
   'tracks.toesHint': 'На ратицях лічіть кожну половинку й кожен додатковий палець.',
   'tracks.showX': 'Накреслити X',
   'tracks.hideX': 'Сховати X',
+  'tracks.q.birdFoot': 'Пташина лапа: тонкі лінії пальців, без подушечок і ратиць?',
   'tracks.q.claws': 'Чи є сліди кігтів перед пальцями?',
   'tracks.q.xTest': 'Чи вміщується X між подушечками пальців і п’яткою, не перетинаючи їх?',
   'tracks.q.gait': 'Як лежать відбитки?',
   'tracks.q.line': 'Як іде слід?',
+  'tracks.a.birdFootYes': 'Пташина лапа',
+  'tracks.a.birdFootNo': 'Подушечки чи ратиці',
   'tracks.a.clawsYes': 'Є сліди кігтів',
   'tracks.a.clawsNo': 'Немає слідів кігтів',
   'tracks.a.xTestYes': 'X вміщується',

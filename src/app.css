@@ -503,6 +503,8 @@ button {
   gap: var(--space-xs) var(--space-s);
 }
 .evidence-photo {
+  /* In a flex column a photo would stretch to the width and lose its proportions */
+  align-self: flex-start;
   max-width: 100%;
   max-height: 14rem;
   border: 1px solid var(--mark-rule);
