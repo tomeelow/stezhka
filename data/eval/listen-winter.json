@@ -1,0 +1,6106 @@
+{
+ "name": "listen-winter",
+ "identifier": "listen",
+ "synthetic": false,
+ "about": "xeno-canto recordings of the 40 commonest winter birds of the pack (central Europe, A or B quality, no ND licences), each scored as one Listen event: its first 15 s in 1.5 s hops",
+ "sources": [
+  {
+   "id": "xc712689",
+   "url": "https://xeno-canto.org/712689",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Marcin Urbański, Poland, 2022-03-02"
+  },
+  {
+   "id": "xc711388",
+   "url": "https://xeno-canto.org/711388",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2022-03-27"
+  },
+  {
+   "id": "xc630259",
+   "url": "https://xeno-canto.org/630259",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Marcin Urbański, Poland, 2021-03-10"
+  },
+  {
+   "id": "xc625075",
+   "url": "https://xeno-canto.org/625075",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2021-02-28"
+  },
+  {
+   "id": "xc612194",
+   "url": "https://xeno-canto.org/612194",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-01"
+  },
+  {
+   "id": "xc737785",
+   "url": "https://xeno-canto.org/737785",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2022-03-21"
+  },
+  {
+   "id": "xc623713",
+   "url": "https://xeno-canto.org/623713",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-20"
+  },
+  {
+   "id": "xc592540",
+   "url": "https://xeno-canto.org/592540",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-03-08"
+  },
+  {
+   "id": "xc592538",
+   "url": "https://xeno-canto.org/592538",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-03-08"
+  },
+  {
+   "id": "xc592534",
+   "url": "https://xeno-canto.org/592534",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-03-08"
+  },
+  {
+   "id": "xc1099362",
+   "url": "https://xeno-canto.org/1099362",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2025-11-29"
+  },
+  {
+   "id": "xc965041",
+   "url": "https://xeno-canto.org/965041",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2025-01-23"
+  },
+  {
+   "id": "xc629617",
+   "url": "https://xeno-canto.org/629617",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-16"
+  },
+  {
+   "id": "xc629615",
+   "url": "https://xeno-canto.org/629615",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-16"
+  },
+  {
+   "id": "xc629614",
+   "url": "https://xeno-canto.org/629614",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-16"
+  },
+  {
+   "id": "xc634248",
+   "url": "https://xeno-canto.org/634248",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jacek Betleja, Poland, 2021-03-30"
+  },
+  {
+   "id": "xc618588",
+   "url": "https://xeno-canto.org/618588",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-30"
+  },
+  {
+   "id": "xc618581",
+   "url": "https://xeno-canto.org/618581",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-30"
+  },
+  {
+   "id": "xc512909",
+   "url": "https://xeno-canto.org/512909",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2019-12-21"
+  },
+  {
+   "id": "xc462593",
+   "url": "https://xeno-canto.org/462593",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Stanislas Wroza, Poland, 2019-03-20"
+  },
+  {
+   "id": "xc630169",
+   "url": "https://xeno-canto.org/630169",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Marcin Urbański, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc627886",
+   "url": "https://xeno-canto.org/627886",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-09"
+  },
+  {
+   "id": "xc627885",
+   "url": "https://xeno-canto.org/627885",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-09"
+  },
+  {
+   "id": "xc627883",
+   "url": "https://xeno-canto.org/627883",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-09"
+  },
+  {
+   "id": "xc627882",
+   "url": "https://xeno-canto.org/627882",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-09"
+  },
+  {
+   "id": "xc620524",
+   "url": "https://xeno-canto.org/620524",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc620522",
+   "url": "https://xeno-canto.org/620522",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc620519",
+   "url": "https://xeno-canto.org/620519",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc620515",
+   "url": "https://xeno-canto.org/620515",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc213777",
+   "url": "https://xeno-canto.org/213777",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2015-02-17"
+  },
+  {
+   "id": "xc1052458",
+   "url": "https://xeno-canto.org/1052458",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2025-11-01"
+  },
+  {
+   "id": "xc621617",
+   "url": "https://xeno-canto.org/621617",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2021-02-14"
+  },
+  {
+   "id": "xc621614",
+   "url": "https://xeno-canto.org/621614",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2021-02-14"
+  },
+  {
+   "id": "xc534054",
+   "url": "https://xeno-canto.org/534054",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-03-11"
+  },
+  {
+   "id": "xc512904",
+   "url": "https://xeno-canto.org/512904",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2019-12-21"
+  },
+  {
+   "id": "xc620451",
+   "url": "https://xeno-canto.org/620451",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc620450",
+   "url": "https://xeno-canto.org/620450",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc620449",
+   "url": "https://xeno-canto.org/620449",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc620448",
+   "url": "https://xeno-canto.org/620448",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-05"
+  },
+  {
+   "id": "xc536193",
+   "url": "https://xeno-canto.org/536193",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-03-19"
+  },
+  {
+   "id": "xc623870",
+   "url": "https://xeno-canto.org/623870",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-23"
+  },
+  {
+   "id": "xc623506",
+   "url": "https://xeno-canto.org/623506",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-21"
+  },
+  {
+   "id": "xc623504",
+   "url": "https://xeno-canto.org/623504",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-21"
+  },
+  {
+   "id": "xc532298",
+   "url": "https://xeno-canto.org/532298",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-03-05"
+  },
+  {
+   "id": "xc406042",
+   "url": "https://xeno-canto.org/406042",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2018-03-15"
+  },
+  {
+   "id": "xc512286",
+   "url": "https://xeno-canto.org/512286",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2019-12-16"
+  },
+  {
+   "id": "xc353987",
+   "url": "https://xeno-canto.org/353987",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Danuta Peplowska-Marczak, Poland, 2017-02-02"
+  },
+  {
+   "id": "xc353986",
+   "url": "https://xeno-canto.org/353986",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Danuta Peplowska-Marczak, Poland, 2017-02-02"
+  },
+  {
+   "id": "xc304016",
+   "url": "https://xeno-canto.org/304016",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2016-02-15"
+  },
+  {
+   "id": "xc123545",
+   "url": "https://xeno-canto.org/123545",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-03-03"
+  },
+  {
+   "id": "xc533782",
+   "url": "https://xeno-canto.org/533782",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-03-07"
+  },
+  {
+   "id": "xc113456",
+   "url": "https://xeno-canto.org/113456",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2012-11-25"
+  },
+  {
+   "id": "xc890793",
+   "url": "https://xeno-canto.org/890793",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2024-03-21"
+  },
+  {
+   "id": "xc696080",
+   "url": "https://xeno-canto.org/696080",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2021-12-28"
+  },
+  {
+   "id": "xc623030",
+   "url": "https://xeno-canto.org/623030",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2021-02-20"
+  },
+  {
+   "id": "xc912961",
+   "url": "https://xeno-canto.org/912961",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2024-03-17"
+  },
+  {
+   "id": "xc879871",
+   "url": "https://xeno-canto.org/879871",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Łukasz Bożycki, Poland, 2024-03-07"
+  },
+  {
+   "id": "xc741519",
+   "url": "https://xeno-canto.org/741519",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2022-03-27"
+  },
+  {
+   "id": "xc687349",
+   "url": "https://xeno-canto.org/687349",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2020-03-05"
+  },
+  {
+   "id": "xc623199",
+   "url": "https://xeno-canto.org/623199",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-21"
+  },
+  {
+   "id": "xc622701",
+   "url": "https://xeno-canto.org/622701",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-18"
+  },
+  {
+   "id": "xc622292",
+   "url": "https://xeno-canto.org/622292",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-17"
+  },
+  {
+   "id": "xc622278",
+   "url": "https://xeno-canto.org/622278",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-17"
+  },
+  {
+   "id": "xc622277",
+   "url": "https://xeno-canto.org/622277",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-17"
+  },
+  {
+   "id": "xc622276",
+   "url": "https://xeno-canto.org/622276",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-17"
+  },
+  {
+   "id": "xc303360",
+   "url": "https://xeno-canto.org/303360",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2016-02-12"
+  },
+  {
+   "id": "xc217379",
+   "url": "https://xeno-canto.org/217379",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2015-03-14"
+  },
+  {
+   "id": "xc217378",
+   "url": "https://xeno-canto.org/217378",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2015-03-14"
+  },
+  {
+   "id": "xc1059110",
+   "url": "https://xeno-canto.org/1059110",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-22"
+  },
+  {
+   "id": "xc1052795",
+   "url": "https://xeno-canto.org/1052795",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-05"
+  },
+  {
+   "id": "xc631534",
+   "url": "https://xeno-canto.org/631534",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Marcin Urbański, Poland, 2021-03-24"
+  },
+  {
+   "id": "xc462588",
+   "url": "https://xeno-canto.org/462588",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Stanislas Wroza, Poland, 2019-03-20"
+  },
+  {
+   "id": "xc462159",
+   "url": "https://xeno-canto.org/462159",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2019-03-17"
+  },
+  {
+   "id": "xc1051937",
+   "url": "https://xeno-canto.org/1051937",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-02"
+  },
+  {
+   "id": "xc1051932",
+   "url": "https://xeno-canto.org/1051932",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-02"
+  },
+  {
+   "id": "xc614528",
+   "url": "https://xeno-canto.org/614528",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-09"
+  },
+  {
+   "id": "xc519578",
+   "url": "https://xeno-canto.org/519578",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-01-12"
+  },
+  {
+   "id": "xc519566",
+   "url": "https://xeno-canto.org/519566",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-01-12"
+  },
+  {
+   "id": "xc153799",
+   "url": "https://xeno-canto.org/153799",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-11-03"
+  },
+  {
+   "id": "xc840007",
+   "url": "https://xeno-canto.org/840007",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2023-11-02"
+  },
+  {
+   "id": "xc130819",
+   "url": "https://xeno-canto.org/130819",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2012-07-13"
+  },
+  {
+   "id": "xc372298",
+   "url": "https://xeno-canto.org/372298",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Annette Hamann, Germany, 2017-05-20"
+  },
+  {
+   "id": "xc630212",
+   "url": "https://xeno-canto.org/630212",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jacek Betleja, Poland, 2021-03-19"
+  },
+  {
+   "id": "xc623278",
+   "url": "https://xeno-canto.org/623278",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-21"
+  },
+  {
+   "id": "xc623276",
+   "url": "https://xeno-canto.org/623276",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-21"
+  },
+  {
+   "id": "xc525887",
+   "url": "https://xeno-canto.org/525887",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-02-08"
+  },
+  {
+   "id": "xc113591",
+   "url": "https://xeno-canto.org/113591",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2012-11-27"
+  },
+  {
+   "id": "xc541936",
+   "url": "https://xeno-canto.org/541936",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2020-01-16"
+  },
+  {
+   "id": "xc126735",
+   "url": "https://xeno-canto.org/126735",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-03-03"
+  },
+  {
+   "id": "xc121690",
+   "url": "https://xeno-canto.org/121690",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-16"
+  },
+  {
+   "id": "xc1052002",
+   "url": "https://xeno-canto.org/1052002",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-02"
+  },
+  {
+   "id": "xc858237",
+   "url": "https://xeno-canto.org/858237",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2023-12-30"
+  },
+  {
+   "id": "xc462606",
+   "url": "https://xeno-canto.org/462606",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Stanislas Wroza, Poland, 2019-03-20"
+  },
+  {
+   "id": "xc149877",
+   "url": "https://xeno-canto.org/149877",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2011-02-21"
+  },
+  {
+   "id": "xc1136484",
+   "url": "https://xeno-canto.org/1136484",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2025-11-25"
+  },
+  {
+   "id": "xc1089945",
+   "url": "https://xeno-canto.org/1089945",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Michalski, Poland, 2026-03-06"
+  },
+  {
+   "id": "xc946984",
+   "url": "https://xeno-canto.org/946984",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2024-11-09"
+  },
+  {
+   "id": "xc407887",
+   "url": "https://xeno-canto.org/407887",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2018-03-25"
+  },
+  {
+   "id": "xc407886",
+   "url": "https://xeno-canto.org/407886",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2018-03-25"
+  },
+  {
+   "id": "xc407885",
+   "url": "https://xeno-canto.org/407885",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2018-03-25"
+  },
+  {
+   "id": "xc122465",
+   "url": "https://xeno-canto.org/122465",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-23"
+  },
+  {
+   "id": "xc122183",
+   "url": "https://xeno-canto.org/122183",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-20"
+  },
+  {
+   "id": "xc631293",
+   "url": "https://xeno-canto.org/631293",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-23"
+  },
+  {
+   "id": "xc612199",
+   "url": "https://xeno-canto.org/612199",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-01"
+  },
+  {
+   "id": "xc462958",
+   "url": "https://xeno-canto.org/462958",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Stanislas Wroza, Poland, 2019-03-21"
+  },
+  {
+   "id": "xc462141",
+   "url": "https://xeno-canto.org/462141",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Stanislas Wroza, Poland, 2019-03-17"
+  },
+  {
+   "id": "xc1059535",
+   "url": "https://xeno-canto.org/1059535",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-23"
+  },
+  {
+   "id": "xc592670",
+   "url": "https://xeno-canto.org/592670",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-22"
+  },
+  {
+   "id": "xc202317",
+   "url": "https://xeno-canto.org/202317",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2014-11-11"
+  },
+  {
+   "id": "xc202316",
+   "url": "https://xeno-canto.org/202316",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2014-11-11"
+  },
+  {
+   "id": "xc202315",
+   "url": "https://xeno-canto.org/202315",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2014-11-11"
+  },
+  {
+   "id": "xc1052005",
+   "url": "https://xeno-canto.org/1052005",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-02"
+  },
+  {
+   "id": "xc884646",
+   "url": "https://xeno-canto.org/884646",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2024-03-19"
+  },
+  {
+   "id": "xc617592",
+   "url": "https://xeno-canto.org/617592",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-23"
+  },
+  {
+   "id": "xc617128",
+   "url": "https://xeno-canto.org/617128",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-24"
+  },
+  {
+   "id": "xc617058",
+   "url": "https://xeno-canto.org/617058",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-24"
+  },
+  {
+   "id": "xc617056",
+   "url": "https://xeno-canto.org/617056",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-24"
+  },
+  {
+   "id": "xc702637",
+   "url": "https://xeno-canto.org/702637",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2022-02-15"
+  },
+  {
+   "id": "xc698694",
+   "url": "https://xeno-canto.org/698694",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2022-01-24"
+  },
+  {
+   "id": "xc697893",
+   "url": "https://xeno-canto.org/697893",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2022-01-19"
+  },
+  {
+   "id": "xc534792",
+   "url": "https://xeno-canto.org/534792",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-03-15"
+  },
+  {
+   "id": "xc924702",
+   "url": "https://xeno-canto.org/924702",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2023-08-27"
+  },
+  {
+   "id": "xc624532",
+   "url": "https://xeno-canto.org/624532",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-25"
+  },
+  {
+   "id": "xc624133",
+   "url": "https://xeno-canto.org/624133",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-23"
+  },
+  {
+   "id": "xc624132",
+   "url": "https://xeno-canto.org/624132",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-23"
+  },
+  {
+   "id": "xc624130",
+   "url": "https://xeno-canto.org/624130",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-23"
+  },
+  {
+   "id": "xc624129",
+   "url": "https://xeno-canto.org/624129",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-02-22"
+  },
+  {
+   "id": "xc1088233",
+   "url": "https://xeno-canto.org/1088233",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-03-13"
+  },
+  {
+   "id": "xc1088223",
+   "url": "https://xeno-canto.org/1088223",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-03-13"
+  },
+  {
+   "id": "xc1088219",
+   "url": "https://xeno-canto.org/1088219",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-03-13"
+  },
+  {
+   "id": "xc1088217",
+   "url": "https://xeno-canto.org/1088217",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-03-13"
+  },
+  {
+   "id": "xc1088212",
+   "url": "https://xeno-canto.org/1088212",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-03-13"
+  },
+  {
+   "id": "xc621981",
+   "url": "https://xeno-canto.org/621981",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-29"
+  },
+  {
+   "id": "xc621980",
+   "url": "https://xeno-canto.org/621980",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-29"
+  },
+  {
+   "id": "xc621979",
+   "url": "https://xeno-canto.org/621979",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-29"
+  },
+  {
+   "id": "xc621977",
+   "url": "https://xeno-canto.org/621977",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-29"
+  },
+  {
+   "id": "xc620504",
+   "url": "https://xeno-canto.org/620504",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-01-29"
+  },
+  {
+   "id": "xc634437",
+   "url": "https://xeno-canto.org/634437",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2021-03-30"
+  },
+  {
+   "id": "xc537768",
+   "url": "https://xeno-canto.org/537768",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-03-24"
+  },
+  {
+   "id": "xc534603",
+   "url": "https://xeno-canto.org/534603",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-03-15"
+  },
+  {
+   "id": "xc532236",
+   "url": "https://xeno-canto.org/532236",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-03-07"
+  },
+  {
+   "id": "xc513738",
+   "url": "https://xeno-canto.org/513738",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Sławomir Karpicki-Ignatowski, Poland, 2019-12-26"
+  },
+  {
+   "id": "xc1192214",
+   "url": "https://xeno-canto.org/1192214",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-11-05"
+  },
+  {
+   "id": "xc716260",
+   "url": "https://xeno-canto.org/716260",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2021-12-29"
+  },
+  {
+   "id": "xc716259",
+   "url": "https://xeno-canto.org/716259",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2021-12-29"
+  },
+  {
+   "id": "xc1070143",
+   "url": "https://xeno-canto.org/1070143",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Tomek Gogołek, Poland, 2026-01-01"
+  },
+  {
+   "id": "xc884665",
+   "url": "https://xeno-canto.org/884665",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2024-03-19"
+  },
+  {
+   "id": "xc1087180",
+   "url": "https://xeno-canto.org/1087180",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Beata Głębocka, Poland, 2026-03-09"
+  },
+  {
+   "id": "xc818952",
+   "url": "https://xeno-canto.org/818952",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2022-03-06"
+  },
+  {
+   "id": "xc524221",
+   "url": "https://xeno-canto.org/524221",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2019-12-22"
+  },
+  {
+   "id": "xc819703",
+   "url": "https://xeno-canto.org/819703",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2023-02-12"
+  },
+  {
+   "id": "xc818947",
+   "url": "https://xeno-canto.org/818947",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2022-02-06"
+  },
+  {
+   "id": "xc113544",
+   "url": "https://xeno-canto.org/113544",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2012-11-26"
+  },
+  {
+   "id": "xc1091139",
+   "url": "https://xeno-canto.org/1091139",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Franek Owczarek, Poland, 2026-03-23"
+  },
+  {
+   "id": "xc922662",
+   "url": "https://xeno-canto.org/922662",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Grzegorz Lorek, Poland, 2023-11-04"
+  },
+  {
+   "id": "xc864642",
+   "url": "https://xeno-canto.org/864642",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2024-01-30"
+  },
+  {
+   "id": "xc858282",
+   "url": "https://xeno-canto.org/858282",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2023-12-29"
+  },
+  {
+   "id": "xc127382",
+   "url": "https://xeno-canto.org/127382",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-26"
+  },
+  {
+   "id": "xc1052228",
+   "url": "https://xeno-canto.org/1052228",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-02"
+  },
+  {
+   "id": "xc1051945",
+   "url": "https://xeno-canto.org/1051945",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2025-11-02"
+  },
+  {
+   "id": "xc877910",
+   "url": "https://xeno-canto.org/877910",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2024-02-25"
+  },
+  {
+   "id": "xc857284",
+   "url": "https://xeno-canto.org/857284",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2023-12-23"
+  },
+  {
+   "id": "xc858277",
+   "url": "https://xeno-canto.org/858277",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2023-12-29"
+  },
+  {
+   "id": "xc526072",
+   "url": "https://xeno-canto.org/526072",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-02-09"
+  },
+  {
+   "id": "xc524172",
+   "url": "https://xeno-canto.org/524172",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2020-02-02"
+  },
+  {
+   "id": "xc513491",
+   "url": "https://xeno-canto.org/513491",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2019-12-26"
+  },
+  {
+   "id": "xc498216",
+   "url": "https://xeno-canto.org/498216",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Ireneusz Oleksik, Poland, 2019-09-19"
+  },
+  {
+   "id": "xc161538",
+   "url": "https://xeno-canto.org/161538",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-12-29"
+  },
+  {
+   "id": "xc738072",
+   "url": "https://xeno-canto.org/738072",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Marcin Sołowiej, Poland, 2021-11-25"
+  },
+  {
+   "id": "xc591078",
+   "url": "https://xeno-canto.org/591078",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-08-20"
+  },
+  {
+   "id": "xc554102",
+   "url": "https://xeno-canto.org/554102",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2020-05-01"
+  },
+  {
+   "id": "xc187098",
+   "url": "https://xeno-canto.org/187098",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2014-07-14"
+  },
+  {
+   "id": "xc627168",
+   "url": "https://xeno-canto.org/627168",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc627166",
+   "url": "https://xeno-canto.org/627166",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc627165",
+   "url": "https://xeno-canto.org/627165",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc627164",
+   "url": "https://xeno-canto.org/627164",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc627161",
+   "url": "https://xeno-canto.org/627161",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2021-03-05"
+  },
+  {
+   "id": "xc682692",
+   "url": "https://xeno-canto.org/682692",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Adam Gruszczyński, Poland, 2021-07-22"
+  },
+  {
+   "id": "xc589475",
+   "url": "https://xeno-canto.org/589475",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2017-07-23"
+  },
+  {
+   "id": "xc580319",
+   "url": "https://xeno-canto.org/580319",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Dawid Jablonski, Poland, 2020-07-18"
+  },
+  {
+   "id": "xc580318",
+   "url": "https://xeno-canto.org/580318",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Dawid Jablonski, Poland, 2020-07-18"
+  },
+  {
+   "id": "xc420205",
+   "url": "https://xeno-canto.org/420205",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Jarek Matusiak, Poland, 2018-06-11"
+  },
+  {
+   "id": "xc1192223",
+   "url": "https://xeno-canto.org/1192223",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-11-05"
+  },
+  {
+   "id": "xc1192219",
+   "url": "https://xeno-canto.org/1192219",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-11-05"
+  },
+  {
+   "id": "xc1192217",
+   "url": "https://xeno-canto.org/1192217",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-11-05"
+  },
+  {
+   "id": "xc1192212",
+   "url": "https://xeno-canto.org/1192212",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2026-11-05"
+  },
+  {
+   "id": "xc1062362",
+   "url": "https://xeno-canto.org/1062362",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Romuald Mikusek, Poland, 2025-11-30"
+  },
+  {
+   "id": "xc462611",
+   "url": "https://xeno-canto.org/462611",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Stanislas Wroza, Poland, 2019-03-20"
+  },
+  {
+   "id": "xc121680",
+   "url": "https://xeno-canto.org/121680",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-16"
+  },
+  {
+   "id": "xc121677",
+   "url": "https://xeno-canto.org/121677",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-02-16"
+  },
+  {
+   "id": "xc116226",
+   "url": "https://xeno-canto.org/116226",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+   "attribution": "Jarek Matusiak, Poland, 2013-01-01"
+  },
+  {
+   "id": "xc844858",
+   "url": "https://xeno-canto.org/844858",
+   "licence": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+   "attribution": "Karol Łanocha, Poland, 2023-11-29"
+  }
+ ],
+ "items": [
+  {
+   "id": "xc712689",
+   "truth": "parus-major",
+   "observedAt": "2022-03-02T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "parus-major",
+     "score": 0.8957
+    },
+    {
+     "taxonId": "columba-oenas",
+     "score": 0.5097
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.387
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.0745
+    },
+    {
+     "taxonId": "regulus-regulus",
+     "score": 0.038
+    }
+   ]
+  },
+  {
+   "id": "xc711388",
+   "truth": "parus-major",
+   "observedAt": "2022-03-27T06:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "parus-major",
+     "score": 0.9645
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.67
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.2508
+    },
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.1607
+    },
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.072
+    }
+   ]
+  },
+  {
+   "id": "xc630259",
+   "truth": "parus-major",
+   "observedAt": "2021-03-10T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "parus-major",
+     "score": 0.9735
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.5548
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.4712
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0266
+    }
+   ]
+  },
+  {
+   "id": "xc625075",
+   "truth": "parus-major",
+   "observedAt": "2021-02-28T09:18:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "parus-major",
+     "score": 0.9396
+    },
+    {
+     "taxonId": "certhia-brachydactyla",
+     "score": 0.7395
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.6516
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.1435
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.044
+    }
+   ]
+  },
+  {
+   "id": "xc612194",
+   "truth": "parus-major",
+   "observedAt": "2021-01-01T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.7079
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.6644
+    },
+    {
+     "taxonId": "prunella-modularis",
+     "score": 0.4285
+    },
+    {
+     "taxonId": "periparus-ater",
+     "score": 0.2968
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.1649
+    }
+   ]
+  },
+  {
+   "id": "xc737785",
+   "truth": "cyanistes-caeruleus",
+   "observedAt": "2022-03-21T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "certhia-brachydactyla",
+     "score": 0.9084
+    },
+    {
+     "taxonId": "periparus-ater",
+     "score": 0.9024
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.8685
+    },
+    {
+     "taxonId": "regulus-ignicapilla",
+     "score": 0.4699
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.4333
+    }
+   ]
+  },
+  {
+   "id": "xc623713",
+   "truth": "cyanistes-caeruleus",
+   "observedAt": "2021-02-20T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.9417
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.8468
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.759
+    },
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.6787
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.6086
+    }
+   ]
+  },
+  {
+   "id": "xc592540",
+   "truth": "cyanistes-caeruleus",
+   "observedAt": "2020-03-08T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.9433
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.3077
+    },
+    {
+     "taxonId": "lophophanes-cristatus",
+     "score": 0.1081
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0866
+    },
+    {
+     "taxonId": "plectrophenax-nivalis",
+     "score": 0.0612
+    }
+   ]
+  },
+  {
+   "id": "xc592538",
+   "truth": "cyanistes-caeruleus",
+   "observedAt": "2020-03-08T10:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "zonotrichia-leucophrys",
+     "score": 0.0267
+    },
+    {
+     "taxonId": "periparus-ater",
+     "score": 0.0203
+    }
+   ]
+  },
+  {
+   "id": "xc592534",
+   "truth": "cyanistes-caeruleus",
+   "observedAt": "2020-03-08T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.9594
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.0683
+    },
+    {
+     "taxonId": "hirundo-rustica",
+     "score": 0.0256
+    },
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.0224
+    }
+   ]
+  },
+  {
+   "id": "xc1099362",
+   "truth": "corvus-corax",
+   "observedAt": "2025-11-29T17:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.9394
+    }
+   ]
+  },
+  {
+   "id": "xc965041",
+   "truth": "corvus-corax",
+   "observedAt": "2025-01-23T06:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.9531
+    },
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.0827
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.0334
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.0209
+    }
+   ]
+  },
+  {
+   "id": "xc629617",
+   "truth": "corvus-corax",
+   "observedAt": "2021-03-16T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.9688
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.8505
+    },
+    {
+     "taxonId": "certhia-brachydactyla",
+     "score": 0.5341
+    },
+    {
+     "taxonId": "coragyps-atratus",
+     "score": 0.1643
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.0811
+    }
+   ]
+  },
+  {
+   "id": "xc629615",
+   "truth": "corvus-corax",
+   "observedAt": "2021-03-16T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.9611
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.2975
+    },
+    {
+     "taxonId": "lophophanes-cristatus",
+     "score": 0.2209
+    },
+    {
+     "taxonId": "branta-canadensis",
+     "score": 0.0661
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.0274
+    }
+   ]
+  },
+  {
+   "id": "xc629614",
+   "truth": "corvus-corax",
+   "observedAt": "2021-03-16T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.9316
+    },
+    {
+     "taxonId": "turdus-viscivorus",
+     "score": 0.8581
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.1947
+    },
+    {
+     "taxonId": "lophophanes-cristatus",
+     "score": 0.1579
+    },
+    {
+     "taxonId": "branta-canadensis",
+     "score": 0.0861
+    }
+   ]
+  },
+  {
+   "id": "xc634248",
+   "truth": "anas-platyrhynchos",
+   "observedAt": "2021-03-30T18:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.913
+    },
+    {
+     "taxonId": "anas-rubripes",
+     "score": 0.0238
+    }
+   ]
+  },
+  {
+   "id": "xc618588",
+   "truth": "anas-platyrhynchos",
+   "observedAt": "2021-01-30T10:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.9359
+    },
+    {
+     "taxonId": "anas-superciliosa",
+     "score": 0.0472
+    },
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.0306
+    },
+    {
+     "taxonId": "anas-rubripes",
+     "score": 0.0269
+    }
+   ]
+  },
+  {
+   "id": "xc618581",
+   "truth": "anas-platyrhynchos",
+   "observedAt": "2021-01-30T10:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.9633
+    },
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.0689
+    },
+    {
+     "taxonId": "mareca-strepera",
+     "score": 0.0581
+    },
+    {
+     "taxonId": "anas-zonorhyncha",
+     "score": 0.0296
+    },
+    {
+     "taxonId": "anas-rubripes",
+     "score": 0.0281
+    }
+   ]
+  },
+  {
+   "id": "xc512909",
+   "truth": "anas-platyrhynchos",
+   "observedAt": "2019-12-21T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.9529
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.1589
+    },
+    {
+     "taxonId": "thinornis-dubius",
+     "score": 0.0866
+    },
+    {
+     "taxonId": "fulica-americana",
+     "score": 0.0553
+    },
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.0484
+    }
+   ]
+  },
+  {
+   "id": "xc462593",
+   "truth": "anas-platyrhynchos",
+   "observedAt": "2019-03-20T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.7264
+    },
+    {
+     "taxonId": "alauda-arvensis",
+     "score": 0.6847
+    },
+    {
+     "taxonId": "cistothorus-palustris",
+     "score": 0.4691
+    },
+    {
+     "taxonId": "anas-zonorhyncha",
+     "score": 0.077
+    },
+    {
+     "taxonId": "anas-diazi",
+     "score": 0.0676
+    }
+   ]
+  },
+  {
+   "id": "xc630169",
+   "truth": "buteo-buteo",
+   "observedAt": "2021-03-05T16:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "buteo-buteo",
+     "score": 0.9838
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.0657
+    },
+    {
+     "taxonId": "strix-virgata",
+     "score": 0.0302
+    }
+   ]
+  },
+  {
+   "id": "xc627886",
+   "truth": "buteo-buteo",
+   "observedAt": "2021-03-09T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "aquila-chrysaetos",
+     "score": 0.2139
+    },
+    {
+     "taxonId": "speculanas-specularis",
+     "score": 0.2112
+    },
+    {
+     "taxonId": "perisoreus-canadensis",
+     "score": 0.1393
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.1042
+    },
+    {
+     "taxonId": "podilymbus-podiceps",
+     "score": 0.1023
+    }
+   ]
+  },
+  {
+   "id": "xc627885",
+   "truth": "buteo-buteo",
+   "observedAt": "2021-03-09T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.7234
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.6492
+    },
+    {
+     "taxonId": "podiceps-major",
+     "score": 0.1226
+    },
+    {
+     "taxonId": "leucogeranus-leucogeranus",
+     "score": 0.0879
+    },
+    {
+     "taxonId": "fulica-armillata",
+     "score": 0.0416
+    }
+   ]
+  },
+  {
+   "id": "xc627883",
+   "truth": "buteo-buteo",
+   "observedAt": "2021-03-09T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "buteo-buteo",
+     "score": 0.9531
+    },
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.8066
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.7181
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.0954
+    },
+    {
+     "taxonId": "periparus-ater",
+     "score": 0.0687
+    }
+   ]
+  },
+  {
+   "id": "xc627882",
+   "truth": "buteo-buteo",
+   "observedAt": "2021-03-09T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "buteo-buteo",
+     "score": 0.9356
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.1276
+    },
+    {
+     "taxonId": "nucifraga-columbiana",
+     "score": 0.0992
+    },
+    {
+     "taxonId": "dryocopus-pileatus",
+     "score": 0.0763
+    },
+    {
+     "taxonId": "cyanocitta-stelleri",
+     "score": 0.0586
+    }
+   ]
+  },
+  {
+   "id": "xc620524",
+   "truth": "pica-pica",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pica-pica",
+     "score": 0.9448
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.0255
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0211
+    }
+   ]
+  },
+  {
+   "id": "xc620522",
+   "truth": "pica-pica",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pica-pica",
+     "score": 0.9544
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.4686
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0611
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.0461
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.0367
+    }
+   ]
+  },
+  {
+   "id": "xc620519",
+   "truth": "pica-pica",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pica-pica",
+     "score": 0.966
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.2214
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.1481
+    },
+    {
+     "taxonId": "conopophaga-roberti",
+     "score": 0.0293
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.0207
+    }
+   ]
+  },
+  {
+   "id": "xc620515",
+   "truth": "pica-pica",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pica-pica",
+     "score": 0.9684
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.0497
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.032
+    },
+    {
+     "taxonId": "phalacrocorax-carbo",
+     "score": 0.0213
+    }
+   ]
+  },
+  {
+   "id": "xc213777",
+   "truth": "pica-pica",
+   "observedAt": "2015-02-17T09:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pica-pica",
+     "score": 0.9567
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.3086
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0887
+    },
+    {
+     "taxonId": "locustella-fluviatilis",
+     "score": 0.082
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.0529
+    }
+   ]
+  },
+  {
+   "id": "xc1052458",
+   "truth": "cygnus-olor",
+   "observedAt": "2025-11-01T14:10:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.7879
+    },
+    {
+     "taxonId": "poecile-montanus",
+     "score": 0.7586
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.4974
+    },
+    {
+     "taxonId": "anser-serrirostris",
+     "score": 0.1653
+    },
+    {
+     "taxonId": "cygnus-cygnus",
+     "score": 0.1379
+    }
+   ]
+  },
+  {
+   "id": "xc621617",
+   "truth": "cygnus-olor",
+   "observedAt": "2021-02-14T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.9843
+    },
+    {
+     "taxonId": "cygnus-columbianus",
+     "score": 0.142
+    }
+   ]
+  },
+  {
+   "id": "xc621614",
+   "truth": "cygnus-olor",
+   "observedAt": "2021-02-14T11:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.9779
+    },
+    {
+     "taxonId": "cygnus-cygnus",
+     "score": 0.045
+    }
+   ]
+  },
+  {
+   "id": "xc534054",
+   "truth": "cygnus-olor",
+   "observedAt": "2020-03-11T21:47:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.9319
+    }
+   ]
+  },
+  {
+   "id": "xc512904",
+   "truth": "cygnus-olor",
+   "observedAt": "2019-12-21T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.5554
+    },
+    {
+     "taxonId": "agelaius-phoeniceus",
+     "score": 0.0282
+    },
+    {
+     "taxonId": "oxyura-jamaicensis",
+     "score": 0.0212
+    }
+   ]
+  },
+  {
+   "id": "xc620451",
+   "truth": "corvus-cornix",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.5154
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.3474
+    },
+    {
+     "taxonId": "corvus-brachyrhynchos",
+     "score": 0.2044
+    },
+    {
+     "taxonId": "phalacrocorax-carbo",
+     "score": 0.0897
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.038
+    }
+   ]
+  },
+  {
+   "id": "xc620450",
+   "truth": "corvus-cornix",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.814
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.6418
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.0219
+    }
+   ]
+  },
+  {
+   "id": "xc620449",
+   "truth": "corvus-cornix",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.8566
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.5203
+    },
+    {
+     "taxonId": "lipaugus-vociferans",
+     "score": 0.0701
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.028
+    },
+    {
+     "taxonId": "attila-spadiceus",
+     "score": 0.0273
+    }
+   ]
+  },
+  {
+   "id": "xc620448",
+   "truth": "corvus-cornix",
+   "observedAt": "2021-02-05T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.7649
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.4561
+    },
+    {
+     "taxonId": "petrochelidon-pyrrhonota",
+     "score": 0.0719
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.07
+    },
+    {
+     "taxonId": "tadorna-tadorna",
+     "score": 0.0612
+    }
+   ]
+  },
+  {
+   "id": "xc536193",
+   "truth": "corvus-cornix",
+   "observedAt": "2020-03-19T09:15:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.8818
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.8367
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.3324
+    },
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.1518
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.1484
+    }
+   ]
+  },
+  {
+   "id": "xc623870",
+   "truth": "garrulus-glandarius",
+   "observedAt": "2021-02-23T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.9732
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.8454
+    },
+    {
+     "taxonId": "certhia-brachydactyla",
+     "score": 0.1856
+    },
+    {
+     "taxonId": "turdus-migratorius",
+     "score": 0.118
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.0729
+    }
+   ]
+  },
+  {
+   "id": "xc623506",
+   "truth": "garrulus-glandarius",
+   "observedAt": "2021-02-21T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "nucifraga-caryocatactes",
+     "score": 0.7495
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.3834
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.1398
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.1347
+    },
+    {
+     "taxonId": "nucifraga-columbiana",
+     "score": 0.0642
+    }
+   ]
+  },
+  {
+   "id": "xc623504",
+   "truth": "garrulus-glandarius",
+   "observedAt": "2021-02-21T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.957
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.5452
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.5064
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.2416
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.1571
+    }
+   ]
+  },
+  {
+   "id": "xc532298",
+   "truth": "garrulus-glandarius",
+   "observedAt": "2020-03-05T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.9148
+    },
+    {
+     "taxonId": "aegithalos-caudatus",
+     "score": 0.5128
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.0339
+    },
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.0292
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0208
+    }
+   ]
+  },
+  {
+   "id": "xc406042",
+   "truth": "garrulus-glandarius",
+   "observedAt": "2018-03-15T09:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "astur-gentilis",
+     "score": 0.9257
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.1894
+    },
+    {
+     "taxonId": "melanitta-nigra",
+     "score": 0.1248
+    },
+    {
+     "taxonId": "mareca-penelope",
+     "score": 0.1157
+    },
+    {
+     "taxonId": "accipiter-nisus",
+     "score": 0.0981
+    }
+   ]
+  },
+  {
+   "id": "xc512286",
+   "truth": "dendrocopos-major",
+   "observedAt": "2019-12-16T11:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.9502
+    },
+    {
+     "taxonId": "regulus-regulus",
+     "score": 0.148
+    },
+    {
+     "taxonId": "picoides-dorsalis",
+     "score": 0.1284
+    },
+    {
+     "taxonId": "picoides-tridactylus",
+     "score": 0.0729
+    },
+    {
+     "taxonId": "dendrocopos-leucotos",
+     "score": 0.0501
+    }
+   ]
+  },
+  {
+   "id": "xc353987",
+   "truth": "dendrocopos-major",
+   "observedAt": "2017-02-02T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.889
+    },
+    {
+     "taxonId": "picoides-arcticus",
+     "score": 0.22
+    },
+    {
+     "taxonId": "dryocopus-pileatus",
+     "score": 0.1999
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.1297
+    },
+    {
+     "taxonId": "cyanocitta-cristata",
+     "score": 0.1096
+    }
+   ]
+  },
+  {
+   "id": "xc353986",
+   "truth": "dendrocopos-major",
+   "observedAt": "2017-02-02T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.8889
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.5349
+    },
+    {
+     "taxonId": "dryocopus-pileatus",
+     "score": 0.527
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.1553
+    },
+    {
+     "taxonId": "picoides-dorsalis",
+     "score": 0.1344
+    }
+   ]
+  },
+  {
+   "id": "xc304016",
+   "truth": "dendrocopos-major",
+   "observedAt": "2016-02-15T12:10:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.9563
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0791
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0361
+    }
+   ]
+  },
+  {
+   "id": "xc123545",
+   "truth": "dendrocopos-major",
+   "observedAt": "2013-03-03T16:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "callipepla-gambelii",
+     "score": 0.87
+    },
+    {
+     "taxonId": "diopsittaca-nobilis",
+     "score": 0.6082
+    },
+    {
+     "taxonId": "spinus-tristis",
+     "score": 0.1398
+    },
+    {
+     "taxonId": "phoenicurus-ochruros",
+     "score": 0.1022
+    },
+    {
+     "taxonId": "ptyonoprogne-rupestris",
+     "score": 0.0945
+    }
+   ]
+  },
+  {
+   "id": "xc533782",
+   "truth": "ardea-cinerea",
+   "observedAt": "2020-03-07T22:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.9864
+    },
+    {
+     "taxonId": "ardea-herodias",
+     "score": 0.0446
+    },
+    {
+     "taxonId": "ardea-purpurea",
+     "score": 0.0243
+    }
+   ]
+  },
+  {
+   "id": "xc113456",
+   "truth": "ardea-cinerea",
+   "observedAt": "2012-11-25T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.8614
+    },
+    {
+     "taxonId": "ardea-herodias",
+     "score": 0.6008
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.5238
+    },
+    {
+     "taxonId": "ardea-purpurea",
+     "score": 0.1134
+    },
+    {
+     "taxonId": "alopochen-aegyptiaca",
+     "score": 0.0902
+    }
+   ]
+  },
+  {
+   "id": "xc890793",
+   "truth": "ardea-cinerea",
+   "observedAt": "2024-03-21T02:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "botaurus-stellaris",
+     "score": 0.8245
+    },
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.7377
+    },
+    {
+     "taxonId": "ardea-herodias",
+     "score": 0.2024
+    },
+    {
+     "taxonId": "ardea-purpurea",
+     "score": 0.146
+    },
+    {
+     "taxonId": "anser-anser",
+     "score": 0.0355
+    }
+   ]
+  },
+  {
+   "id": "xc696080",
+   "truth": "ardea-cinerea",
+   "observedAt": "2021-12-28T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.5501
+    }
+   ]
+  },
+  {
+   "id": "xc623030",
+   "truth": "ardea-cinerea",
+   "observedAt": "2021-02-20T03:54:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.866
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.1183
+    },
+    {
+     "taxonId": "cygnus-cygnus",
+     "score": 0.1083
+    },
+    {
+     "taxonId": "cygnus-columbianus",
+     "score": 0.0479
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.0459
+    }
+   ]
+  },
+  {
+   "id": "xc912961",
+   "truth": "turdus-merula",
+   "observedAt": "2024-03-17T07:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.924
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.6614
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.4565
+    },
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.3874
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.2048
+    }
+   ]
+  },
+  {
+   "id": "xc879871",
+   "truth": "turdus-merula",
+   "observedAt": "2024-03-07T16:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.9291
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.0668
+    },
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.0433
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0347
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.0288
+    }
+   ]
+  },
+  {
+   "id": "xc741519",
+   "truth": "turdus-merula",
+   "observedAt": "2022-03-27T16:45:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.9258
+    },
+    {
+     "taxonId": "turdus-rufopalliatus",
+     "score": 0.0378
+    },
+    {
+     "taxonId": "cossypha-natalensis",
+     "score": 0.0367
+    },
+    {
+     "taxonId": "cossypha-dichroa",
+     "score": 0.0329
+    },
+    {
+     "taxonId": "cossypha-semirufa",
+     "score": 0.0267
+    }
+   ]
+  },
+  {
+   "id": "xc687349",
+   "truth": "turdus-merula",
+   "observedAt": "2020-03-05T05:15:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-viscivorus",
+     "score": 0.849
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.7511
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.7018
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.6595
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.0868
+    }
+   ]
+  },
+  {
+   "id": "xc623199",
+   "truth": "turdus-merula",
+   "observedAt": "2021-02-21T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.9188
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.8255
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.6375
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.567
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.2203
+    }
+   ]
+  },
+  {
+   "id": "xc622701",
+   "truth": "phalacrocorax-carbo",
+   "observedAt": "2021-02-18T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phalacrocorax-carbo",
+     "score": 0.2664
+    },
+    {
+     "taxonId": "nannopterum-auritum",
+     "score": 0.0836
+    }
+   ]
+  },
+  {
+   "id": "xc622292",
+   "truth": "phalacrocorax-carbo",
+   "observedAt": "2021-02-17T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.801
+    },
+    {
+     "taxonId": "mergus-serrator",
+     "score": 0.0519
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.0429
+    },
+    {
+     "taxonId": "branta-bernicla",
+     "score": 0.0359
+    },
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.0329
+    }
+   ]
+  },
+  {
+   "id": "xc622278",
+   "truth": "phalacrocorax-carbo",
+   "observedAt": "2021-02-17T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.9745
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.7704
+    },
+    {
+     "taxonId": "branta-canadensis",
+     "score": 0.3265
+    },
+    {
+     "taxonId": "phalacrocorax-carbo",
+     "score": 0.262
+    },
+    {
+     "taxonId": "nannopterum-auritum",
+     "score": 0.2035
+    }
+   ]
+  },
+  {
+   "id": "xc622277",
+   "truth": "phalacrocorax-carbo",
+   "observedAt": "2021-02-17T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phalacrocorax-carbo",
+     "score": 0.5637
+    },
+    {
+     "taxonId": "somateria-mollissima",
+     "score": 0.0904
+    },
+    {
+     "taxonId": "larus-marinus",
+     "score": 0.0345
+    },
+    {
+     "taxonId": "uria-aalge",
+     "score": 0.032
+    }
+   ]
+  },
+  {
+   "id": "xc622276",
+   "truth": "phalacrocorax-carbo",
+   "observedAt": "2021-02-17T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phalacrocorax-carbo",
+     "score": 0.7898
+    },
+    {
+     "taxonId": "plegadis-chihi",
+     "score": 0.4062
+    },
+    {
+     "taxonId": "plegadis-falcinellus",
+     "score": 0.3593
+    },
+    {
+     "taxonId": "anas-crecca",
+     "score": 0.0786
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.0633
+    }
+   ]
+  },
+  {
+   "id": "xc303360",
+   "truth": "pyrrhula-pyrrhula",
+   "observedAt": "2016-02-12T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.9587
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.8852
+    },
+    {
+     "taxonId": "certhia-familiaris",
+     "score": 0.5183
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.0905
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0722
+    }
+   ]
+  },
+  {
+   "id": "xc217379",
+   "truth": "pyrrhula-pyrrhula",
+   "observedAt": "2015-03-14T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.7919
+    },
+    {
+     "taxonId": "rhipidura-fuliginosa",
+     "score": 0.1199
+    },
+    {
+     "taxonId": "anthochaera-chrysoptera",
+     "score": 0.0439
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.0367
+    },
+    {
+     "taxonId": "promerops-gurneyi",
+     "score": 0.0349
+    }
+   ]
+  },
+  {
+   "id": "xc217378",
+   "truth": "pyrrhula-pyrrhula",
+   "observedAt": "2015-03-14T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.7569
+    },
+    {
+     "taxonId": "pyrope-pyrope",
+     "score": 0.5679
+    },
+    {
+     "taxonId": "myiarchus-cinerascens",
+     "score": 0.1482
+    },
+    {
+     "taxonId": "polioptila-caerulea",
+     "score": 0.1456
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.1178
+    }
+   ]
+  },
+  {
+   "id": "xc1059110",
+   "truth": "pyrrhula-pyrrhula",
+   "observedAt": "2025-11-22T13:01:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.8604
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.1197
+    }
+   ]
+  },
+  {
+   "id": "xc1052795",
+   "truth": "pyrrhula-pyrrhula",
+   "observedAt": "2025-11-05T12:58:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.9041
+    },
+    {
+     "taxonId": "regulus-satrapa",
+     "score": 0.0945
+    },
+    {
+     "taxonId": "myadestes-townsendi",
+     "score": 0.0584
+    },
+    {
+     "taxonId": "certhia-americana",
+     "score": 0.0487
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.0444
+    }
+   ]
+  },
+  {
+   "id": "xc631534",
+   "truth": "emberiza-citrinella",
+   "observedAt": "2021-03-24T17:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.9538
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0958
+    },
+    {
+     "taxonId": "saltator-grossus",
+     "score": 0.0874
+    },
+    {
+     "taxonId": "alauda-arvensis",
+     "score": 0.0256
+    },
+    {
+     "taxonId": "emberiza-leucocephalos",
+     "score": 0.0228
+    }
+   ]
+  },
+  {
+   "id": "xc462588",
+   "truth": "emberiza-citrinella",
+   "observedAt": "2019-03-20T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.9214
+    },
+    {
+     "taxonId": "alauda-arvensis",
+     "score": 0.8624
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.1894
+    },
+    {
+     "taxonId": "phasianus-colchicus",
+     "score": 0.1142
+    },
+    {
+     "taxonId": "emberiza-calandra",
+     "score": 0.0637
+    }
+   ]
+  },
+  {
+   "id": "xc462159",
+   "truth": "emberiza-citrinella",
+   "observedAt": "2019-03-17T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.9376
+    },
+    {
+     "taxonId": "alauda-arvensis",
+     "score": 0.8897
+    },
+    {
+     "taxonId": "emberiza-calandra",
+     "score": 0.0964
+    },
+    {
+     "taxonId": "coturnix-coturnix",
+     "score": 0.0312
+    },
+    {
+     "taxonId": "motacilla-alba",
+     "score": 0.0255
+    }
+   ]
+  },
+  {
+   "id": "xc1051937",
+   "truth": "emberiza-citrinella",
+   "observedAt": "2025-11-02T13:04:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.8261
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.1255
+    },
+    {
+     "taxonId": "meleagris-gallopavo",
+     "score": 0.0926
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.0729
+    },
+    {
+     "taxonId": "emberiza-hortulana",
+     "score": 0.0472
+    }
+   ]
+  },
+  {
+   "id": "xc1051932",
+   "truth": "emberiza-citrinella",
+   "observedAt": "2025-11-02T13:05:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phasianus-colchicus",
+     "score": 0.9323
+    },
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.7777
+    },
+    {
+     "taxonId": "gallinula-chloropus",
+     "score": 0.2664
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.1876
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.1424
+    }
+   ]
+  },
+  {
+   "id": "xc614528",
+   "truth": "corvus-frugilegus",
+   "observedAt": "2021-01-09T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.7026
+    },
+    {
+     "taxonId": "gallinula-chloropus",
+     "score": 0.1845
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.113
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.0635
+    },
+    {
+     "taxonId": "thalasseus-bergii",
+     "score": 0.0631
+    }
+   ]
+  },
+  {
+   "id": "xc519578",
+   "truth": "corvus-frugilegus",
+   "observedAt": "2020-01-12T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.9853
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.6211
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.0204
+    }
+   ]
+  },
+  {
+   "id": "xc519566",
+   "truth": "corvus-frugilegus",
+   "observedAt": "2020-01-12T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.9751
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.7903
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.0394
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.0292
+    },
+    {
+     "taxonId": "gallinula-chloropus",
+     "score": 0.0284
+    }
+   ]
+  },
+  {
+   "id": "xc153799",
+   "truth": "corvus-frugilegus",
+   "observedAt": "2013-11-03T14:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.9685
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.5198
+    }
+   ]
+  },
+  {
+   "id": "xc840007",
+   "truth": "corvus-frugilegus",
+   "observedAt": "2023-11-02T12:27:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.9338
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.6021
+    },
+    {
+     "taxonId": "corvus-ossifragus",
+     "score": 0.3691
+    },
+    {
+     "taxonId": "pica-serica",
+     "score": 0.2417
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.0281
+    }
+   ]
+  },
+  {
+   "id": "xc130819",
+   "truth": "mergus-merganser",
+   "observedAt": "2012-07-13T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "lophonetta-specularioides",
+     "score": 0.3366
+    },
+    {
+     "taxonId": "branta-bernicla",
+     "score": 0.151
+    },
+    {
+     "taxonId": "plegadis-chihi",
+     "score": 0.0976
+    },
+    {
+     "taxonId": "tachyeres-patachonicus",
+     "score": 0.087
+    },
+    {
+     "taxonId": "mergus-serrator",
+     "score": 0.0627
+    }
+   ]
+  },
+  {
+   "id": "xc372298",
+   "truth": "mergus-merganser",
+   "observedAt": "2017-05-20T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phylloscopus-trochilus",
+     "score": 0.8522
+    },
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.6447
+    },
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.5603
+    },
+    {
+     "taxonId": "mergus-merganser",
+     "score": 0.5412
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.4345
+    }
+   ]
+  },
+  {
+   "id": "xc630212",
+   "truth": "coloeus-monedula",
+   "observedAt": "2021-03-19T18:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.9578
+    },
+    {
+     "taxonId": "cuculus-canorus",
+     "score": 0.0668
+    }
+   ]
+  },
+  {
+   "id": "xc623278",
+   "truth": "coloeus-monedula",
+   "observedAt": "2021-02-21T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.9163
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.0576
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.0263
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0252
+    }
+   ]
+  },
+  {
+   "id": "xc623276",
+   "truth": "coloeus-monedula",
+   "observedAt": "2021-02-21T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.9467
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.0767
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.0228
+    }
+   ]
+  },
+  {
+   "id": "xc525887",
+   "truth": "coloeus-monedula",
+   "observedAt": "2020-02-08T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.9404
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.2788
+    },
+    {
+     "taxonId": "larus-michahellis",
+     "score": 0.052
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.0517
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.0487
+    }
+   ]
+  },
+  {
+   "id": "xc113591",
+   "truth": "coloeus-monedula",
+   "observedAt": "2012-11-27T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.9477
+    },
+    {
+     "taxonId": "gallus-gallus",
+     "score": 0.1538
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.1182
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.1114
+    },
+    {
+     "taxonId": "trogon-massena",
+     "score": 0.0572
+    }
+   ]
+  },
+  {
+   "id": "xc541936",
+   "truth": "spinus-spinus",
+   "observedAt": "2020-01-16T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "spinus-spinus",
+     "score": 0.9475
+    },
+    {
+     "taxonId": "spinus-barbatus",
+     "score": 0.8226
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.3731
+    },
+    {
+     "taxonId": "spinus-magellanicus",
+     "score": 0.1241
+    },
+    {
+     "taxonId": "spinus-pinus",
+     "score": 0.1217
+    }
+   ]
+  },
+  {
+   "id": "xc126735",
+   "truth": "spinus-spinus",
+   "observedAt": "2013-03-03T15:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "parus-major",
+     "score": 0.8822
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.2671
+    },
+    {
+     "taxonId": "garrulus-glandarius",
+     "score": 0.2162
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0874
+    },
+    {
+     "taxonId": "periparus-ater",
+     "score": 0.084
+    }
+   ]
+  },
+  {
+   "id": "xc121690",
+   "truth": "spinus-spinus",
+   "observedAt": "2013-02-16T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "spinus-spinus",
+     "score": 0.9427
+    },
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.8651
+    },
+    {
+     "taxonId": "acanthis-flammea",
+     "score": 0.1061
+    },
+    {
+     "taxonId": "spinus-psaltria",
+     "score": 0.0958
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.0943
+    }
+   ]
+  },
+  {
+   "id": "xc1052002",
+   "truth": "spinus-spinus",
+   "observedAt": "2025-11-02T12:08:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "spinus-spinus",
+     "score": 0.9235
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.7271
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.4565
+    },
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.334
+    },
+    {
+     "taxonId": "regulus-regulus",
+     "score": 0.3192
+    }
+   ]
+  },
+  {
+   "id": "xc858237",
+   "truth": "spinus-spinus",
+   "observedAt": "2023-12-30T13:19:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "spinus-spinus",
+     "score": 0.3819
+    },
+    {
+     "taxonId": "regulus-regulus",
+     "score": 0.3181
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0812
+    },
+    {
+     "taxonId": "glaucidium-gnoma",
+     "score": 0.0783
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.0777
+    }
+   ]
+  },
+  {
+   "id": "xc462606",
+   "truth": "passer-montanus",
+   "observedAt": "2019-03-20T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.789
+    },
+    {
+     "taxonId": "passer-hispaniolensis",
+     "score": 0.7749
+    },
+    {
+     "taxonId": "passer-montanus",
+     "score": 0.3239
+    },
+    {
+     "taxonId": "passer-melanurus",
+     "score": 0.0584
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.0516
+    }
+   ]
+  },
+  {
+   "id": "xc149877",
+   "truth": "passer-montanus",
+   "observedAt": "2011-02-21T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.0955
+    },
+    {
+     "taxonId": "emblema-pictum",
+     "score": 0.0824
+    },
+    {
+     "taxonId": "phalaropus-lobatus",
+     "score": 0.0513
+    },
+    {
+     "taxonId": "rhopophilus-albosuperciliaris",
+     "score": 0.0247
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.0225
+    }
+   ]
+  },
+  {
+   "id": "xc1136484",
+   "truth": "passer-montanus",
+   "observedAt": "2025-11-25T09:25:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.8777
+    },
+    {
+     "taxonId": "passer-hispaniolensis",
+     "score": 0.21
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.0657
+    }
+   ]
+  },
+  {
+   "id": "xc1089945",
+   "truth": "passer-montanus",
+   "observedAt": "2026-03-06T08:29:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.9399
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.7719
+    },
+    {
+     "taxonId": "motacilla-alba",
+     "score": 0.6124
+    },
+    {
+     "taxonId": "alauda-arvensis",
+     "score": 0.4948
+    },
+    {
+     "taxonId": "anthus-campestris",
+     "score": 0.2547
+    }
+   ]
+  },
+  {
+   "id": "xc946984",
+   "truth": "passer-montanus",
+   "observedAt": "2024-11-09T14:23:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.4415
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.3566
+    },
+    {
+     "taxonId": "aegithalos-caudatus",
+     "score": 0.2255
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.21
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.1664
+    }
+   ]
+  },
+  {
+   "id": "xc407887",
+   "truth": "sitta-europaea",
+   "observedAt": "2018-03-25T09:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.9628
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.0323
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.0207
+    }
+   ]
+  },
+  {
+   "id": "xc407886",
+   "truth": "sitta-europaea",
+   "observedAt": "2018-03-25T09:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.9737
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.0572
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.0302
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0217
+    }
+   ]
+  },
+  {
+   "id": "xc407885",
+   "truth": "sitta-europaea",
+   "observedAt": "2018-03-25T09:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.9145
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.02
+    }
+   ]
+  },
+  {
+   "id": "xc122465",
+   "truth": "sitta-europaea",
+   "observedAt": "2013-02-23T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.9699
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.3168
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.1181
+    },
+    {
+     "taxonId": "aegithalos-caudatus",
+     "score": 0.0858
+    },
+    {
+     "taxonId": "aegithalos-concinnus",
+     "score": 0.0793
+    }
+   ]
+  },
+  {
+   "id": "xc122183",
+   "truth": "sitta-europaea",
+   "observedAt": "2013-02-20T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "sitta-europaea",
+     "score": 0.9905
+    },
+    {
+     "taxonId": "calypte-costae",
+     "score": 0.7064
+    },
+    {
+     "taxonId": "rhopias-gularis",
+     "score": 0.2425
+    },
+    {
+     "taxonId": "aegithalos-concinnus",
+     "score": 0.2391
+    },
+    {
+     "taxonId": "selasphorus-rufus",
+     "score": 0.1143
+    }
+   ]
+  },
+  {
+   "id": "xc631293",
+   "truth": "turdus-pilaris",
+   "observedAt": "2021-03-23T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-pilaris",
+     "score": 0.9741
+    },
+    {
+     "taxonId": "emberiza-citrinella",
+     "score": 0.5054
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.3053
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.2325
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.1901
+    }
+   ]
+  },
+  {
+   "id": "xc612199",
+   "truth": "turdus-pilaris",
+   "observedAt": "2021-01-01T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-pilaris",
+     "score": 0.9851
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.7736
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.0898
+    },
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.0738
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0604
+    }
+   ]
+  },
+  {
+   "id": "xc462958",
+   "truth": "turdus-pilaris",
+   "observedAt": "2019-03-21T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-pilaris",
+     "score": 0.9692
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.9532
+    },
+    {
+     "taxonId": "columba-palumbus",
+     "score": 0.8684
+    },
+    {
+     "taxonId": "serinus-serinus",
+     "score": 0.5524
+    },
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.5234
+    }
+   ]
+  },
+  {
+   "id": "xc462141",
+   "truth": "turdus-pilaris",
+   "observedAt": "2019-03-17T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-pilaris",
+     "score": 0.942
+    },
+    {
+     "taxonId": "columba-palumbus",
+     "score": 0.314
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.1144
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.0345
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0298
+    }
+   ]
+  },
+  {
+   "id": "xc1059535",
+   "truth": "turdus-pilaris",
+   "observedAt": "2025-11-23T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "turdus-pilaris",
+     "score": 0.8192
+    },
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.3321
+    },
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.1322
+    },
+    {
+     "taxonId": "hirundo-rustica",
+     "score": 0.094
+    },
+    {
+     "taxonId": "melospiza-melodia",
+     "score": 0.0604
+    }
+   ]
+  },
+  {
+   "id": "xc592670",
+   "truth": "chloris-chloris",
+   "observedAt": "2013-02-22T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.9511
+    },
+    {
+     "taxonId": "coccothraustes-coccothraustes",
+     "score": 0.0807
+    },
+    {
+     "taxonId": "turdus-iliacus",
+     "score": 0.0314
+    },
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.0295
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0268
+    }
+   ]
+  },
+  {
+   "id": "xc202317",
+   "truth": "chloris-chloris",
+   "observedAt": "2014-11-11T13:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.9436
+    },
+    {
+     "taxonId": "linaria-cannabina",
+     "score": 0.0417
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0386
+    }
+   ]
+  },
+  {
+   "id": "xc202316",
+   "truth": "chloris-chloris",
+   "observedAt": "2014-11-11T13:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.9449
+    },
+    {
+     "taxonId": "cygnus-olor",
+     "score": 0.7513
+    },
+    {
+     "taxonId": "rallus-antarcticus",
+     "score": 0.1094
+    },
+    {
+     "taxonId": "laterallus-melanophaius",
+     "score": 0.1016
+    },
+    {
+     "taxonId": "zapornia-parva",
+     "score": 0.0283
+    }
+   ]
+  },
+  {
+   "id": "xc202315",
+   "truth": "chloris-chloris",
+   "observedAt": "2014-11-11T13:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.9116
+    },
+    {
+     "taxonId": "luscinia-megarhynchos",
+     "score": 0.1789
+    },
+    {
+     "taxonId": "curruca-nisoria",
+     "score": 0.1622
+    },
+    {
+     "taxonId": "sylvia-borin",
+     "score": 0.1216
+    },
+    {
+     "taxonId": "carpodacus-erythrinus",
+     "score": 0.1163
+    }
+   ]
+  },
+  {
+   "id": "xc1052005",
+   "truth": "chloris-chloris",
+   "observedAt": "2025-11-02T12:04:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.884
+    },
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.0242
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0225
+    },
+    {
+     "taxonId": "serinus-serinus",
+     "score": 0.0211
+    }
+   ]
+  },
+  {
+   "id": "xc884646",
+   "truth": "anser-anser",
+   "observedAt": "2024-03-19T17:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.9651
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.7518
+    },
+    {
+     "taxonId": "acrocephalus-scirpaceus",
+     "score": 0.0241
+    },
+    {
+     "taxonId": "phasianus-colchicus",
+     "score": 0.0232
+    },
+    {
+     "taxonId": "falco-peregrinus",
+     "score": 0.0228
+    }
+   ]
+  },
+  {
+   "id": "xc617592",
+   "truth": "anser-anser",
+   "observedAt": "2021-01-23T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.973
+    },
+    {
+     "taxonId": "emberiza-calandra",
+     "score": 0.3
+    },
+    {
+     "taxonId": "branta-leucopsis",
+     "score": 0.2677
+    },
+    {
+     "taxonId": "podiceps-cristatus",
+     "score": 0.0984
+    },
+    {
+     "taxonId": "motacilla-alba",
+     "score": 0.0829
+    }
+   ]
+  },
+  {
+   "id": "xc617128",
+   "truth": "anser-anser",
+   "observedAt": "2021-01-24T10:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.9708
+    }
+   ]
+  },
+  {
+   "id": "xc617058",
+   "truth": "anser-anser",
+   "observedAt": "2021-01-24T10:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.9663
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.7611
+    },
+    {
+     "taxonId": "somateria-mollissima",
+     "score": 0.0861
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.0714
+    },
+    {
+     "taxonId": "anser-fabalis",
+     "score": 0.0618
+    }
+   ]
+  },
+  {
+   "id": "xc617056",
+   "truth": "anser-anser",
+   "observedAt": "2021-01-24T10:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.9611
+    },
+    {
+     "taxonId": "phoenicopterus-roseus",
+     "score": 0.0569
+    },
+    {
+     "taxonId": "somateria-mollissima",
+     "score": 0.0257
+    }
+   ]
+  },
+  {
+   "id": "xc702637",
+   "truth": "streptopelia-decaocto",
+   "observedAt": "2022-02-15T13:10:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.8777
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.0256
+    }
+   ]
+  },
+  {
+   "id": "xc698694",
+   "truth": "streptopelia-decaocto",
+   "observedAt": "2022-01-24T14:15:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.9503
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.2891
+    },
+    {
+     "taxonId": "spinus-spinus",
+     "score": 0.2298
+    },
+    {
+     "taxonId": "passer-montanus",
+     "score": 0.2046
+    },
+    {
+     "taxonId": "haemorhous-mexicanus",
+     "score": 0.0968
+    }
+   ]
+  },
+  {
+   "id": "xc697893",
+   "truth": "streptopelia-decaocto",
+   "observedAt": "2022-01-19T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.9527
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.6084
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.2698
+    },
+    {
+     "taxonId": "poecile-palustris",
+     "score": 0.2139
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.1951
+    }
+   ]
+  },
+  {
+   "id": "xc534792",
+   "truth": "streptopelia-decaocto",
+   "observedAt": "2020-03-15T14:07:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.9086
+    }
+   ]
+  },
+  {
+   "id": "xc924702",
+   "truth": "streptopelia-decaocto",
+   "observedAt": "2023-08-27T10:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phoenicurus-ochruros",
+     "score": 0.9497
+    },
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.9268
+    },
+    {
+     "taxonId": "hirundo-rustica",
+     "score": 0.9134
+    },
+    {
+     "taxonId": "strix-albitarsis",
+     "score": 0.0747
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.0682
+    }
+   ]
+  },
+  {
+   "id": "xc624532",
+   "truth": "haliaeetus-albicilla",
+   "observedAt": "2021-02-25T16:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.7546
+    },
+    {
+     "taxonId": "alopochen-aegyptiaca",
+     "score": 0.4966
+    },
+    {
+     "taxonId": "certhia-brachydactyla",
+     "score": 0.4268
+    },
+    {
+     "taxonId": "haliaeetus-albicilla",
+     "score": 0.3326
+    },
+    {
+     "taxonId": "branta-leucopsis",
+     "score": 0.2595
+    }
+   ]
+  },
+  {
+   "id": "xc624133",
+   "truth": "haliaeetus-albicilla",
+   "observedAt": "2021-02-23T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "haliaeetus-albicilla",
+     "score": 0.9729
+    },
+    {
+     "taxonId": "meleagris-gallopavo",
+     "score": 0.2297
+    },
+    {
+     "taxonId": "poecile-palustris",
+     "score": 0.1931
+    },
+    {
+     "taxonId": "haliaeetus-pelagicus",
+     "score": 0.1303
+    },
+    {
+     "taxonId": "motacilla-alba",
+     "score": 0.113
+    }
+   ]
+  },
+  {
+   "id": "xc624132",
+   "truth": "haliaeetus-albicilla",
+   "observedAt": "2021-02-23T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "haliaeetus-albicilla",
+     "score": 0.9764
+    },
+    {
+     "taxonId": "podiceps-major",
+     "score": 0.4819
+    },
+    {
+     "taxonId": "dryocopus-martius",
+     "score": 0.3274
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.325
+    },
+    {
+     "taxonId": "nannus-troglodytes",
+     "score": 0.2819
+    }
+   ]
+  },
+  {
+   "id": "xc624130",
+   "truth": "haliaeetus-albicilla",
+   "observedAt": "2021-02-23T00:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "strix-aluco",
+     "score": 0.3337
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.2029
+    },
+    {
+     "taxonId": "haliaeetus-albicilla",
+     "score": 0.1068
+    },
+    {
+     "taxonId": "asio-otus",
+     "score": 0.075
+    },
+    {
+     "taxonId": "gallinula-chloropus",
+     "score": 0.0724
+    }
+   ]
+  },
+  {
+   "id": "xc624129",
+   "truth": "haliaeetus-albicilla",
+   "observedAt": "2021-02-22T11:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "haliaeetus-albicilla",
+     "score": 0.9517
+    },
+    {
+     "taxonId": "gavia-immer",
+     "score": 0.5802
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.2096
+    },
+    {
+     "taxonId": "haliaeetus-pelagicus",
+     "score": 0.0897
+    },
+    {
+     "taxonId": "dryocopus-martius",
+     "score": 0.0734
+    }
+   ]
+  },
+  {
+   "id": "xc1088233",
+   "truth": "grus-grus",
+   "observedAt": "2026-03-13T17:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "grus-grus",
+     "score": 0.7151
+    },
+    {
+     "taxonId": "antigone-canadensis",
+     "score": 0.6064
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.4035
+    },
+    {
+     "taxonId": "urile-penicillatus",
+     "score": 0.2579
+    },
+    {
+     "taxonId": "ninox-novaeseelandiae",
+     "score": 0.1977
+    }
+   ]
+  },
+  {
+   "id": "xc1088223",
+   "truth": "grus-grus",
+   "observedAt": "2026-03-13T16:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "grus-grus",
+     "score": 0.8856
+    },
+    {
+     "taxonId": "grus-americana",
+     "score": 0.3133
+    },
+    {
+     "taxonId": "grus-nigricollis",
+     "score": 0.2094
+    },
+    {
+     "taxonId": "cygnus-cygnus",
+     "score": 0.0227
+    },
+    {
+     "taxonId": "corvus-brachyrhynchos",
+     "score": 0.0205
+    }
+   ]
+  },
+  {
+   "id": "xc1088219",
+   "truth": "grus-grus",
+   "observedAt": "2026-03-13T16:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.9544
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.7428
+    },
+    {
+     "taxonId": "cygnus-buccinator",
+     "score": 0.4721
+    },
+    {
+     "taxonId": "grus-americana",
+     "score": 0.2708
+    },
+    {
+     "taxonId": "grus-nigricollis",
+     "score": 0.1374
+    }
+   ]
+  },
+  {
+   "id": "xc1088217",
+   "truth": "grus-grus",
+   "observedAt": "2026-03-13T16:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "grus-grus",
+     "score": 0.9797
+    },
+    {
+     "taxonId": "antigone-canadensis",
+     "score": 0.3422
+    },
+    {
+     "taxonId": "antigone-rubicunda",
+     "score": 0.1685
+    },
+    {
+     "taxonId": "gymnorhina-tibicen",
+     "score": 0.1304
+    },
+    {
+     "taxonId": "geopelia-placida",
+     "score": 0.1189
+    }
+   ]
+  },
+  {
+   "id": "xc1088212",
+   "truth": "grus-grus",
+   "observedAt": "2026-03-13T15:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "grus-grus",
+     "score": 0.9341
+    },
+    {
+     "taxonId": "turdus-pilaris",
+     "score": 0.5291
+    },
+    {
+     "taxonId": "cygnus-columbianus",
+     "score": 0.2003
+    },
+    {
+     "taxonId": "grus-japonensis",
+     "score": 0.1844
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.1506
+    }
+   ]
+  },
+  {
+   "id": "xc621981",
+   "truth": "bucephala-clangula",
+   "observedAt": "2021-01-29T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.9996
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.6278
+    },
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.1812
+    },
+    {
+     "taxonId": "agelaius-phoeniceus",
+     "score": 0.1083
+    },
+    {
+     "taxonId": "bucephala-islandica",
+     "score": 0.0644
+    }
+   ]
+  },
+  {
+   "id": "xc621980",
+   "truth": "bucephala-clangula",
+   "observedAt": "2021-01-29T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.966
+    },
+    {
+     "taxonId": "lagopus-muta",
+     "score": 0.1229
+    },
+    {
+     "taxonId": "scolopax-minor",
+     "score": 0.1042
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.0669
+    },
+    {
+     "taxonId": "phoebastria-nigripes",
+     "score": 0.0438
+    }
+   ]
+  },
+  {
+   "id": "xc621979",
+   "truth": "bucephala-clangula",
+   "observedAt": "2021-01-29T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.2239
+    },
+    {
+     "taxonId": "grallaria-gravesi",
+     "score": 0.0294
+    }
+   ]
+  },
+  {
+   "id": "xc621977",
+   "truth": "bucephala-clangula",
+   "observedAt": "2021-01-29T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.9495
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.8956
+    },
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.2935
+    },
+    {
+     "taxonId": "mareca-strepera",
+     "score": 0.1581
+    },
+    {
+     "taxonId": "grallaria-gravesi",
+     "score": 0.0889
+    }
+   ]
+  },
+  {
+   "id": "xc620504",
+   "truth": "bucephala-clangula",
+   "observedAt": "2021-01-29T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "bucephala-clangula",
+     "score": 0.9991
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.9334
+    },
+    {
+     "taxonId": "mareca-strepera",
+     "score": 0.1185
+    },
+    {
+     "taxonId": "icteria-virens",
+     "score": 0.0797
+    },
+    {
+     "taxonId": "anas-rubripes",
+     "score": 0.0741
+    }
+   ]
+  },
+  {
+   "id": "xc634437",
+   "truth": "passer-domesticus",
+   "observedAt": "2021-03-30T16:45:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.8972
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.1166
+    },
+    {
+     "taxonId": "turdus-migratorius",
+     "score": 0.0745
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0734
+    }
+   ]
+  },
+  {
+   "id": "xc537768",
+   "truth": "passer-domesticus",
+   "observedAt": "2020-03-24T05:04:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.9458
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.6805
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.1143
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.0717
+    },
+    {
+     "taxonId": "passer-hispaniolensis",
+     "score": 0.0614
+    }
+   ]
+  },
+  {
+   "id": "xc534603",
+   "truth": "passer-domesticus",
+   "observedAt": "2020-03-15T05:16:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.9504
+    },
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.3205
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.1004
+    },
+    {
+     "taxonId": "passer-hispaniolensis",
+     "score": 0.037
+    },
+    {
+     "taxonId": "haemorhous-mexicanus",
+     "score": 0.0289
+    }
+   ]
+  },
+  {
+   "id": "xc532236",
+   "truth": "passer-domesticus",
+   "observedAt": "2020-03-07T06:26:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.9462
+    },
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.8123
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.1783
+    },
+    {
+     "taxonId": "passer-montanus",
+     "score": 0.1648
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.1019
+    }
+   ]
+  },
+  {
+   "id": "xc513738",
+   "truth": "passer-domesticus",
+   "observedAt": "2019-12-26T13:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.8868
+    },
+    {
+     "taxonId": "passer-montanus",
+     "score": 0.2559
+    },
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.0494
+    },
+    {
+     "taxonId": "passer-italiae",
+     "score": 0.0416
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.0366
+    }
+   ]
+  },
+  {
+   "id": "xc1192214",
+   "truth": "larus-cachinnans",
+   "observedAt": "2026-11-05T15:45:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.6853
+    },
+    {
+     "taxonId": "larus-argentatus",
+     "score": 0.2606
+    },
+    {
+     "taxonId": "larus-smithsonianus",
+     "score": 0.1676
+    },
+    {
+     "taxonId": "larus-hyperboreus",
+     "score": 0.0491
+    },
+    {
+     "taxonId": "larus-glaucoides",
+     "score": 0.0434
+    }
+   ]
+  },
+  {
+   "id": "xc716260",
+   "truth": "larus-cachinnans",
+   "observedAt": "2021-12-29T10:20:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "egretta-garzetta",
+     "score": 0.6073
+    },
+    {
+     "taxonId": "plegadis-falcinellus",
+     "score": 0.2008
+    },
+    {
+     "taxonId": "larus-cachinnans",
+     "score": 0.0772
+    },
+    {
+     "taxonId": "plegadis-chihi",
+     "score": 0.0769
+    },
+    {
+     "taxonId": "larus-californicus",
+     "score": 0.0556
+    }
+   ]
+  },
+  {
+   "id": "xc716259",
+   "truth": "larus-cachinnans",
+   "observedAt": "2021-12-29T10:21:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "larus-marinus",
+     "score": 0.4579
+    },
+    {
+     "taxonId": "larus-cachinnans",
+     "score": 0.2356
+    },
+    {
+     "taxonId": "corvus-coronoides",
+     "score": 0.2037
+    },
+    {
+     "taxonId": "egretta-garzetta",
+     "score": 0.1292
+    },
+    {
+     "taxonId": "plegadis-falcinellus",
+     "score": 0.0849
+    }
+   ]
+  },
+  {
+   "id": "xc1070143",
+   "truth": "larus-cachinnans",
+   "observedAt": "2026-01-01T10:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.832
+    },
+    {
+     "taxonId": "larus-cachinnans",
+     "score": 0.6167
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.5119
+    },
+    {
+     "taxonId": "larus-michahellis",
+     "score": 0.4057
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.3866
+    }
+   ]
+  },
+  {
+   "id": "xc884665",
+   "truth": "larus-cachinnans",
+   "observedAt": "2024-03-19T22:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "larus-michahellis",
+     "score": 0.5649
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.5316
+    },
+    {
+     "taxonId": "larus-cachinnans",
+     "score": 0.3208
+    },
+    {
+     "taxonId": "larus-fuscus",
+     "score": 0.2656
+    },
+    {
+     "taxonId": "clangula-hyemalis",
+     "score": 0.1072
+    }
+   ]
+  },
+  {
+   "id": "xc1087180",
+   "truth": "anser-albifrons",
+   "observedAt": "2026-03-09T18:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.9735
+    },
+    {
+     "taxonId": "mareca-penelope",
+     "score": 0.3017
+    },
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.0649
+    }
+   ]
+  },
+  {
+   "id": "xc818952",
+   "truth": "anser-albifrons",
+   "observedAt": "2022-03-06T08:39:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.9771
+    },
+    {
+     "taxonId": "cygnus-columbianus",
+     "score": 0.2699
+    },
+    {
+     "taxonId": "cygnus-cygnus",
+     "score": 0.2668
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.0943
+    },
+    {
+     "taxonId": "poecile-atricapillus",
+     "score": 0.0569
+    }
+   ]
+  },
+  {
+   "id": "xc524221",
+   "truth": "anser-albifrons",
+   "observedAt": "2019-12-22T15:40:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.7425
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.7163
+    },
+    {
+     "taxonId": "anser-serrirostris",
+     "score": 0.7163
+    },
+    {
+     "taxonId": "anser-anser",
+     "score": 0.5929
+    },
+    {
+     "taxonId": "anser-fabalis",
+     "score": 0.2825
+    }
+   ]
+  },
+  {
+   "id": "xc819703",
+   "truth": "anser-albifrons",
+   "observedAt": "2023-02-12T09:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.948
+    },
+    {
+     "taxonId": "poecile-montanus",
+     "score": 0.6606
+    },
+    {
+     "taxonId": "poecile-gambeli",
+     "score": 0.4573
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.3757
+    },
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.1906
+    }
+   ]
+  },
+  {
+   "id": "xc818947",
+   "truth": "anser-albifrons",
+   "observedAt": "2022-02-06T08:10:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.9593
+    },
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.0291
+    },
+    {
+     "taxonId": "branta-canadensis",
+     "score": 0.0288
+    }
+   ]
+  },
+  {
+   "id": "xc113544",
+   "truth": "chroicocephalus-ridibundus",
+   "observedAt": "2012-11-26T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-frugilegus",
+     "score": 0.3749
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.2378
+    },
+    {
+     "taxonId": "zapornia-pusilla",
+     "score": 0.1997
+    },
+    {
+     "taxonId": "botaurus-stellaris",
+     "score": 0.1437
+    },
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.1318
+    }
+   ]
+  },
+  {
+   "id": "xc1091139",
+   "truth": "chroicocephalus-ridibundus",
+   "observedAt": "2026-03-23T22:38:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.9421
+    },
+    {
+     "taxonId": "botaurus-minutus",
+     "score": 0.2576
+    },
+    {
+     "taxonId": "turdus-iliacus",
+     "score": 0.0692
+    },
+    {
+     "taxonId": "columba-palumbus",
+     "score": 0.0604
+    },
+    {
+     "taxonId": "ardea-cinerea",
+     "score": 0.0603
+    }
+   ]
+  },
+  {
+   "id": "xc922662",
+   "truth": "chroicocephalus-ridibundus",
+   "observedAt": "2023-11-04T15:14:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.6816
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.5257
+    },
+    {
+     "taxonId": "dryobates-minor",
+     "score": 0.3114
+    },
+    {
+     "taxonId": "clamator-glandarius",
+     "score": 0.2135
+    },
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.1619
+    }
+   ]
+  },
+  {
+   "id": "xc864642",
+   "truth": "chroicocephalus-ridibundus",
+   "observedAt": "2024-01-30T11:14:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.8286
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.8192
+    },
+    {
+     "taxonId": "columba-livia",
+     "score": 0.7127
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.5252
+    },
+    {
+     "taxonId": "pica-pica",
+     "score": 0.4924
+    }
+   ]
+  },
+  {
+   "id": "xc858282",
+   "truth": "chroicocephalus-ridibundus",
+   "observedAt": "2023-12-29T10:20:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.1414
+    },
+    {
+     "taxonId": "chroicocephalus-novaehollandiae",
+     "score": 0.0988
+    },
+    {
+     "taxonId": "gallinula-chloropus",
+     "score": 0.0899
+    },
+    {
+     "taxonId": "thalasseus-bergii",
+     "score": 0.0491
+    },
+    {
+     "taxonId": "chroicocephalus-maculipennis",
+     "score": 0.0343
+    }
+   ]
+  },
+  {
+   "id": "xc127382",
+   "truth": "carduelis-carduelis",
+   "observedAt": "2013-02-26T13:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.92
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.1765
+    },
+    {
+     "taxonId": "geospizopsis-unicolor",
+     "score": 0.0472
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.0321
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0275
+    }
+   ]
+  },
+  {
+   "id": "xc1052228",
+   "truth": "carduelis-carduelis",
+   "observedAt": "2025-11-02T10:56:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "picus-viridis",
+     "score": 0.9399
+    },
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.6008
+    },
+    {
+     "taxonId": "hirundo-rustica",
+     "score": 0.2111
+    },
+    {
+     "taxonId": "turdus-iliacus",
+     "score": 0.1723
+    },
+    {
+     "taxonId": "certhia-familiaris",
+     "score": 0.1097
+    }
+   ]
+  },
+  {
+   "id": "xc1051945",
+   "truth": "carduelis-carduelis",
+   "observedAt": "2025-11-02T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "strix-varia",
+     "score": 0.4434
+    },
+    {
+     "taxonId": "megascops-kennicottii",
+     "score": 0.3117
+    },
+    {
+     "taxonId": "bubo-virginianus",
+     "score": 0.2581
+    },
+    {
+     "taxonId": "zonotrichia-capensis",
+     "score": 0.15
+    },
+    {
+     "taxonId": "strix-uralensis",
+     "score": 0.1269
+    }
+   ]
+  },
+  {
+   "id": "xc877910",
+   "truth": "carduelis-carduelis",
+   "observedAt": "2024-02-25T09:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.9616
+    },
+    {
+     "taxonId": "pyrrhula-pyrrhula",
+     "score": 0.6452
+    },
+    {
+     "taxonId": "dendrocopos-major",
+     "score": 0.3882
+    },
+    {
+     "taxonId": "turdus-philomelos",
+     "score": 0.1212
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.0978
+    }
+   ]
+  },
+  {
+   "id": "xc857284",
+   "truth": "carduelis-carduelis",
+   "observedAt": "2023-12-23T12:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "carduelis-carduelis",
+     "score": 0.9519
+    },
+    {
+     "taxonId": "buteo-platypterus",
+     "score": 0.3012
+    },
+    {
+     "taxonId": "fringilla-coelebs",
+     "score": 0.27
+    },
+    {
+     "taxonId": "parus-major",
+     "score": 0.1925
+    },
+    {
+     "taxonId": "actitis-hypoleucos",
+     "score": 0.06
+    }
+   ]
+  },
+  {
+   "id": "xc858277",
+   "truth": "larus-canus",
+   "observedAt": "2023-12-29T09:42:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.8454
+    },
+    {
+     "taxonId": "larus-delawarensis",
+     "score": 0.722
+    },
+    {
+     "taxonId": "larus-canus",
+     "score": 0.4028
+    },
+    {
+     "taxonId": "thalasseus-maximus",
+     "score": 0.3372
+    },
+    {
+     "taxonId": "leucophaeus-atricilla",
+     "score": 0.1821
+    }
+   ]
+  },
+  {
+   "id": "xc526072",
+   "truth": "larus-canus",
+   "observedAt": "2020-02-09T13:10:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ichthyaetus-melanocephalus",
+     "score": 0.2682
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.1569
+    },
+    {
+     "taxonId": "ichthyaetus-audouinii",
+     "score": 0.0713
+    },
+    {
+     "taxonId": "larus-canus",
+     "score": 0.0621
+    },
+    {
+     "taxonId": "chroicocephalus-genei",
+     "score": 0.0443
+    }
+   ]
+  },
+  {
+   "id": "xc524172",
+   "truth": "larus-canus",
+   "observedAt": "2020-02-02T14:20:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "asio-otus",
+     "score": 0.4131
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.1186
+    },
+    {
+     "taxonId": "chroicocephalus-serranus",
+     "score": 0.1089
+    },
+    {
+     "taxonId": "vanellus-vanellus",
+     "score": 0.0258
+    },
+    {
+     "taxonId": "larus-canus",
+     "score": 0.0223
+    }
+   ]
+  },
+  {
+   "id": "xc513491",
+   "truth": "larus-canus",
+   "observedAt": "2019-12-26T11:15:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "larus-canus",
+     "score": 0.7002
+    },
+    {
+     "taxonId": "larus-brachyrhynchus",
+     "score": 0.2156
+    },
+    {
+     "taxonId": "thalasseus-maximus",
+     "score": 0.1374
+    },
+    {
+     "taxonId": "thalasseus-sandvicensis",
+     "score": 0.109
+    },
+    {
+     "taxonId": "sterna-paradisaea",
+     "score": 0.0749
+    }
+   ]
+  },
+  {
+   "id": "xc498216",
+   "truth": "larus-canus",
+   "observedAt": "2019-09-19T18:09:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "larus-canus",
+     "score": 0.363
+    },
+    {
+     "taxonId": "asio-otus",
+     "score": 0.0531
+    },
+    {
+     "taxonId": "emberiza-hortulana",
+     "score": 0.0514
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.0488
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.043
+    }
+   ]
+  },
+  {
+   "id": "xc161538",
+   "truth": "ardea-alba",
+   "observedAt": "2013-12-29T15:14:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-alba",
+     "score": 0.4083
+    }
+   ]
+  },
+  {
+   "id": "xc738072",
+   "truth": "ardea-alba",
+   "observedAt": "2021-11-25T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-alba",
+     "score": 0.7005
+    },
+    {
+     "taxonId": "corvus-corone",
+     "score": 0.3999
+    },
+    {
+     "taxonId": "ortalis-vetula",
+     "score": 0.347
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.1075
+    },
+    {
+     "taxonId": "corvus-ossifragus",
+     "score": 0.0659
+    }
+   ]
+  },
+  {
+   "id": "xc591078",
+   "truth": "ardea-alba",
+   "observedAt": "2020-08-20T16:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "aramus-guarauna",
+     "score": 0.1965
+    },
+    {
+     "taxonId": "ardea-alba",
+     "score": 0.13
+    }
+   ]
+  },
+  {
+   "id": "xc554102",
+   "truth": "ardea-alba",
+   "observedAt": "2020-05-01T08:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "tringa-nebularia",
+     "score": 0.8677
+    },
+    {
+     "taxonId": "fulica-atra",
+     "score": 0.8227
+    },
+    {
+     "taxonId": "ardea-alba",
+     "score": 0.4028
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.3021
+    },
+    {
+     "taxonId": "acrocephalus-schoenobaenus",
+     "score": 0.2255
+    }
+   ]
+  },
+  {
+   "id": "xc187098",
+   "truth": "ardea-alba",
+   "observedAt": "2014-07-14T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "ardea-alba",
+     "score": 0.4241
+    },
+    {
+     "taxonId": "sylvia-atricapilla",
+     "score": 0.1309
+    },
+    {
+     "taxonId": "gyps-fulvus",
+     "score": 0.0567
+    },
+    {
+     "taxonId": "chroicocephalus-ridibundus",
+     "score": 0.0369
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.0259
+    }
+   ]
+  },
+  {
+   "id": "xc627168",
+   "truth": "lanius-excubitor",
+   "observedAt": "2021-03-05T06:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "lanius-excubitor",
+     "score": 0.4328
+    },
+    {
+     "taxonId": "lanius-borealis",
+     "score": 0.3482
+    },
+    {
+     "taxonId": "chloris-chloris",
+     "score": 0.3291
+    },
+    {
+     "taxonId": "tachybaptus-dominicus",
+     "score": 0.249
+    },
+    {
+     "taxonId": "grallaria-ruficapilla",
+     "score": 0.2216
+    }
+   ]
+  },
+  {
+   "id": "xc627166",
+   "truth": "lanius-excubitor",
+   "observedAt": "2021-03-05T06:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "lanius-borealis",
+     "score": 0.1688
+    },
+    {
+     "taxonId": "turdus-amaurochalinus",
+     "score": 0.1246
+    },
+    {
+     "taxonId": "lanius-excubitor",
+     "score": 0.1138
+    },
+    {
+     "taxonId": "calidris-alpina",
+     "score": 0.0844
+    },
+    {
+     "taxonId": "icterus-jamacaii",
+     "score": 0.0553
+    }
+   ]
+  },
+  {
+   "id": "xc627165",
+   "truth": "lanius-excubitor",
+   "observedAt": "2021-03-05T06:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.6517
+    },
+    {
+     "taxonId": "lanius-ludovicianus",
+     "score": 0.3333
+    },
+    {
+     "taxonId": "lanius-borealis",
+     "score": 0.2611
+    },
+    {
+     "taxonId": "turdus-migratorius",
+     "score": 0.2206
+    },
+    {
+     "taxonId": "lanius-meridionalis",
+     "score": 0.1369
+    }
+   ]
+  },
+  {
+   "id": "xc627164",
+   "truth": "lanius-excubitor",
+   "observedAt": "2021-03-05T06:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.8541
+    },
+    {
+     "taxonId": "lanius-ludovicianus",
+     "score": 0.1657
+    },
+    {
+     "taxonId": "lanius-meridionalis",
+     "score": 0.1046
+    },
+    {
+     "taxonId": "lanius-excubitor",
+     "score": 0.0844
+    },
+    {
+     "taxonId": "grus-grus",
+     "score": 0.083
+    }
+   ]
+  },
+  {
+   "id": "xc627161",
+   "truth": "lanius-excubitor",
+   "observedAt": "2021-03-05T06:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anthus-rubescens",
+     "score": 0.7842
+    },
+    {
+     "taxonId": "lanius-ludovicianus",
+     "score": 0.6952
+    },
+    {
+     "taxonId": "corvus-corax",
+     "score": 0.56
+    },
+    {
+     "taxonId": "lanius-meridionalis",
+     "score": 0.4027
+    },
+    {
+     "taxonId": "emberiza-calandra",
+     "score": 0.2721
+    }
+   ]
+  },
+  {
+   "id": "xc682692",
+   "truth": "accipiter-nisus",
+   "observedAt": "2021-07-22T16:30:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "accipiter-nisus",
+     "score": 0.7475
+    }
+   ]
+  },
+  {
+   "id": "xc589475",
+   "truth": "accipiter-nisus",
+   "observedAt": "2017-07-23T11:10:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "accipiter-nisus",
+     "score": 0.9512
+    },
+    {
+     "taxonId": "tachyspiza-cirrocephala",
+     "score": 0.0344
+    },
+    {
+     "taxonId": "tachyspiza-virgata",
+     "score": 0.0291
+    }
+   ]
+  },
+  {
+   "id": "xc580319",
+   "truth": "accipiter-nisus",
+   "observedAt": "2020-07-18T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "accipiter-nisus",
+     "score": 0.8584
+    },
+    {
+     "taxonId": "piranga-rubra",
+     "score": 0.854
+    },
+    {
+     "taxonId": "sylvia-atricapilla",
+     "score": 0.8434
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.5418
+    },
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.1979
+    }
+   ]
+  },
+  {
+   "id": "xc580318",
+   "truth": "accipiter-nisus",
+   "observedAt": "2020-07-18T07:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "accipiter-nisus",
+     "score": 0.8786
+    },
+    {
+     "taxonId": "sylvia-atricapilla",
+     "score": 0.4362
+    },
+    {
+     "taxonId": "turdus-merula",
+     "score": 0.329
+    },
+    {
+     "taxonId": "buteo-brachyurus",
+     "score": 0.2854
+    },
+    {
+     "taxonId": "cyanistes-caeruleus",
+     "score": 0.2526
+    }
+   ]
+  },
+  {
+   "id": "xc420205",
+   "truth": "accipiter-nisus",
+   "observedAt": "2018-06-11T16:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "phylloscopus-collybita",
+     "score": 0.9117
+    },
+    {
+     "taxonId": "astur-gentilis",
+     "score": 0.8836
+    },
+    {
+     "taxonId": "accipiter-nisus",
+     "score": 0.8574
+    },
+    {
+     "taxonId": "dryocopus-martius",
+     "score": 0.2054
+    },
+    {
+     "taxonId": "vireo-olivaceus",
+     "score": 0.1662
+    }
+   ]
+  },
+  {
+   "id": "xc1192223",
+   "truth": "anser-serrirostris",
+   "observedAt": "2026-11-05T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.807
+    },
+    {
+     "taxonId": "anser-serrirostris",
+     "score": 0.669
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.5781
+    },
+    {
+     "taxonId": "bombycilla-cedrorum",
+     "score": 0.5491
+    },
+    {
+     "taxonId": "certhia-americana",
+     "score": 0.2117
+    }
+   ]
+  },
+  {
+   "id": "xc1192219",
+   "truth": "anser-serrirostris",
+   "observedAt": "2026-11-05T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "cygnus-columbianus",
+     "score": 0.9027
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.8939
+    },
+    {
+     "taxonId": "anser-caerulescens",
+     "score": 0.3787
+    },
+    {
+     "taxonId": "anser-serrirostris",
+     "score": 0.3607
+    },
+    {
+     "taxonId": "panurus-biarmicus",
+     "score": 0.2373
+    }
+   ]
+  },
+  {
+   "id": "xc1192217",
+   "truth": "anser-serrirostris",
+   "observedAt": "2026-11-05T15:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.9257
+    },
+    {
+     "taxonId": "anas-platyrhynchos",
+     "score": 0.8615
+    },
+    {
+     "taxonId": "anser-anser",
+     "score": 0.5487
+    },
+    {
+     "taxonId": "anser-serrirostris",
+     "score": 0.2856
+    },
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.257
+    }
+   ]
+  },
+  {
+   "id": "xc1192212",
+   "truth": "anser-serrirostris",
+   "observedAt": "2026-11-05T15:50:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-anser",
+     "score": 0.9272
+    },
+    {
+     "taxonId": "erithacus-rubecula",
+     "score": 0.7809
+    },
+    {
+     "taxonId": "mareca-strepera",
+     "score": 0.5738
+    },
+    {
+     "taxonId": "schoeniclus-schoeniclus",
+     "score": 0.1223
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.0642
+    }
+   ]
+  },
+  {
+   "id": "xc1062362",
+   "truth": "anser-serrirostris",
+   "observedAt": "2025-11-30T14:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "anser-brachyrhynchus",
+     "score": 0.7227
+    },
+    {
+     "taxonId": "anser-serrirostris",
+     "score": 0.6759
+    },
+    {
+     "taxonId": "anser-rossii",
+     "score": 0.2861
+    },
+    {
+     "taxonId": "anser-albifrons",
+     "score": 0.2782
+    },
+    {
+     "taxonId": "anser-caerulescens",
+     "score": 0.2329
+    }
+   ]
+  },
+  {
+   "id": "xc462611",
+   "truth": "columba-livia",
+   "observedAt": "2019-03-20T08:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "columba-livia",
+     "score": 0.9667
+    },
+    {
+     "taxonId": "patagioenas-fasciata",
+     "score": 0.2062
+    },
+    {
+     "taxonId": "ducula-aenea",
+     "score": 0.0828
+    },
+    {
+     "taxonId": "patagioenas-araucana",
+     "score": 0.0743
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.0483
+    }
+   ]
+  },
+  {
+   "id": "xc121680",
+   "truth": "columba-livia",
+   "observedAt": "2013-02-16T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "columba-livia",
+     "score": 0.9734
+    },
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.5169
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.0391
+    }
+   ]
+  },
+  {
+   "id": "xc121677",
+   "truth": "columba-livia",
+   "observedAt": "2013-02-16T13:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "coloeus-monedula",
+     "score": 0.4156
+    },
+    {
+     "taxonId": "columba-livia",
+     "score": 0.1475
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.1273
+    },
+    {
+     "taxonId": "coragyps-atratus",
+     "score": 0.0474
+    },
+    {
+     "taxonId": "streptopelia-decaocto",
+     "score": 0.0291
+    }
+   ]
+  },
+  {
+   "id": "xc116226",
+   "truth": "columba-livia",
+   "observedAt": "2013-01-01T12:00:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "columba-livia",
+     "score": 0.9284
+    },
+    {
+     "taxonId": "passer-montanus",
+     "score": 0.1458
+    },
+    {
+     "taxonId": "passer-domesticus",
+     "score": 0.0287
+    }
+   ]
+  },
+  {
+   "id": "xc844858",
+   "truth": "columba-livia",
+   "observedAt": "2023-11-29T09:07:00.000Z",
+   "timeZone": "Europe/Warsaw",
+   "scores": [
+    {
+     "taxonId": "columba-livia",
+     "score": 0.8465
+    },
+    {
+     "taxonId": "tympanuchus-phasianellus",
+     "score": 0.3637
+    },
+    {
+     "taxonId": "myophonus-horsfieldii",
+     "score": 0.0761
+    },
+    {
+     "taxonId": "gorsachius-melanolophus",
+     "score": 0.0469
+    },
+    {
+     "taxonId": "corvus-cornix",
+     "score": 0.0348
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,14 @@
 import type { Calibration } from '../identify/calibrate';
 
 export const CALIBRATION = {
-  listen: { method: 'temperature', temperature: 1, evalSet: null },
+  listen: {
+    method: 'temperature',
+    temperature: 1.0943,
+    evalSet: {
+      name: 'listen-winter',
+      sha256: '6a546127ad1627b3cfa6d131ab0792aafca47cd4fdae97443489790b1b3d649c',
+    },
+  },
   snap: { method: 'temperature', temperature: 1, evalSet: null },
   tracks: { method: 'temperature', temperature: 1, evalSet: null },
 } as const satisfies Record<string, Calibration>;
