@@ -17,7 +17,7 @@ The product brief is [`product_brief.md`](product_brief.md). This file tracks *h
 - **Done when:** a phase is `done` only when its **Done when** holds, including the real-phone checks it names.
 - **Log:** add a line to the [progress log](#progress-log) for every merged change that ticks something.
 
-**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 27 of 37 species and a bird's-foot question, and waits on rows for 10 birds and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
+**Current focus:** Phase 5 (Snap) waits on a field test of Warsaw trees and the bud check; Phase 4 (Listen) waits on a field session; Phase 6 (Tracks) has its screen, scorer and a cited table for 28 of 37 species and a bird's-foot question, and waits on rows for 9 birds and a field test. Phase 3 waits on a phone check and on bird and mammal descriptions; Phases 0 and 1 wait on their real-phone checks. The shell is deployed at https://tomeelow.github.io/stezhka/.
 
 | # | Phase | Season | Status |
 |---|---|---|---|
@@ -419,7 +419,7 @@ Until a sense saves real finds, the type specimen page adds a sample find from t
   - claw marks yes/no
   - an X-test overlay for the pads
 - [ ] Optional trail photo when the answer is ambiguous: stride, straddle and gait pattern (walk, trot, bound, hop). The trail photo, gait (walking, trotting, groups of four), line and a typed stride are in; straddle waits on a source that gives it.
-- [ ] `data/tracks/`: a feature table with ranges and citations for about 30 species of central Poland. `data/tracks/tracks.json` has 27, each quoting its sources (Woodland Trust, KORA, WWF Polska, four Lasy Państwowe pages including the "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile, BioKIDS, Cornell IPM). Still without a source: every bird but the pheasant (the sources found give bird prints' shape, not their size); a "bird's foot?" question keeps their share honest meanwhile (ADR-006):
+- [ ] `data/tracks/`: a feature table with ranges and citations for about 30 species of central Poland. `data/tracks/tracks.json` has 28, each quoting its sources (Woodland Trust, KORA, WWF Polska, four Lasy Państwowe pages including the "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile, BioKIDS, Cornell IPM). Still without a source: every bird but the pheasant and the pigeon (the sources found give bird prints' shape, not their size; BioKIDS' crow is the American crow, a different species from the hooded crow, so its size isn't borrowed); a "bird's foot?" question keeps their share honest meanwhile (ADR-006):
   - wild canids: red fox, raccoon dog, grey wolf
   - pets and domestic animals: domestic dog, domestic cat
   - lynx
@@ -558,7 +558,7 @@ Fill this with real numbers from `scripts/eval` and field tests. Where an identi
 | Stezhka Listen, without the prior | same | 48% | 51% | 20% | 61% | 79% | The place-and-season prior adds 18 points of top-1 |
 | Pl@ntNet raw (bark and buds) | — | — | — | — | — | — | — |
 | **Stezhka Snap (bark and buds)** | — | — | — | — | — | — | — |
-| **Stezhka Tracks** | — (no field set yet) | — | — | — | — | — | 10 birds still lack a cited row. With "not a bird's foot" answered, a fox, roe or boar print gets an answer (≈50%, 54%, 42%); dog, hare, moose and badger prints stay "I don't know"; unanswered, every print does |
+| **Stezhka Tracks** | — (no field set yet) | — | — | — | — | — | 9 birds still lack a cited row. With "not a bird's foot" answered, a fox, roe or boar print gets an answer (≈50%, 54%, 42%); dog, hare, moose and badger prints stay "I don't know"; unanswered, every print does |
 
 Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthetic: it tests the harness, and its numbers belong nowhere in this table.
 
@@ -635,3 +635,4 @@ Run `pnpm eval data/eval/<set>.json`. `data/eval/listen-fixture.json` is synthet
 | 2026-12-10 | Listen evaluation: `pnpm eval-set:listen` built 192 xeno-canto recordings of 39 winter birds; calibration fitted (T=1.09); honesty table filled with and without the prior: 66% top-1, answers 83% of the time and is right 80% of those; misses listed | `feat/listen-eval` |
 | 2026-12-10 | Tracks: print photo with scale from a coin (fitted ellipse, tilt warning), a palm or a ruler; pencil length and width lines in cm, toe taps, an X overlay; claws, X-test, gait, line and stride; a cited table of 18 species' prints; a soft-likelihood scorer through `identify()` that counts species without a row as "something else" (ADR-006); "what would help" picks the telling feature; "I don't know" pages now list the evidence recorded. Missing rows (dog first) and the field test pending | `feat/tracks` |
 | 2026-12-10 | Tracks table, edition 2: cited rows for domestic dog, raccoon dog, moose, beaver, stone marten, polecat and pheasant (State Forests' "Czyj to trop?" key, Kampinos NP's *Łoszak*, Countryfile); fox gains its X-test and stride. The fox/dog and marten split tests replace their `todo`s. Then raccoon and brown rat (BioKIDS, Cornell IPM), and a "bird's foot?" question that weighs every species by its pack group, so the 10 birds without rows stop holding mammal prints at "I don't know" (ADR-006). A find page now shows a photo no clue points at (a measured print's), in its true proportions | `feat/tracks-more-rows` |
+| 2026-12-10 | Tracks table, edition 3: the rock dove's length from BioKIDS' bird key ("a little over 2 inches"), the same species as America's pigeon. 9 birds still have no size from any source found; a test checks a 5 cm bird's print ranks the pigeon first | `feat/tracks-pigeon-row` |

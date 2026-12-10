@@ -1,5 +1,5 @@
 {
-  "edition": 2,
+  "edition": 3,
   "about": "Prints of central Poland, compiled by hand. Lengths and widths are in mm, as the sources give them; where sources differ, the range spans them all. A feature a row leaves out is one no source here states: it counts as an even chance for that species. Toes count every mark: for hooves, each half and each dewclaw.",
   "sources": [
     {
@@ -76,6 +76,13 @@
       "id": "biokids-raccoon",
       "title": "Tracks key: larger, 5 front and 5 back",
       "url": "https://biokids.umich.edu/guides/tracks_and_sign/tracks_key/tracks_mammal/tracks_m_set5",
+      "licence": "Measurements cited as facts; no text or images reused",
+      "attribution": "BioKIDS, The Regents of the University of Michigan"
+    },
+    {
+      "id": "biokids-birds",
+      "title": "Bird Tracks",
+      "url": "https://biokids.umich.edu/guides/tracks_and_sign/tracks_key/tracks_b1/",
       "licence": "Measurements cited as facts; no text or images reused",
       "attribution": "BioKIDS, The Regents of the University of Michigan"
     },
@@ -523,6 +530,16 @@
         {
           "source": "kampinos-loszak-2",
           "says": "tchórza – 3,5-4 cm (na śniegu ok. 6 cm)"
+        }
+      ]
+    },
+    {
+      "taxonId": "columba-livia",
+      "lengthMm": [51, 51],
+      "cite": [
+        {
+          "source": "biokids-birds",
+          "says": "Their tracks are a little over 2 inches long from the tip of the front middle toe to the end of the back toe."
         }
       ]
     },
