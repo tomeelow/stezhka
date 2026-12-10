@@ -4,7 +4,8 @@ import reactHooks from 'eslint-plugin-react-hooks';
 import globals from 'globals';
 import tseslint from 'typescript-eslint';
 
-const PURE_MESSAGE = 'src/identify/ is pure TypeScript: no React, DOM or network.';
+const PURE_MESSAGE =
+  'src/identify/ and src/tracks/ are pure TypeScript: no React, DOM or network (the photo board lives in src/app/).';
 const NETWORK_MESSAGE = 'Network calls live in src/clients/.';
 
 export default tseslint.config(
@@ -53,7 +54,7 @@ export default tseslint.config(
     },
   },
   {
-    files: ['src/identify/**/*.ts'],
+    files: ['src/identify/**/*.ts', 'src/tracks/**/*.ts'],
     rules: {
       'no-restricted-imports': [
         'error',

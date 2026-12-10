@@ -59,6 +59,26 @@ export type KeyQuestion = keyof typeof TREE_KEY;
 export type KeyAnswer<Q extends KeyQuestion = KeyQuestion> = (typeof TREE_KEY)[Q][number];
 export const KEY_QUESTIONS = Object.keys(TREE_KEY) as KeyQuestion[];
 
+/**
+ * What the user can see in a print or a trail, with fixed answers: claw marks, whether an
+ * X fits between the pads, the trail's pattern and line. Counts and lengths are measured.
+ */
+export const TRACK_KEY = {
+  claws: ['yes', 'no'],
+  xTest: ['yes', 'no'],
+  gait: ['walk', 'trot', 'bounds'],
+  line: ['straight', 'meandering'],
+} as const;
+export type TrackQuestion = keyof typeof TRACK_KEY;
+export type TrackAnswer<Q extends TrackQuestion = TrackQuestion> = (typeof TRACK_KEY)[Q][number];
+export const TRACK_QUESTIONS = Object.keys(TRACK_KEY) as TrackQuestion[];
+
+/** Every question a find's observations can answer, from either key */
+export const ALL_KEYS: Record<KeyQuestion | TrackQuestion, readonly string[]> = {
+  ...TREE_KEY,
+  ...TRACK_KEY,
+};
+
 export const treeKey = z.object({
   needles: z.array(z.enum(TREE_KEY.needles)).min(1).optional(),
   buds: z.array(z.enum(TREE_KEY.buds)).min(1).optional(),

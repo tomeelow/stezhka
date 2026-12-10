@@ -82,7 +82,7 @@ export function Snap() {
 
       <section className="section" aria-labelledby="snap-part">
         <h2 id="snap-part">{t('snap.organ')}</h2>
-        <div className="snap-parts">
+        <div className="button-row">
           {PARTS.map((p) => (
             <DrawnButton
               key={p}
@@ -187,7 +187,7 @@ function KeyRow({
   return (
     <div className="key-row" role="group" aria-labelledby={id}>
       <span id={id}>{t(`key.q.${question}`)}</span>
-      <span className="snap-parts">
+      <span className="button-row">
         {answersTo(question).map((answer) => (
           <DrawnButton
             key={answer}

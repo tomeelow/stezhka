@@ -1,6 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { useT } from '../i18n/useT';
-import type { EvidenceRef } from '../identify/types';
+import type { Evidence, EvidenceRef } from '../identify/types';
+import { TRACK_KEY, TREE_KEY, type KeyQuestion, type TrackQuestion } from '../pack/schema';
+import { answerId } from '../snap/key';
+import { trackAnswerId } from '../tracks/score';
 import type { Media, Observation } from '../notebook/observation';
 import { DrawnButton } from '../ui/draw/Drawn';
 import { Icon } from '../ui/icons';
@@ -104,3 +107,59 @@ function Photo({ blob }: { blob: Blob }) {
     />
   );
 }
+
+/**
+ * Everything kept with a find, when no clue points at it: an "I don't know" keeps its
+ * photo, clip, measurements and answers in view, so the find can be checked again.
+ */
+export function Recorded({ find, media }: { find: Observation; media: readonly Media[] }) {
+  const t = useT();
+  if (find.evidence.length === 0) return null;
+  return (
+    <>
+      <h3>{t('find.recorded')}</h3>
+      <ul className="clues">
+        {find.evidence.map((evidence) => (
+          <li key={evidence.id}>
+            <RecordedLabel evidence={evidence} />
+            <EvidenceView reference={referenceTo(evidence)} find={find} media={media} />
+          </li>
+        ))}
+      </ul>
+    </>
+  );
+}
+
+function referenceTo(evidence: Evidence): EvidenceRef {
+  switch (evidence.type) {
+    case 'clip':
+      return {
+        type: 'clipSpan',
+        evidenceId: evidence.id,
+        startS: 0,
+        endS: evidence.durationS,
+        lowHz: null,
+        highHz: null,
+      };
+    case 'photo':
+    case 'measurement':
+    case 'observation':
+      return { type: evidence.type, evidenceId: evidence.id };
+  }
+}
+
+function RecordedLabel({ evidence }: { evidence: Evidence }) {
+  const t = useT();
+  if (evidence.type === 'measurement')
+    return <span>{t('evidence.named', { name: evidence.name })}</span>;
+  if (evidence.type !== 'observation') return null;
+  const { question, answer } = evidence;
+  if (isTreeQuestion(question)) {
+    const fits = TREE_KEY[question].find((a) => a === answer);
+    return fits ? <span>{t(`key.a.${answerId(question, fits)}`)}</span> : null;
+  }
+  const fits = TRACK_KEY[question].find((a) => a === answer);
+  return fits ? <span>{t(`tracks.a.${trackAnswerId(question, fits)}`)}</span> : null;
+}
+
+const isTreeQuestion = (q: KeyQuestion | TrackQuestion): q is KeyQuestion => q in TREE_KEY;

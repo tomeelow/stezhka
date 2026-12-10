@@ -1,6 +1,7 @@
 import { useLocale } from '../i18n/I18nProvider';
 import { useT } from '../i18n/useT';
 import { PACK } from '../pack/pack';
+import { TRACK_TABLE } from '../tracks/table';
 import type { Source } from '../pack/schema';
 import { InkLine } from '../ui/draw/Drawn';
 import { href } from './route';
@@ -29,7 +30,7 @@ const APP_SOURCES: Source[] = [
   })),
 ];
 
-/** Generated from the pack's sources: adding a source to the pack adds it here. */
+/** Generated from the pack's and the track table's sources: adding one adds it here. */
 export function Credits() {
   const t = useT();
   const { locale } = useLocale();
@@ -54,6 +55,15 @@ export function Credits() {
         </p>
         <InkLine seed="credits-pack" />
         <SourceList sources={PACK.sources} />
+      </section>
+
+      <section className="section" aria-labelledby="credits-tracks">
+        <h2 id="credits-tracks">{t('credits.tracks', { edition: TRACK_TABLE.edition })}</h2>
+        <p className="small faded">
+          {t('credits.tracksSummary', { count: TRACK_TABLE.prints.length })}
+        </p>
+        <InkLine seed="credits-tracks" />
+        <SourceList sources={TRACK_TABLE.sources} />
       </section>
 
       <section className="section" aria-labelledby="credits-app">

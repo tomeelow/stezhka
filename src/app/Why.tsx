@@ -4,7 +4,7 @@ import { wholePercents } from '../identify/decide';
 import type { Candidate, Clue } from '../identify/types';
 import type { Media, Observation } from '../notebook/observation';
 import { speciesById, speciesName } from '../pack/pack';
-import { EvidenceView } from './EvidenceView';
+import { EvidenceView, Recorded } from './EvidenceView';
 
 /**
  * The identification as it was made: each candidate with its share and the clues behind
@@ -29,6 +29,7 @@ export function Why({ find, media }: { find: Observation; media: readonly Media[
             </ul>
           </>
         )}
+        <Recorded find={find} media={media} />
       </section>
     );
   }

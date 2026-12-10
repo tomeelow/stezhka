@@ -5,10 +5,10 @@ import { FindPage } from './app/FindPage';
 import { Journal } from './app/Journal';
 import { Listen } from './app/Listen';
 import { Snap } from './app/Snap';
-import { Home, SENSES } from './app/Home';
+import { Home } from './app/Home';
 import { useRoute } from './app/route';
-import { SensePage } from './app/SensePage';
 import { Specimen } from './app/Specimen';
+import { Tracks } from './app/Tracks';
 import { isInstalled, requestPersistence } from './notebook/device';
 import { UpdatePrompt } from './pwa/UpdatePrompt';
 import { watchQueue } from './snap/queue-runner';
@@ -22,7 +22,6 @@ export function App() {
   }, []);
   // Photos saved without signal go to Pl@ntNet once the phone is back online
   useEffect(watchQueue, []);
-  const sense = SENSES.find((candidate) => candidate.route === route.page);
   return (
     <>
       <InkDefs />
@@ -40,8 +39,8 @@ export function App() {
         <Listen />
       ) : route.page === 'snap' ? (
         <Snap />
-      ) : sense ? (
-        <SensePage sense={sense} />
+      ) : route.page === 'tracks' ? (
+        <Tracks />
       ) : (
         <Home />
       )}
